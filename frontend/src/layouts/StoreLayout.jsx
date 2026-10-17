@@ -36,7 +36,6 @@ const LinkIcon = () => <svg className="footer-icon" viewBox="0 0 24 24" fill="no
 const QUICK_LINKS = [
   { label: 'Office 2024', slug: 'ms-office' },
   { label: 'Office 365', slug: 'ms-office' },
-  { label: 'Office 2024 Mac', slug: 'ms-office' },
   { label: 'Windows 11 Pro', slug: 'windows' },
   { label: 'Windows 10 Pro', slug: 'windows' },
   { label: 'Visio 2024', slug: 'ms-office' },
@@ -113,9 +112,9 @@ export default function StoreLayout() {
             <Link to="/" className="header-logo" onClick={() => setNavOpen(false)}>
               <span className="header-logo-icon"><KeyIcon /></span>
               <span className="header-logo-text">
-                <span className="header-logo-line">NEPAL</span>
+                <span className="header-logo-line">HEDZ</span>
                 <span className="header-logo-accent">TECH</span>
-                <span className="header-logo-line">GUARD</span>
+                <span className="header-logo-line">SHOP</span>
               </span>
             </Link>
             <form className="header-search" onSubmit={handleSearch}>
@@ -260,7 +259,8 @@ export default function StoreLayout() {
               <h4 className="footer-heading">Contact Info</h4>
               <div className="footer-contact-item">
                 <LocationIcon />
-                <span>{s.contact_address || 'Nepal TechGuard, Kathmandu, Nepal'}</span>
+                <span>              {s.contact_address || 'HEDZTech Shop, Kathmandu, Nepal'}
+</span>
               </div>
               <div className="footer-contact-item">
                 <PhoneIcon />
@@ -268,7 +268,7 @@ export default function StoreLayout() {
               </div>
               <div className="footer-contact-item">
                 <EnvelopeIcon />
-                <a href={`mailto:${s.contact_email || 'support@nepaltechguard.com'}`}>{s.contact_email || 'support@nepaltechguard.com'}</a>
+                <a href={`mailto:${s.contact_email || 'support@hedztech.com'}`}>{s.contact_email || 'support@hedztech.com'}</a>
               </div>
             </div>
             <div className="footer-col">
@@ -311,10 +311,10 @@ export default function StoreLayout() {
         <div className="footer-bottom">
           <div className="footer-container">
             <p className="footer-copyright">
-              © {new Date().getFullYear()} <span className="footer-brand">{s.company_name || 'Nepal TechGuard'}</span>
+              © {new Date().getFullYear()} <span className="footer-brand">{s.company_name || 'HEDZTech Shop'}</span>
               {s.copyright_slogan ? ` – ${s.copyright_slogan}` : ' – Trusted Source for Genuine Keys'}
               {s.copyright_tagline ? ` | ${s.copyright_tagline} ` : ' | Designed & Secured by '}
-              <span className="footer-credit">{s.company_name || 'Nepal TechGuard'}</span>
+              <span className="footer-credit">{s.company_name || 'HEDZTech Shop'}</span>
             </p>
             <button type="button" className="footer-scroll-top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label="Scroll to top">
               <ChevronUpIcon />

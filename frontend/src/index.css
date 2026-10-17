@@ -1,33 +1,39 @@
 :root {
-  /* Light theme */
-  --bg: #f0f4f8;
+  /* Premium HEDZTech Shop Theme */
+  --bg: #f8f9fb;
   --surface: #ffffff;
-  --surface2: #e8eef4;
-  --surface3: #f8fafc;
-  --border: #d1dbe6;
-  --text: #1a2332;
-  --text-muted: #5c6b7a;
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --success: #16a34a;
-  --danger: #dc2626;
+  --surface2: #f1f5f9;
+  --surface3: #fafbff;
+  --border: #e5e7eb;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --accent: #1EB6F0;
+  --accent-hover: #0f94d1;
+  --accent-light: rgba(30, 182, 240, 0.08);
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --radius-sm: 8px;
   --radius: 12px;
   --radius-lg: 16px;
-  --font-sans: 'DM Sans', system-ui, sans-serif;
-  --font-head: 'Outfit', var(--font-sans);
+  --radius-xl: 20px;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-head: 'Inter', var(--font-sans);
+  --font-display: 'Plus Jakarta Sans', var(--font-head);
   --header-top-bg: #ffffff;
-  --header-top-text: #1a1a1a;
-  --header-top-muted: #555;
-  --header-nav-bg: #1e3a5f;
+  --header-top-text: #0f172a;
+  --header-top-muted: #475569;
+  --header-nav-bg: #0f172a;
   --header-nav-text: #ffffff;
-  --header-nav-hover: rgba(255,255,255,0.9);
-  --header-quicklinks-bg: #f8fafc;
+  --header-nav-hover: rgba(255,255,255,0.95);
+  --header-quicklinks-bg: #ffffff;
   --header-quicklinks-text: #334155;
-  /* 3D card shadows (light theme) */
-  --shadow-card: 0 4px 6px -1px rgba(0,0,0,0.08), 0 2px 4px -2px rgba(0,0,0,0.06);
-  --shadow-card-hover: 0 20px 40px -12px rgba(37, 99, 235, 0.2), 0 8px 24px -8px rgba(0,0,0,0.12);
-  --shadow-soft: 0 10px 30px rgba(2, 6, 23, 0.08);
-  --ring: 0 0 0 3px rgba(37, 99, 235, 0.22);
+  /* Premium shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 2px 4px -2px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(30, 182, 240, 0.12);
+  --shadow-soft: 0 20px 60px -15px rgba(15, 23, 42, 0.15);
+  --ring: 0 0 0 3px rgba(30, 182, 240, 0.25);
 }
 
 * {
@@ -1657,17 +1663,88 @@ table tr:hover td {
   .cart-actions > div { order: -1; width: 100%; text-align: center; }
 }
 
-/* Admin form responsive grids */
-@media (max-width: 600px) {
-  .admin-grid-3 { grid-template-columns: 1fr !important; }
-  .admin-grid-2 { grid-template-columns: 1fr !important; }
-  .admin-grid-variants { grid-template-columns: 1fr !important; }
-  .admin-grid-variants .form-group { margin-bottom: 0.75rem !important; }
-  .admin-grid-variants button { margin-top: 0.5rem; }
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  box-shadow: var(--shadow-card);
 }
-/* Admin bulk image card - stack on mobile */
-@media (max-width: 480px) {
-  .admin-bulk-image-row { flex-direction: column !important; align-items: stretch !important; }
-  .admin-bulk-image-row input[type="file"] + label,
-  .admin-bulk-image-row .btn { width: 100%; justify-content: center; }
+
+.product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(30, 182, 240, 0.4);
+}
+
+.product-card-image {
+  aspect-ratio: 1;
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  overflow: hidden;
+  background: var(--surface3);
+  border: 1px solid rgba(15, 23, 42, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 0.75rem;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover .product-card-image img {
+  transform: scale(1.02);
+}
+
+.product-card-title {
+  font-size: 0.95rem;
+  line-height: 1.35;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-card-price {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.product-card-price-current {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 1.05rem;
+}
+
+.product-card-price-original {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.product-card-actions {
+  margin-top: 1rem;
+}
+
+.product-card-btn {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
 }
