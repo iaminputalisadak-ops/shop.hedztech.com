@@ -7,7 +7,14 @@ import { CartProvider } from './context/CartContext';
 import { SettingsProvider } from './context/SettingsContext';
 import './index.css';
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+const mount = document.getElementById('root') || document.getElementById('app');
+if (!mount) {
+  throw new Error('Shop mount element #root (or #app) not found');
+}
+const seo = document.getElementById('seo');
+if (seo) seo.hidden = true;
+
+ReactDOM.createRoot(mount).render(
   <React.StrictMode>
     <HelmetProvider>
       <BrowserRouter basename={(import.meta.env.BASE_URL || '/').replace(/\/$/, '') || '/'} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>

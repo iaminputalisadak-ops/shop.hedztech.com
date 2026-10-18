@@ -73,9 +73,9 @@ function generatedAssetPath(string $slug): string {
 }
 
 function coverUrl(string $title, string $slug = ''): string {
-    // cover.php lives at backend/api/cover.php (served via /backend/api/cover.php).
-    // Must match the real file path - /backend/cover.php does not exist and 404s.
-    return publicSiteBase() . '/backend/api/cover.php?title=' . rawurlencode($title) . '&slug=' . rawurlencode($slug);
+    // Deploy puts api/* at /backend/*, so cover is /backend/cover.php (200).
+    // /backend/api/cover.php is blocked by host WAF for some clients (403).
+    return publicSiteBase() . '/backend/cover.php?title=' . rawurlencode($title) . '&slug=' . rawurlencode($slug);
 }
 
 function categoryCoverFile(string $slug): ?string {

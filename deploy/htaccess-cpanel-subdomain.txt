@@ -23,10 +23,11 @@ Options -Indexes
   RewriteCond %{HTTP:Authorization} .
   RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
-  RewriteRule ^api/(.*)$ /backend/api/ [L]
-  RewriteRule ^backend/api/(.*)$ /backend/api/ [L]
-  RewriteRule ^backend/admin/(.*)$ /backend/admin/ [L]
-  RewriteRule ^backend/(products|categories|blog|homepage|orders|settings|auth|uploads)/(.*)$ /backend/$1/$2 [L]
+  # Frontend calls /api/* (Vite build). Live PHP lives under /backend/*.
+  RewriteRule ^api/(.*)$ /backend/$1 [L]
+  # Older nested /backend/api/* copies still exist; keep them reachable.
+  RewriteRule ^backend/api/(.*)$ /backend/api/$1 [L]
+  RewriteRule ^backend/admin/(.*)$ /backend/admin/$1 [L]
   RewriteRule ^uploads/(.*)$ /backend/uploads/$1 [L]
 
   RewriteRule ^sitemap\.php$ /backend/sitemap.php [L]

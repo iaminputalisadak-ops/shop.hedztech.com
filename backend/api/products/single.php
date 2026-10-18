@@ -30,7 +30,7 @@ if (!$product) {
 
 $product['id'] = (int) $product['id'];
 $product['category_id'] = (int) $product['category_id'];
-$product['image_url'] = productImageUrl($product['image_url'] ?? null, (string) ($product['name'] ?? ''), (string) ($product['category_slug'] ?? ''));
+$product['image_url'] = productImageUrl($product['image_url'] ?? null, (string) ($product['name'] ?? ''), (string) ($product['slug'] ?? ''));
 $product['price_min'] = (float) $product['price_min'];
 $product['price_max'] = (float) $product['price_max'];
 $product['original_price'] = $product['original_price'] ? (float) $product['original_price'] : null;

@@ -43,7 +43,7 @@ foreach ($products as &$p) {
     $p['price_min'] = (float) $p['price_min'];
     $p['price_max'] = (float) $p['price_max'];
     $p['original_price'] = $p['original_price'] ? (float) $p['original_price'] : null;
-    $p['image_url'] = productImageUrl($p['image_url'] ?? null, (string) ($p['name'] ?? ''), (string) ($p['category_slug'] ?? ''));
+    $p['image_url'] = productImageUrl($p['image_url'] ?? null, (string) ($p['name'] ?? ''), (string) ($p['slug'] ?? ''));
 
     $v = $pdo->prepare('SELECT id, name, price, original_price, sku FROM product_variants WHERE product_id = ? ORDER BY price ASC');
     $v->execute([$p['id']]);

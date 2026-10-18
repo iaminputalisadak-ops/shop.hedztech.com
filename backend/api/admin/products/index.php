@@ -24,7 +24,7 @@ $products = $stmt->fetchAll();
 foreach ($products as &$p) {
     $p['id'] = (int) $p['id'];
     $p['category_id'] = (int) $p['category_id'];
-    $p['image_url'] = productImageUrl($p['image_url'] ?? null, (string) ($p['name'] ?? ''), (string) ($p['category_slug'] ?? ''));
+    $p['image_url'] = productImageUrl($p['image_url'] ?? null, (string) ($p['name'] ?? ''), (string) ($p['slug'] ?? ''));
     $p['price_min'] = (float) $p['price_min'];
     $p['price_max'] = (float) $p['price_max'];
     $p['original_price'] = $p['original_price'] ? (float) $p['original_price'] : null;
