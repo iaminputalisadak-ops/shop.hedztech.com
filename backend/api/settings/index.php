@@ -46,6 +46,7 @@ function getDefaultSettings(): array {
         'copyright_slogan' => 'Trusted Source for Genuine Keys',
         'copyright_tagline' => 'Designed & Secured by',
         'payment_methods' => ['UPI', 'Visa', 'MC', 'RuPay'],
+        'whatsapp_url' => '',
         'page_contents' => [
             'refund-policy' => ['title' => 'Refund Policy', 'content' => 'We offer refunds within 7 days of purchase if the product key does not work. Contact our support team with your order number to initiate a refund. Digital products that have been delivered cannot be refunded unless there is a technical issue.'],
             'privacy-policy' => ['title' => 'Privacy Policy', 'content' => 'We collect your name, email, and payment information when you place an order. We use this information to process your order and deliver your license keys. We do not share your data with third parties except for payment processing. Your data is stored securely.'],

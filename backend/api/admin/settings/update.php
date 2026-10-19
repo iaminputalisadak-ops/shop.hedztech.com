@@ -22,11 +22,15 @@ $allowed = [
     'payment_methods', 'page_contents',
     'payment_qr_image_url', 'payment_qr_title', 'payment_qr_instructions',
     'payment_thankyou_message',
+    'whatsapp_url',
 ];
 $settings = [];
 foreach ($allowed as $key) {
     if (array_key_exists($key, $input)) {
         $val = $input[$key];
+        if ($key === 'whatsapp_url') {
+            $val = is_string($val) ? trim($val) : '';
+        }
         if (in_array($key, ['policy_links', 'info_links', 'social_links', 'payment_methods']) && !is_array($val)) {
             $val = [];
         }

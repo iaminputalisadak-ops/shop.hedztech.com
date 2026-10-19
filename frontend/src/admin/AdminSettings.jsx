@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { api } from '../api';
+import { api, settings as settingsApi, adminSettings } from '../api';
 
 const SETTINGS_KEYS = {
   CHART_RANGE: 'dashboard_chart_range',
@@ -16,8 +16,10 @@ const defaultSettings = {
 export default function AdminSettings() {
   const [editMode, setEditMode] = useState(false);
   const [settings, setSettings] = useState(defaultSettings);
+  const [whatsappUrl, setWhatsappUrl] = useState('');
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
+  const [savingWhatsapp, setSavingWhatsapp] = useState(false);
   const [error, setError] = useState(null);
   const [success, setSuccess] = useState(null);
 
@@ -36,7 +38,15 @@ export default function AdminSettings() {
         })
         .catch(() => {})
     );
-    Promise.all(promises).then(() => {
+    // Load WhatsApp link from public site settings
+    const whatsappPromise = settingsApi.get()
+      .then(res => {
+        if (res.success && res.data) {
+          setWhatsappUrl(res.data.whatsapp_url || '');
+        }
+      })
+      .catch(() => {});
+    Promise.all([...promises, whatsappPromise]).then(() => {
       setSettings(updated);
       setLoading(false);
     });
@@ -76,6 +86,21 @@ export default function AdminSettings() {
       setError(e.message || 'Failed to save settings');
     } finally {
       setSaving(false);
+    }
+  };
+
+  const saveWhatsApp = async () => {
+    setSavingWhatsapp(true);
+    setSuccess(null);
+    setError(null);
+    try {
+      await adminSettings.update({ whatsapp_url: whatsappUrl.trim() });
+      setSuccess('WhatsApp link saved!');
+      window.dispatchEvent(new Event('settings-saved'));
+    } catch (e) {
+      setError(e.message || 'Failed to save WhatsApp link');
+    } finally {
+      setSavingWhatsapp(false);
     }
   };
 
@@ -132,6 +157,34 @@ export default function AdminSettings() {
           <strong>Last Sync:</strong>
           <span>{settings[SETTINGS_KEYS.LAST_SYNCED] || 'Never'}</span>
         </div>
+      </div>
+
+      <div className="card" style={{ padding: '1.5rem', marginBottom: '1rem', borderLeft: '4px solid #25D366' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+          <span style={{ fontSize: '1.5rem' }}>💬</span>
+          <div>
+            <strong style={{ display: 'block' }}>WhatsApp Chat Button</strong>
+            <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+              Floating button shown on the storefront. Leave blank to hide it.
+            </span>
+          </div>
+        </div>
+        <div className="form-group" style={{ marginBottom: '0.75rem' }}>
+          <label>WhatsApp URL</label>
+          <input
+            type="text"
+            value={whatsappUrl}
+            onChange={(e) => setWhatsappUrl(e.target.value)}
+            placeholder="https://wa.me/9779800000000"
+            style={{ width: '100%' }}
+          />
+          <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+            Example: <code>https://wa.me/9779800000000</code> — any valid WhatsApp link works.
+          </span>
+        </div>
+        <button className="btn btn-primary" onClick={saveWhatsApp} disabled={savingWhatsapp}>
+          {savingWhatsapp ? 'Saving…' : 'Save WhatsApp Link'}
+        </button>
       </div>
 
       {editMode && (

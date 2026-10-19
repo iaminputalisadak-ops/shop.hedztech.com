@@ -5,6 +5,7 @@ const DEFAULT_SETTINGS = {
   contact_address: 'Nepal TechGuard, Kathmandu, Nepal',
   contact_phone: '+977 9800000000',
   contact_email: 'support@nepaltechguard.com',
+  whatsapp_url: '',
   policy_links: [
     { label: 'Refund Policy', url: '/refund-policy' },
     { label: 'Privacy Policy', url: '/privacy-policy' },

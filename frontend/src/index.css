@@ -1062,6 +1062,58 @@ input, textarea, select {
   color: white;
 }
 
+/* ========== WhatsApp floating button ========== */
+.whatsapp-float {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #25D366;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.7);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  animation: whatsapp-float-pulse 2.4s ease-in-out infinite;
+}
+.whatsapp-float:hover {
+  transform: translateY(-3px) scale(1.04);
+  filter: brightness(1.05);
+  box-shadow: 0 16px 40px -10px rgba(37, 211, 102, 0.85);
+  text-decoration: none;
+  color: #fff;
+}
+.whatsapp-float:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(37, 211, 102, 0.35), 0 10px 30px -8px rgba(37, 211, 102, 0.7);
+}
+.whatsapp-float-label {
+  display: inline-block;
+}
+@media (max-width: 600px) {
+  .whatsapp-float {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.55rem 0.85rem;
+  }
+  .whatsapp-float-label {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float { animation: none; }
+}
+@keyframes whatsapp-float-pulse {
+  0%, 100% { box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.7); }
+  50% { box-shadow: 0 14px 34px -8px rgba(37, 211, 102, 0.9); }
+}
+
 /* Admin layout */
 .admin-layout {
   display: flex;
