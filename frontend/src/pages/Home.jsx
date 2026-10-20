@@ -450,21 +450,18 @@ function ProductCard({ product }) {
   const displayPrice = maxPrice > minPrice ? `₹${minPrice} – ₹${maxPrice}` : `₹${minPrice}`;
   const original = Number(product.original_price || variants?.[0]?.original_price || 0);
   const hasDiscount = original > 0 && original > minPrice;
+  const productUrl = product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`;
 
   return (
     <Card3D maxTilt={6}>
-      <motion.div
-        role="link"
-        tabIndex={0}
-        aria-label={`View ${product.name}`}
-        style={{ ...cardStyle, cursor: 'pointer', position: 'relative' }}
-        whileHover={{ boxShadow: '0 16px 40px rgba(59, 130, 246, 0.15)' }}
-        transition={{ duration: 0.3 }}
-         onClick={() => navigate(product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`)}
-         onKeyDown={(e) => {
-           if (e.key === 'Enter' || e.key === ' ') navigate(product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`);
-        }}
+      <Link
+        to={productUrl}
+        style={{ ...cardStyle, display: 'block', textDecoration: 'none', color: 'inherit', position: 'relative' }}
       >
+        <motion.div
+          whileHover={{ boxShadow: '0 16px 40px rgba(59, 130, 246, 0.15)' }}
+          transition={{ duration: 0.3 }}
+        >
            {product.image_url && (
              <div style={{ aspectRatio: 1 / 1, width: '100%', borderRadius: 8, marginBottom: 12, overflow: 'hidden', background: 'var(--surface2)' }}>
                <motion.img
@@ -495,6 +492,7 @@ function ProductCard({ product }) {
             className="btn btn-primary btn-sm"
             style={{ marginTop: 12, width: '100%', position: 'relative', zIndex: 2, pointerEvents: 'auto' }}
             onClick={(e) => {
+              e.preventDefault();
               e.stopPropagation();
               const v = variants?.[0];
               const unitPrice = Number(v?.price ?? product.price_min ?? 0);
@@ -512,7 +510,8 @@ function ProductCard({ product }) {
           >
             Buy now
           </button>
-      </motion.div>
+        </motion.div>
+      </Link>
     </Card3D>
   );
 }
