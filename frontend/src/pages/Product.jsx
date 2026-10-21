@@ -190,11 +190,11 @@ const productFaqJsonLd = {
           </dl>
 
           <div className="product-price-block">
-            <span className="product-price-current">₹{price}</span>
+            <span className="product-price-current">Rs. {price}</span>
             {originalPrice > 0 && (
               <>
-                <span className="product-price-original">₹{originalPrice}</span>
-                <p className="product-savings">You save ₹{savings.toFixed(0)} ({discountPercent}% Discount)</p>
+                <span className="product-price-original">Rs. {originalPrice}</span>
+                <p className="product-savings">You save Rs. {savings.toFixed(0)} ({discountPercent}% Discount)</p>
               </>
             )}
           </div>
@@ -205,7 +205,7 @@ const productFaqJsonLd = {
               <label>Select Option</label>
               <select value={selectedVariant?.id ?? ''} onChange={(e) => setSelectedVariant(product.variants.find((v) => v.id === parseInt(e.target.value, 10)))}>
                 {product.variants.map((v) => (
-                  <option key={v.id} value={v.id}>₹{v.price} – {v.name}</option>
+                  <option key={v.id} value={v.id}>Rs. {v.price} – {v.name}</option>
                 ))}
               </select>
             </div>
@@ -255,9 +255,9 @@ const productFaqJsonLd = {
                  <span className="product-related-brand">{p.brand_name || p.category_name}</span>
                  <h3>{p.name}</h3>
                  <div className="product-related-price">
-                   <span className="product-related-current">₹{p.variants?.[0]?.price ?? p.price_min}</span>
+                   <span className="product-related-current">Rs. {p.variants?.[0]?.price ?? p.price_min}</span>
                    {(p.original_price > 0 || p.variants?.[0]?.original_price > 0) && (
-                     <span className="product-related-original">₹{p.original_price || p.variants?.[0]?.original_price}</span>
+                     <span className="product-related-original">Rs. {p.original_price || p.variants?.[0]?.original_price}</span>
                    )}
                  </div>
                </Link>

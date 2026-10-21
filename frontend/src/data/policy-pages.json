@@ -1,0 +1,226 @@
+{
+  "refund-policy": {
+    "path": "/refund-policy",
+    "label": "Refund Policy",
+    "title": "Refund Policy",
+    "metaTitle": "Refund Policy for Software License Keys in Nepal",
+    "metaDescription": "Nepal TechGuard refund policy: 7-day refund or free replacement if a license key fails to activate. NPR refunds via eSewa, Khalti and bank transfer in Nepal.",
+    "keywords": "refund policy Nepal, software license key refund Nepal, Windows key refund, Office key refund Nepal, Nepal TechGuard refund, eSewa refund, Khalti refund",
+    "intro": "At Nepal TechGuard (shop.hedztech.com), we sell genuine digital software license keys — Windows, Microsoft Office, antivirus, Adobe and more — delivered online across Nepal. Because our products are digital, this Refund Policy explains clearly when you can get a refund in Nepalese Rupees (NPR), when you get a free replacement key instead, and how to request one. Our goal is simple: you either get working genuine software, or you get your money back.",
+    "lastUpdated": "21 October 2026",
+    "sections": [
+      {
+        "heading": "1. When you are eligible for a refund",
+        "body": ["You are eligible for a full refund to your original payment method if any of the following happens and our support team cannot fix it for you:"],
+        "list": [
+          "The license key we delivered fails to activate and a replacement key does not solve the problem.",
+          "You received an invalid, duplicate or already-used key from us.",
+          "You received the wrong product (for example, Windows 10 instead of the Windows 11 Pro key you ordered).",
+          "Your paid order was never delivered to your email, SMS or WhatsApp.",
+          "You were charged twice for the same order (duplicate payment via eSewa, Khalti, mobile banking or bank transfer)."
+        ]
+      },
+      {
+        "heading": "2. When a refund is not possible",
+        "body": ["To protect genuine software licensing rules set by vendors such as Microsoft and Adobe, the following are not refundable:"],
+        "list": [
+          "License keys that have been successfully activated on your device.",
+          "Subscription products delivered to your own personal email account (for example Microsoft 365 or Adobe Creative Cloud) once the subscription is active on your account.",
+          "Orders where the problem is caused by incompatible hardware, a modified or pirated previous installation, or incorrect installation steps after our support team has provided correct guidance.",
+          "Change-of-mind requests after a working key has been delivered and activated."
+        ]
+      },
+      {
+        "heading": "3. Free replacement first — usually faster than a refund",
+        "body": ["In most activation cases we can issue a free replacement key within a few hours, which is faster than a bank refund. If a replacement also fails, you can still choose a full refund — the choice is yours. Replacement keys carry the same genuine-license guarantee as your original purchase."]
+      },
+      {
+        "heading": "4. Time limit and how to request a refund",
+        "body": ["Please contact us within 7 days of purchase so we can verify the key status with the vendor. To request a refund or replacement:"],
+        "list": [
+          "Message us on WhatsApp or call +977 9708962308, or email support@nepaltechguard.com.",
+          "Share your order number and the email or phone number used at checkout.",
+          "Send a screenshot or photo of the exact activation error message.",
+          "Our team verifies the issue — usually within 24 hours — and confirms your refund or replacement."
+        ]
+      },
+      {
+        "heading": "5. How and when refunds are paid",
+        "body": ["Approved refunds are returned in NPR to the same payment method you used: eSewa, Khalti, mobile/internet banking or bank transfer. Most refunds are completed within 3–5 business days after approval, depending on your bank or wallet provider. We will send you confirmation on WhatsApp or email once the refund is sent."]
+      },
+      {
+        "heading": "6. Order cancellation",
+        "body": ["If your order has not yet been delivered, you may cancel it for a full refund. Once a genuine key has been delivered and viewed, cancellation is treated under Sections 1 and 2 above, because digital keys cannot be 'returned' like physical goods."]
+      }
+    ],
+    "faqs": [
+      { "q": "How long do I have to ask for a refund?", "a": "Contact us within 7 days of purchase with your order number and a screenshot of the activation error. Our team verifies the issue, usually within 24 hours." },
+      { "q": "My Windows or Office key is not activating. What should I do first?", "a": "Message us on WhatsApp at +977 9708962308 with a screenshot of the error. In most cases we send a free replacement key within a few hours; if that also fails, you can choose a full refund." },
+      { "q": "Can I get a refund after my key is already activated?", "a": "Activated keys cannot be refunded, because the license is then bound to your device or account under the vendor's rules. If you face activation problems later due to our key, contact support and we will help or replace it where the vendor allows." },
+      { "q": "How will I receive my refund in Nepal?", "a": "Refunds are paid in Nepalese Rupees (NPR) to your original payment method — eSewa, Khalti, mobile banking or bank transfer — typically within 3–5 business days after approval." }
+    ]
+  },
+  "privacy-policy": {
+    "path": "/privacy-policy",
+    "label": "Privacy Policy",
+    "title": "Privacy Policy",
+    "metaTitle": "Privacy Policy - How We Protect Your Data in Nepal",
+    "metaDescription": "How Nepal TechGuard collects, uses and protects your personal data when you buy software license keys in Nepal. We never sell your data. Read our privacy policy.",
+    "keywords": "privacy policy Nepal, Nepal TechGuard privacy, online shopping privacy Nepal, software store Nepal data protection, eSewa Khalti payment privacy",
+    "intro": "Nepal TechGuard (shop.hedztech.com), based in Kathmandu, Nepal, respects your privacy. This Privacy Policy explains what personal information we collect when you buy genuine software license keys from our online store, why we collect it, how we use and protect it, and the rights you have over your data. By using our website, you agree to this policy.",
+    "lastUpdated": "21 October 2026",
+    "sections": [
+      {
+        "heading": "1. Information we collect",
+        "body": ["We only collect the information we need to deliver your order and support you:"],
+        "list": [
+          "Contact details: your name, email address and phone/WhatsApp number, used to deliver your license key.",
+          "Order details: products purchased, order number, delivery status and support messages.",
+          "Payment proof: screenshots or transaction references you upload for eSewa, Khalti or bank payments. We do not collect or store your full bank card number, PIN or wallet password.",
+          "Technical data: IP address, browser and device type, and pages visited, collected through standard server logs and cookies to keep the site secure and working."
+        ]
+      },
+      {
+        "heading": "2. How we use your information",
+        "body": ["We use your information only for legitimate shop purposes:"],
+        "list": [
+          "To process payment, deliver your license key by email, SMS or WhatsApp, and provide activation support.",
+          "To contact you about your order, refund, replacement key or important service updates.",
+          "To improve our website, product range and customer service in Nepal.",
+          "To prevent fraud, abuse and duplicate-key misuse, and to meet legal obligations under the laws of Nepal."
+        ]
+      },
+      {
+        "heading": "3. What we never do with your data",
+        "body": ["We do not sell, rent or trade your personal information to advertisers or data brokers. We do not send marketing messages to your phone or email without your consent, and every promotional message includes a simple way to opt out."]
+      },
+      {
+        "heading": "4. When we share information",
+        "body": ["We share limited information only when necessary:"],
+        "list": [
+          "Payment providers such as eSewa, Khalti and banks, only to verify and complete your transaction or refund.",
+          "Delivery and communication providers (email, SMS and WhatsApp) only to send your key and order updates.",
+          "Authorities in Nepal, only if required by law or a valid court order."
+        ]
+      },
+      {
+        "heading": "5. Cookies and analytics",
+        "body": ["Our website uses essential cookies to keep your cart and checkout working, and limited analytics cookies to understand which products customers in Nepal search for. You can disable cookies in your browser; core shopping features that need a cart may then not work correctly. Third-party services such as Google may set their own cookies when you visit pages with their content, under their own privacy policies."]
+      },
+      {
+        "heading": "6. How we protect and retain your data",
+        "body": ["Order and payment-proof files are stored on access-controlled servers and are visible only to authorised support staff. We keep order records for as long as needed for warranty, replacement-key support, accounting and legal purposes under Nepali law, after which personal details are deleted or anonymised. No online system is 100% secure, but we apply reasonable technical and organisational safeguards and review them regularly."]
+      },
+      {
+        "heading": "7. Your rights",
+        "body": ["You may contact us at any time to:"],
+        "list": [
+          "Ask what personal data we hold about you and receive a copy.",
+          "Correct wrong or outdated information.",
+          "Request deletion of your personal data, except records we must keep by law.",
+          "Withdraw consent for marketing messages."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Does Nepal TechGuard sell my personal information?", "a": "No. We never sell, rent or trade your personal information. Your details are used only to deliver your license key, provide support and meet legal duties in Nepal." },
+      { "q": "Do you store my bank card or eSewa/Khalti password?", "a": "No. Payments are completed inside your own banking, eSewa or Khalti app. We only receive the payment proof or transaction reference you choose to share for verification." },
+      { "q": "Why do you need my WhatsApp number?", "a": "Most customers in Nepal prefer instant delivery on WhatsApp. We use your number to deliver your key and order updates. We do not add you to marketing lists without consent." },
+      { "q": "How can I delete my data?", "a": "Email support@nepaltechguard.com or message +977 9708962308 on WhatsApp. We will delete personal data that we are not legally required to keep and confirm once done." }
+    ]
+  },
+  "terms": {
+    "path": "/terms",
+    "label": "Terms of Use",
+    "title": "Terms of Use",
+    "metaTitle": "Terms of Use for Buying Software Keys in Nepal",
+    "metaDescription": "Terms of use for Nepal TechGuard: ordering, NPR pricing, digital delivery, license use and support for genuine Windows, Office, antivirus and Adobe keys in Nepal.",
+    "keywords": "terms of use Nepal, software license terms Nepal, buy Windows key Nepal terms, Nepal TechGuard terms, online software store Nepal",
+    "intro": "These Terms of Use govern your use of Nepal TechGuard at shop.hedztech.com, an online store in Kathmandu selling genuine digital software license keys across Nepal. By browsing, ordering or buying from this website, you agree to these terms. If you do not agree, please do not use our store.",
+    "lastUpdated": "21 October 2026",
+    "sections": [
+      {
+        "heading": "1. Our products",
+        "body": ["Nepal TechGuard sells digital software license keys and subscriptions — including Microsoft Windows, Microsoft Office, antivirus, Adobe and design tools — delivered electronically. We are an independent reseller; product names and logos belong to their respective owners (see our Disclaimer). Each license is also governed by the original vendor's license terms, for example Microsoft's or Adobe's terms, which you must follow when activating and using the software."]
+      },
+      {
+        "heading": "2. Ordering and payment",
+        "body": ["All prices are shown in Nepalese Rupees (NPR) and may change without notice; the price confirmed in your order is the price you pay. Orders are confirmed after we verify payment through eSewa, Khalti, mobile/internet banking, bank transfer or other methods shown at checkout. Please provide an accurate email address and phone/WhatsApp number — your key is delivered to those details, and we are not responsible for delivery failure caused by incorrect information you entered. We may refuse or cancel an order suspected of fraud, resale abuse or payment reversal, with a refund where payment was captured."]
+      },
+      {
+        "heading": "3. Delivery",
+        "body": ["Delivery is digital: license keys and download/activation instructions are sent by email, SMS or WhatsApp, normally within a few minutes during support hours after payment verification, and in any case as stated on the product page. Please check your spam folder and confirm your WhatsApp number is active before contacting support about a missing key."]
+      },
+      {
+        "heading": "4. How you may use a license key",
+        "body": ["A purchased key may be used only as its vendor license allows — typically on the number of devices stated on the product page (for example, 1 PC). You must not:"],
+        "list": [
+          "Resell, rent, share publicly or distribute keys beyond your license.",
+          "Use a key on more devices than the product page states.",
+          "Use our store or products for illegal, harmful or fraudulent activity.",
+          "Copy, scrape or misuse website content, prices or images without permission."
+        ]
+      },
+      {
+        "heading": "5. Refunds, replacements and support",
+        "body": ["Refunds and free replacement keys are handled under our Refund Policy, which forms part of these terms. We provide activation guidance for every order; support is available on WhatsApp at +977 9708962308 and by email. Hardware incompatibility, use of previously pirated installations, or problems inside third-party software itself are outside our control, though we will reasonably help you diagnose them."]
+      },
+      {
+        "heading": "6. Website content and intellectual property",
+        "body": ["Text, design, logos and images on this website belong to Nepal TechGuard or its licensors. You may view and print pages for your own purchase records, but you may not reproduce or commercially reuse our content without written permission. Prices, stock and product descriptions may contain errors; we may correct them and update your order with notice where required."]
+      },
+      {
+        "heading": "7. Limitation of liability and governing law",
+        "body": ["To the maximum extent allowed by the laws of Nepal, Nepal TechGuard is not liable for indirect or consequential loss (such as lost business profit or data loss) arising from use of our website or products; please keep your own backups before installing or upgrading software. Our total liability for an order is limited to the amount you paid for that order. These terms are governed by the laws of Nepal, and disputes will be resolved in the courts of Kathmandu, Nepal. We may update these terms; the version published on this page at the time of your order applies to that order."]
+      }
+    ],
+    "faqs": [
+      { "q": "Are prices in Nepali Rupees?", "a": "Yes. All prices on shop.hedztech.com are in Nepalese Rupees (NPR). You can pay with eSewa, Khalti, mobile/internet banking or bank transfer as shown at checkout." },
+      { "q": "How fast will I receive my license key?", "a": "Keys are delivered digitally by email, SMS or WhatsApp, normally within a few minutes after payment verification during support hours." },
+      { "q": "Can I use one key on two computers?", "a": "Only if the product page says the license covers 2 or more devices. Most keys are for 1 PC; using them on extra devices breaches the vendor's license terms." },
+      { "q": "Which law governs purchases from Nepal TechGuard?", "a": "Purchases are governed by the laws of Nepal, with disputes resolved in Kathmandu. Vendor license terms from Microsoft, Adobe and others also apply to your use of their software." }
+    ]
+  },
+  "disclaimer": {
+    "path": "/disclaimer",
+    "label": "Disclaimer",
+    "title": "Disclaimer",
+    "metaTitle": "Disclaimer - Independent Software Reseller in Nepal",
+    "metaDescription": "Nepal TechGuard is an independent software license reseller in Nepal, not affiliated with Microsoft, Adobe or other vendors. Read our disclaimer before buying.",
+    "keywords": "disclaimer Nepal, independent software reseller Nepal, Microsoft Adobe affiliation disclaimer, Nepal TechGuard disclaimer, genuine license keys Nepal",
+    "intro": "This Disclaimer applies to Nepal TechGuard at shop.hedztech.com. Please read it before buying genuine software license keys from our store in Nepal. We work hard to describe every product accurately, but some legal limits and third-party ownership rules need to be stated clearly.",
+    "lastUpdated": "21 October 2026",
+    "sections": [
+      {
+        "heading": "1. Independent reseller — no vendor affiliation",
+        "body": ["Nepal TechGuard is an independent software license reseller based in Kathmandu, Nepal. We are not affiliated with, endorsed by, authorised by or sponsored by Microsoft, Adobe, Autodesk, Kaspersky or any other software vendor mentioned on this website. Windows, Microsoft Office, Adobe and all other product names, logos and trademarks are the property of their respective owners and are used only to describe the products we sell."]
+      },
+      {
+        "heading": "2. Genuine keys, vendor-controlled activation",
+        "body": ["We source license keys through legitimate supply channels and check them before delivery. Final activation, however, happens on the vendor's servers (for example Microsoft activation servers) and is subject to the vendor's rules, region policies and license terms. If a key supplied by us fails to activate, our Refund Policy gives you a free replacement or a refund — but we cannot control changes a vendor makes to its own activation systems."]
+      },
+      {
+        "heading": "3. Accuracy of website information",
+        "body": ["Product descriptions, prices in NPR, screenshots and availability are updated regularly, but errors can occur and software vendors change features, editions and system requirements without notice. Always check the vendor's official system requirements before buying, especially for older computers in Nepal running older Windows versions. If we spot a pricing error on an order, we will contact you before delivery with the option of a full refund."]
+      },
+      {
+        "heading": "4. No professional or technical warranty beyond our guarantee",
+        "body": ["Guides and help content on our blog are general information, not professional IT advice for your specific system. Back up your important files before installing, upgrading or activating software. Other than the replacement/refund guarantee in our Refund Policy, products are provided under the original vendor's warranty and license terms; we do not promise that third-party software will be error-free or fit for a particular purpose."]
+      },
+      {
+        "heading": "5. External links and third-party services",
+        "body": ["Our website may link to vendor websites (such as Microsoft or Adobe download pages) and payment services (such as eSewa and Khalti). We do not control those services and are not responsible for their content, availability, privacy practices or terms. Your use of them is governed by their own policies."]
+      },
+      {
+        "heading": "6. Limitation of responsibility",
+        "body": ["To the extent permitted by the laws of Nepal, Nepal TechGuard is not responsible for data loss, business interruption or device problems caused by incorrect installation, incompatible hardware, malware already present on a device, or misuse of a license key. Nothing in this Disclaimer limits your rights under our Refund Policy or mandatory consumer protection law in Nepal. If any part of this Disclaimer is unclear, contact us on WhatsApp at +977 9708962308 or email support@nepaltechguard.com before ordering."]
+      }
+    ],
+    "faqs": [
+      { "q": "Is Nepal TechGuard part of Microsoft or Adobe?", "a": "No. Nepal TechGuard is an independent reseller in Kathmandu, Nepal. Microsoft, Windows, Office, Adobe and other names belong to their respective owners and imply no endorsement." },
+      { "q": "Are the license keys genuine?", "a": "Yes, we source keys through legitimate channels and check them before delivery. Activation itself is completed on the vendor's servers under the vendor's license rules." },
+      { "q": "What if information on a product page is wrong?", "a": "Tell us and we will fix it quickly. If a pricing or product error affects your order, we contact you before delivery and offer a full refund if you prefer not to continue." },
+      { "q": "Who is responsible if installation damages my files?", "a": "Please back up important files before any install or upgrade. We provide activation support and a replacement/refund guarantee for our keys, but we cannot accept responsibility for pre-existing malware, hardware faults or incorrect installation steps." }
+    ]
+  }
+}

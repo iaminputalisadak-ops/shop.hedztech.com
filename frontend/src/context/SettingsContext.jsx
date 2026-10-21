@@ -3,9 +3,9 @@ import { settings as settingsApi } from '../api';
 
 const DEFAULT_SETTINGS = {
   contact_address: 'Nepal TechGuard, Kathmandu, Nepal',
-  contact_phone: '+977 9800000000',
+  contact_phone: '+977 9708962308',
   contact_email: 'support@nepaltechguard.com',
-  whatsapp_url: '',
+  whatsapp_url: 'https://wa.me/9779708962308',
   policy_links: [
     { label: 'Refund Policy', url: '/refund-policy' },
     { label: 'Privacy Policy', url: '/privacy-policy' },

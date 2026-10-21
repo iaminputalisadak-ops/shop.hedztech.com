@@ -57,7 +57,7 @@ export default function Checkout() {
         <div className="card" style={{ padding: '2rem', textAlign: 'center' }}>
           <h2 style={{ fontFamily: 'var(--font-head)', marginBottom: '0.5rem', color: 'var(--success)' }}>Order placed</h2>
           <p style={{ color: 'var(--text-muted)', marginBottom: '0.5rem' }}>Order number: <strong>{orderDone.order_number}</strong></p>
-          <p style={{ color: 'var(--text-muted)' }}>Total: ₹{orderDone.total}</p>
+          <p style={{ color: 'var(--text-muted)' }}>Total: Rs. {orderDone.total}</p>
           <p style={{ marginTop: '1rem', fontSize: 14, color: 'var(--text-muted)' }}>We will deliver your license key via email or WhatsApp.</p>
           <Link to="/" className="btn btn-primary" style={{ marginTop: '1.5rem' }}>Back to shop</Link>
         </div>
@@ -79,7 +79,7 @@ export default function Checkout() {
     <section className="page-section" style={sectionStyle}>
       <SEO title="Checkout" description="Checkout - Nepal TechGuard" canonicalPath="/checkout" noindex />
       <h1 style={{ fontFamily: 'var(--font-head)', marginBottom: '1.5rem' }}>Checkout</h1>
-      <p style={{ color: 'var(--text-muted)', marginBottom: '1rem' }}>Total: ₹{totalAmount.toFixed(2)}</p>
+      <p style={{ color: 'var(--text-muted)', marginBottom: '1rem' }}>Total: Rs. {totalAmount.toFixed(2)}</p>
       {error && <p style={{ color: 'var(--danger)', marginBottom: '1rem' }}>{error}</p>}
 
       <div className="card" style={{ padding: '1rem', marginBottom: '1rem' }}>
@@ -106,11 +106,11 @@ export default function Checkout() {
                   <div style={{ fontWeight: 600, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{i.productName}</div>
                   {i.variantName && <div style={{ fontSize: 13, color: 'var(--text-muted)' }}>{i.variantName}</div>}
                   <div style={{ fontSize: 13, color: 'var(--text-muted)' }}>
-                    ₹{i.unitPrice} × {i.quantity}
+                    Rs. {i.unitPrice} × {i.quantity}
                   </div>
                 </div>
               </div>
-              <div style={{ fontWeight: 700, whiteSpace: 'nowrap' }}>₹{(i.unitPrice * i.quantity).toFixed(2)}</div>
+              <div style={{ fontWeight: 700, whiteSpace: 'nowrap' }}>Rs. {(i.unitPrice * i.quantity).toFixed(2)}</div>
             </div>
           ))}
         </div>

@@ -45,6 +45,7 @@ export default function App() {
         <Route path="refund-policy" element={<ContentPage slug="refund-policy" />} />
         <Route path="privacy-policy" element={<ContentPage slug="privacy-policy" />} />
         <Route path="terms" element={<ContentPage slug="terms" />} />
+        <Route path="terms-of-use" element={<ContentPage slug="terms" />} />
         <Route path="disclaimer" element={<ContentPage slug="disclaimer" />} />
         <Route path="about" element={<ContentPage slug="about" />} />
          <Route path="contact" element={<ContentPage slug="contact" />} />

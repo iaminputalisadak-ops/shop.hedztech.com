@@ -146,11 +146,11 @@ export default function Category() {
                           return (
                             <>
                               <span style={{ fontWeight: 700, color: 'var(--accent)' }}>
-                                {maxPrice > minPrice ? `₹${minPrice} - ₹${maxPrice}` : `₹${minPrice}`}
+                                {maxPrice > minPrice ? `Rs. ${minPrice} - Rs. ${maxPrice}` : `Rs. ${minPrice}`}
                               </span>
                               {hasDiscount && (
                                 <span style={{ fontSize: 13, color: 'var(--text-muted)', marginLeft: 8, textDecoration: 'line-through' }}>
-                                  ₹{original}
+                                  Rs. {original}
                                 </span>
                               )}
                             </>

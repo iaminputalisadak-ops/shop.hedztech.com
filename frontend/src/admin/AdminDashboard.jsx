@@ -25,7 +25,7 @@ export default function AdminDashboard() {
 
   const formatCurrency = (n) => {
     const num = Number(n || 0);
-    return '₹' + num.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return 'Rs. ' + num.toLocaleString('en-NP', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   };
 
   if (loading) return <p>Loading dashboard…</p>;
@@ -135,7 +135,7 @@ function SalesChart() {
         const val = Number(d.total || 0);
         const h = Math.max(4, (val / max) * 160);
         return (
-          <div key={i} title={`${d.date}: ₹${val}`} style={{ flex: '1 1 0', textAlign: 'center' }}>
+          <div key={i} title={`${d.date}: Rs. ${val}`} style={{ flex: '1 1 0', textAlign: 'center' }}>
             <div style={{ height: h, background: 'var(--accent)', borderRadius: 4, opacity: 0.85, minWidth: 8 }} />
             <div style={{ fontSize: 9, color: 'var(--text-muted)', marginTop: 4, transform: 'rotate(-45deg)', transformOrigin: 'top left', whiteSpace: 'nowrap' }}>{d.date?.slice(5) || ''}</div>
           </div>

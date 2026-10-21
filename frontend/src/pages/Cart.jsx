@@ -59,11 +59,11 @@ export default function Cart() {
                       </div>
                     </div>
                   </td>
-                  <td data-label="Price">₹{i.unitPrice}</td>
+                  <td data-label="Price">Rs. {i.unitPrice}</td>
                   <td data-label="Qty">
                     <input type="number" min={1} value={i.quantity} onChange={(e) => updateQty(i.productId, i.variantId, Math.max(1, parseInt(e.target.value, 10) || 1))} style={{ width: 56, padding: '0.35rem', textAlign: 'center' }} />
                   </td>
-                  <td data-label="Total">₹{(i.unitPrice * i.quantity).toFixed(2)}</td>
+                  <td data-label="Total">Rs. {(i.unitPrice * i.quantity).toFixed(2)}</td>
                   <td data-label="">
                     <button type="button" className="btn btn-danger btn-sm" onClick={() => removeItem(i.productId, i.variantId)}>Remove</button>
                   </td>
@@ -75,7 +75,7 @@ export default function Cart() {
       </div>
       <div className="cart-actions" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
         <Link to="/" className="btn btn-secondary">Continue shopping</Link>
-        <div style={{ fontSize: '1.25rem', fontWeight: 600 }}>Total: ₹{totalAmount.toFixed(2)}</div>
+        <div style={{ fontSize: '1.25rem', fontWeight: 600 }}>Total: Rs. {totalAmount.toFixed(2)}</div>
         <Link to="/checkout" className="btn btn-primary">Proceed to checkout</Link>
       </div>
     </section>

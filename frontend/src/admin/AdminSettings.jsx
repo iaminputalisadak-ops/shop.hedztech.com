@@ -175,11 +175,11 @@ export default function AdminSettings() {
             type="text"
             value={whatsappUrl}
             onChange={(e) => setWhatsappUrl(e.target.value)}
-            placeholder="https://wa.me/9779800000000"
+            placeholder="https://wa.me/9779708962308"
             style={{ width: '100%' }}
           />
           <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-            Example: <code>https://wa.me/9779800000000</code> — any valid WhatsApp link works.
+            Example: <code>https://wa.me/9779708962308</code> — any valid WhatsApp link works.
           </span>
         </div>
         <button className="btn btn-primary" onClick={saveWhatsApp} disabled={savingWhatsapp}>

@@ -97,7 +97,7 @@ export default function SecurePayment() {
             <Row label="Order ID" value={order?.id ? `#${order.id}` : order?.order_number} />
             <Row label="Product" value={items?.[0]?.product_name || '—'} />
             <Row label="Quantity" value={String(items?.reduce((s, i) => s + Number(i.quantity || 0), 0) || 1)} />
-            <Row label="Total Amount" value={<span style={{ fontWeight: 900, color: 'var(--success)' }}>₹{Number(order?.total_amount || order?.total || 0).toFixed(2)}</span>} />
+            <Row label="Total Amount" value={<span style={{ fontWeight: 900, color: 'var(--success)' }}>Rs. {Number(order?.total_amount || order?.total || 0).toFixed(2)}</span>} />
             <Row
               label="Purchase Status"
               value={<span style={{ fontSize: 13, color: 'var(--success)', fontWeight: 800 }}>Pending Verification (Will Be Approved Within 30 Minutes)</span>}
@@ -145,13 +145,13 @@ export default function SecurePayment() {
               <span style={{ color: 'var(--text-muted)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                 {i.product_name}{i.variant_name ? ` (${i.variant_name})` : ''} × {i.quantity}
               </span>
-              <span style={{ fontWeight: 700 }}>₹{Number(i.total_price).toFixed(2)}</span>
+              <span style={{ fontWeight: 700 }}>Rs. {Number(i.total_price).toFixed(2)}</span>
             </div>
           ))}
           {items.length > 3 && <div style={{ color: 'var(--text-muted)', fontSize: 13 }}>+ {items.length - 3} more items…</div>}
           <div style={{ borderTop: '1px solid var(--border)', paddingTop: 10, display: 'flex', justifyContent: 'space-between' }}>
             <span style={{ fontWeight: 800 }}>Total Amount</span>
-            <span style={{ fontWeight: 900, color: 'var(--accent)' }}>₹{Number(order?.total_amount || order?.total || 0).toFixed(2)}</span>
+            <span style={{ fontWeight: 900, color: 'var(--accent)' }}>Rs. {Number(order?.total_amount || order?.total || 0).toFixed(2)}</span>
           </div>
         </div>
       </div>

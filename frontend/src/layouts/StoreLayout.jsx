@@ -137,15 +137,25 @@ export default function StoreLayout() {
             <div className="header-contact header-contact-desktop">
               <span className="header-contact-icon"><PhoneIcon /></span>
               <span>Need help? Call or WhatsApp</span>
-              <a href={`tel:${(s.contact_phone || '+977 9800000000').replace(/\s/g, '')}`} className="header-contact-phone">{s.contact_phone || '+977 9800000000'}</a>
+              <a href={`tel:${(s.contact_phone || '+977 9708962308').replace(/\s/g, '')}`} className="header-contact-phone">{s.contact_phone || '+977 9708962308'}</a>
+              <a
+                href={s.whatsapp_url || 'https://wa.me/9779708962308'}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat on WhatsApp"
+                title="Chat on WhatsApp"
+                style={{ color: '#25D366', display: 'inline-flex', alignItems: 'center', marginLeft: 8 }}
+              >
+                <WhatsAppIcon />
+              </a>
             </div>
             <Link to="/category/windows" className="header-top-offers header-top-offers-desktop">
               <MenuIcon />
               <span>TOP OFFERS!</span>
             </Link>
-            <a href={`tel:${(s.contact_phone || '+977 9800000000').replace(/\s/g, '')}`} className="header-contact-mobile" aria-label="Call">
+            <a href={`tel:${(s.contact_phone || '+977 9708962308').replace(/\s/g, '')}`} className="header-contact-mobile" aria-label="Call">
               <span className="header-contact-mobile-icon"><PhoneIcon /></span>
-              <span className="header-contact-mobile-number">{s.contact_phone || '+977 9800000000'}</span>
+              <span className="header-contact-mobile-number">{s.contact_phone || '+977 9708962308'}</span>
             </a>
           </div>
         </div>
@@ -269,7 +279,7 @@ export default function StoreLayout() {
               </div>
               <div className="footer-contact-item">
                 <PhoneIcon />
-                <a href={`tel:${(s.contact_phone || '').replace(/\s/g, '')}`}>{s.contact_phone || '+977 9800000000'}</a>
+                <a href={`tel:${(s.contact_phone || '').replace(/\s/g, '')}`}>{s.contact_phone || '+977 9708962308'}</a>
               </div>
               <div className="footer-contact-item">
                 <EnvelopeIcon />

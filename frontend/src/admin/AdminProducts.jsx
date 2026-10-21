@@ -312,7 +312,7 @@ export default function AdminProducts() {
                      </td>
                     <td><strong>{p.name}</strong></td>
                     <td>{p.category_name}</td>
-                    <td>₹{p.price_min}{p.price_max > p.price_min ? ` – ₹${p.price_max}` : ''}</td>
+                    <td>Rs. {p.price_min}{p.price_max > p.price_min ? ` – Rs. ${p.price_max}` : ''}</td>
                     <td>
                       {placeholder ? (
                         <span style={{ fontSize: '0.75rem', color: 'var(--warning)', display: 'flex', alignItems: 'center', gap: 4 }}>

@@ -44,7 +44,7 @@ export default function AdminOrders() {
                       {o.customer_email ? <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{o.customer_email}</div> : null}
                       {o.customer_phone ? <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{o.customer_phone}</div> : null}
                     </td>
-                    <td>₹{Number(o.total_amount || 0).toFixed(2)}</td>
+                    <td>Rs. {Number(o.total_amount || 0).toFixed(2)}</td>
                     <td>{o.status}</td>
                     <td>
                       <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{o.payment_method || '—'}</div>

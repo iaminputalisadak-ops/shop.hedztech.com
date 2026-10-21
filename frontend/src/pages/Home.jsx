@@ -196,7 +196,7 @@ export default function Home() {
             areaServed: { '@type': 'Country', name: 'Nepal' },
             contactPoint: [{
               '@type': 'ContactPoint',
-              telephone: '+977-9800000000',
+              telephone: '+977-9708962308',
               email: 'support@nepaltechguard.com',
               contactType: 'customer service',
               areaServed: 'NP',
@@ -447,7 +447,7 @@ function ProductCard({ product }) {
   const prices = variants.map((v) => Number(v.price)).filter((n) => Number.isFinite(n));
   const minPrice = prices.length ? Math.min(...prices) : Number(product.price_min || 0);
   const maxPrice = prices.length ? Math.max(...prices) : Number(product.price_max || minPrice);
-  const displayPrice = maxPrice > minPrice ? `â‚¹${minPrice} â€“ â‚¹${maxPrice}` : `â‚¹${minPrice}`;
+  const displayPrice = maxPrice > minPrice ? `Rs. ${minPrice} - Rs. ${maxPrice}` : `Rs. ${minPrice}`;
   const original = Number(product.original_price || variants?.[0]?.original_price || 0);
   const hasDiscount = original > 0 && original > minPrice;
   const productUrl = product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`;
@@ -484,7 +484,7 @@ function ProductCard({ product }) {
             <span style={{ fontWeight: 700, color: 'var(--accent)' }}>{displayPrice}</span>
             {hasDiscount && (
               <span style={{ fontSize: 13, color: 'var(--text-muted)', textDecoration: 'line-through' }}>
-                â‚¹{original}
+                Rs. {original}
               </span>
             )}
           </div>
