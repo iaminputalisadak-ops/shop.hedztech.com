@@ -16,6 +16,19 @@ try {
 if (!is_array($settings)) {
     $settings = getDefaultSettings();
 }
+// Payment QR was uploaded on localhost (img_*.jpg) and the file never reached
+// the live server. Point it at the live domain if the file exists there,
+// otherwise blank it so the payment page shows "not set" instead of a broken img.
+if (!empty($settings['payment_qr_image_url'])) {
+    $qr = (string) $settings['payment_qr_image_url'];
+    if (uploadFsPath($qr) !== '') {
+        $settings['payment_qr_image_url'] = versionedImageUrl((string) rewriteMediaUrl($qr));
+    } elseif (preg_match('#^https?://#', $qr) && strpos($qr, 'localhost') === false && strpos($qr, '127.0.0.1') === false) {
+        // External hosted QR - keep as-is
+    } else {
+        $settings['payment_qr_image_url'] = '';
+    }
+}
 echo json_encode(['success' => true, 'data' => $settings]);
 
 function getDefaultSettings(): array {

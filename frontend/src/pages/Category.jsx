@@ -120,10 +120,11 @@ export default function Category() {
                     transition={{ duration: 0.3 }}
                   >
                        {p.image_url && (
-                         <div style={{ aspectRatio: 1 / 1, width: '100%', borderRadius: 8, marginBottom: 12, overflow: 'hidden', background: 'var(--surface2)' }}>
+                         <div className="product-thumb" style={{ aspectRatio: 1 / 1, width: '100%', borderRadius: 8, marginBottom: 12, overflow: 'hidden', background: 'var(--surface2)' }}>
                            <img
+                             className="product-thumb-img"
                              src={p.image_url}
-                             alt=""
+                             alt={p.name}
                              style={{ width: '100%', height: '100%', objectFit: 'contain' }}
                              loading="lazy"
                              onError={(e) => {

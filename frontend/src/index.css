@@ -1590,11 +1590,7 @@ table tr:hover td {
 }
 @media (max-width: 600px) {
   .product-grid,
-  .home-category-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; }
-}
-@media (max-width: 400px) {
-  .product-grid,
-  .home-category-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .home-category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
 }
 
 @media (max-width: 768px) {
@@ -1670,7 +1666,7 @@ table tr:hover td {
   .home-banner-subtitle { font-size: 0.9rem; }
   .product-title { font-size: 1.25rem; }
   .product-price-current { font-size: 1.5rem; }
-  .product-related-grid { grid-template-columns: 1fr; }
+  .product-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .product-related-card h3 { font-size: 0.9rem; }
   .btn-buy-now { width: 100%; justify-content: center; padding: 0.75rem 1.5rem; font-size: 1rem; }
   .footer-payment-icon { width: 36px; height: 36px; font-size: 0.6rem; }
@@ -1799,4 +1795,93 @@ table tr:hover td {
   position: relative;
   z-index: 2;
   pointer-events: auto;
+}
+/* ========== MOBILE IMAGE AND CONTAINER RESPONSIVE FIXES ==========
+   Measured problem (390px phone, before this block):
+   - .product-grid collapsed to 1 column (366px), so each card was 366px wide
+     and its inline aspect-ratio:1/1 thumb rendered 325x325px (card 472px tall).
+   - The old rules targeted .product-card-image, a class the Home/Category
+     cards do not use (they use .product-thumb + inline styles), so they
+     never took effect.
+   Fix: 2-column grids on phones, 4/3 thumbs, tighter card padding/type,
+   capped product-detail image. Inline styles are beaten with !important
+   only where the JSX sets padding / aspect-ratio inline. */
+img { max-width: 100%; }
+.product-grid > *,
+.home-category-grid > *,
+.product-related-grid > * { min-width: 0; }
+
+@media (max-width: 768px) {
+  .product-grid,
+  .home-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.75rem;
+  }
+  /* Card containers (padding is inline in Home.jsx/Category.jsx cardStyle) */
+  .product-grid a,
+  .home-category-grid a {
+    padding: 0.625rem !important;
+    border-radius: 12px;
+  }
+  .home-category-card { padding: 0.625rem; }
+  /* Product thumbs: 4/3 instead of the inline square, so they stay shallow */
+  .product-thumb,
+  .product-card-image {
+    aspect-ratio: 4 / 3 !important;
+    margin-bottom: 0.5rem !important;
+    max-height: 180px;
+  }
+  .product-thumb-img,
+  .product-thumb img,
+  .product-card-image img {
+    width: 100%;
+    height: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    padding: 0.25rem;
+  }
+  .product-grid h3,
+  .home-category-grid h3 { font-size: 0.85rem; line-height: 1.3; margin-bottom: 4px; }
+  .home-category-card p {
+    font-size: 0.78rem;
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .home-category-img {
+    height: 84px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+  }
+  .home-category-img img { padding: 6px; }
+  .product-grid .btn,
+  .home-category-grid .btn { padding: 0.45rem 0.5rem; font-size: 0.8rem; margin-top: 8px !important; }
+  /* Product detail: full-width square (366x366) pushed all content below fold */
+  .product-image-wrap {
+    aspect-ratio: 4 / 3;
+    max-height: 320px;
+  }
+  .product-image { padding: 0.5rem; }
+  .product-related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.75rem;
+  }
+  .product-related-card { padding: 0.625rem; }
+  .product-related-card img,
+  .product-related-placeholder { aspect-ratio: 4 / 3; }
+  .product-related-card h3 { font-size: 0.82rem; }
+}
+
+@media (max-width: 480px) {
+  .product-grid,
+  .home-category-grid { gap: 0.5rem; }
+  .product-thumb,
+  .product-card-image { max-height: 150px; }
+  .product-thumb-img,
+  .product-thumb img,
+  .product-card-image img { max-height: 150px; }
+  .product-image-wrap { max-height: 260px; }
+  .home-category-img { height: 72px; }
 }

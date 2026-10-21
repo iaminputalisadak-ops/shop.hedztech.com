@@ -28,6 +28,14 @@ Options -Indexes
   # Older nested /backend/api/* copies still exist; keep them reachable.
   RewriteRule ^backend/api/(.*)$ /backend/api/$1 [L]
   RewriteRule ^backend/admin/(.*)$ /backend/admin/$1 [L]
+  # Serve a real file sitting in /uploads/ directly (cat-*.jpg, hero-shop.jpg...);
+  # only fall through to backend/uploads for generated product images etc.
+  RewriteCond %{DOCUMENT_ROOT}/uploads/$1 -f
+  RewriteRule ^uploads/(.*)$ - [L]
+  # Missing image files get a real 404 - never index.php HTML (Cloudflare
+  # previously cached that HTML as if it were the image, breaking <img> tags).
+  RewriteCond %{DOCUMENT_ROOT}/backend/uploads/$1 !-f
+  RewriteRule ^uploads/.*\.(jpe?g|png|webp|gif|svg)$ - [R=404,L]
   RewriteRule ^uploads/(.*)$ /backend/uploads/$1 [L]
 
   RewriteRule ^sitemap\.php$ /backend/sitemap.php [L]

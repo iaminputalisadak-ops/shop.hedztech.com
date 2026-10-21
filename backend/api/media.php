@@ -10,6 +10,20 @@ function publicSiteBase(): string {
     return $scheme . '://' . $host;
 }
 
+/**
+ * Append a version query so Cloudflare/browsers fetch the real image instead
+ * of an old cached HTML response (from when /uploads/* fell through to index.php).
+ */
+function versionedImageUrl(string $url): string {
+    if ($url === '' || strpos($url, 'cover.php') !== false || strpos($url, '?v=') !== false) {
+        return $url;
+    }
+    if (strpos($url, '/uploads/') === false) {
+        return $url;
+    }
+    return $url . (strpos($url, '?') !== false ? '&' : '?') . 'v=img3';
+}
+
 function rewriteMediaUrl(?string $url): ?string {
     if ($url === null || $url === '') {
         return $url;
@@ -79,6 +93,9 @@ function coverUrl(string $title, string $slug = ''): string {
 }
 
 function categoryCoverFile(string $slug): ?string {
+    // First block: dedicated cat-*.jpg covers (in backend/uploads + frontend/dist/uploads).
+    // Second block: categories without a dedicated cover reuse an already-generated
+    // product image from that category (/uploads/products/*.jpg, 197 files exist).
     $map = [
         'windows' => '/uploads/cat-windows.jpg',
         'windows-enterprise' => '/uploads/cat-windows-enterprise.jpg',
@@ -98,7 +115,24 @@ function categoryCoverFile(string $slug): ?string {
         'design-editing' => '/uploads/cat-creative.jpg',
         'design-architecture-software' => '/uploads/cat-creative.jpg',
         'vmware-virtualization' => '/uploads/cat-vmware.jpg',
-        'parallel-desktop' => '/uploads/cat-vmware.jpg',
+        // No dedicated cover -> generated product image from the category
+        'server-sql' => '/uploads/products/server-2022-standard-datacenter-2pc.jpg',
+        'power-bi' => '/uploads/products/power-bi-pro-lifetime.jpg',
+        'cloud-storage' => '/uploads/products/google-drive-2tb.jpg',
+        'coreldraw' => '/uploads/products/coreldraw-2024-pcmac.jpg',
+        'streaming-subscriptions' => '/uploads/products/netflix-premium-5screens-12m.jpg',
+        'utility-software' => '/uploads/products/ccleaner-pro-1pc-1y.jpg',
+        'accounting-software' => '/uploads/products/quickbooks-enterprise-2024-us.jpg',
+        'creative-video-tools' => '/uploads/products/invideo-12m.jpg',
+        'ai-others' => '/uploads/products/chatgpt-1month.jpg',
+        'installation-services' => '/uploads/products/installation-photoshop-2021.jpg',
+        'lumion' => '/uploads/products/lumion-pro-1year.jpg',
+        'parallel-desktop' => '/uploads/products/parallel-20-pro.jpg',
+        'grammarly' => '/uploads/products/grammarly-1year.jpg',
+        'invideo' => '/uploads/products/invideo-12m.jpg',
+        'canva' => '/uploads/products/canva-pro-1y.jpg',
+        'nitro' => '/uploads/products/nitro-pro-14.jpg',
+        'other' => '/uploads/product-default.jpg',
     ];
     return $map[$slug] ?? null;
 }
@@ -144,7 +178,7 @@ function productImageUrl(?string $url, string $name, string $slug = ''): string 
     //    is treated as missing and falls through to the generated asset.
     if (isAdminUpload($url)) {
         if (uploadFsPath($url) !== '') {
-            return rewriteMediaUrl($url);
+            return versionedImageUrl((string) rewriteMediaUrl($url));
         }
         $url = null;
     }
@@ -157,7 +191,7 @@ function productImageUrl(?string $url, string $name, string $slug = ''): string 
             $url = null; // dangling local path -> treat as missing
         }
         if ($url !== null) {
-            return $url;
+            return versionedImageUrl($url);
         }
     }
 
@@ -165,7 +199,7 @@ function productImageUrl(?string $url, string $name, string $slug = ''): string 
     //    This is the primary integration point for the Pillow-generated catalog images.
     $asset = generatedAssetPath($slug);
     if ($asset !== '') {
-        return publicSiteBase() . $asset;
+        return versionedImageUrl(publicSiteBase() . $asset);
     }
 
     // 4. Fallback: dynamic SVG cover (always valid, never 404s).
@@ -173,12 +207,24 @@ function productImageUrl(?string $url, string $name, string $slug = ''): string 
 }
 
 function categoryImageUrl(?string $url, string $name, string $slug = ''): string {
+    // DB stores /uploads/default-category.webp for every category, but that file
+    // does not exist (request falls through to index.php HTML -> broken <img>).
+    // Ignore generic placeholders and dangling uploads, then use the real cover.
+    if (isGenericMedia($url)) {
+        $url = null;
+    }
     if (isAdminUpload($url)) {
-        return rewriteMediaUrl($url);
+        if (uploadFsPath($url) !== '') {
+            return versionedImageUrl((string) rewriteMediaUrl($url));
+        }
+        $url = null;
+    }
+    if ($url !== null && $url !== '' && strpos($url, 'cover.php') === false) {
+        return versionedImageUrl($url);
     }
     $file = categoryCoverFile($slug);
     if ($file) {
-        return publicSiteBase() . $file;
+        return versionedImageUrl(publicSiteBase() . $file);
     }
     return coverUrl($name !== '' ? $name : $slug, $slug);
 }

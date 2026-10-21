@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef, Suspense } from 'react';
+﻿import React, { useEffect, useState, useRef, Suspense } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
 import { categories, products } from '../api';
@@ -11,7 +11,7 @@ import { useCart } from '../context/CartContext';
 
 const BANNER_TITLE = 'Genuine Software & License Keys';
 const BANNER_TITLE_WORDS = ['Genuine', 'Software', '&', 'License', 'Keys'];
-const BANNER_SUBTITLE = 'Windows • MS Office • Antivirus • Adobe – Instant delivery, secure payment';
+const BANNER_SUBTITLE = 'Windows â€¢ MS Office â€¢ Antivirus â€¢ Adobe â€“ Instant delivery, secure payment';
 const DEFAULT_DESC = 'Buy genuine Windows, MS Office, Antivirus & Adobe license keys in Nepal. Instant delivery via WhatsApp, SMS & Email. Trusted since 2024.';
 
 const sectionStyle = { padding: '2rem 1.5rem', maxWidth: 1200, margin: '0 auto' };
@@ -36,7 +36,7 @@ const FALLBACK_PRODUCTS = [
   { id: 1, name: 'Windows 11 Pro Retail Key', price_min: 549, original_price: 11489, variants: [{ price: 549 }], category_slug: 'windows' },
   { id: 2, name: 'Windows 10 Pro Retail Key', price_min: 549, original_price: 8900, variants: [{ price: 549 }], category_slug: 'windows' },
   { id: 3, name: 'MS Office 2021 Pro Plus', price_min: 449, original_price: 0, variants: [{ price: 449 }], category_slug: 'ms-office' },
-  { id: 4, name: 'Office 365 Pro Plus – 5 Devices', price_min: 349, original_price: 6499, variants: [{ price: 349 }], category_slug: 'ms-office' },
+  { id: 4, name: 'Office 365 Pro Plus â€“ 5 Devices', price_min: 349, original_price: 6499, variants: [{ price: 349 }], category_slug: 'ms-office' },
   { id: 5, name: 'Quick Heal Total Security 1 Year', price_min: 1299, original_price: 0, variants: [{ price: 1299 }], category_slug: 'antivirus' },
   { id: 6, name: 'K7 Total Security 1 User 1 Year', price_min: 499, original_price: 0, variants: [{ price: 499 }], category_slug: 'antivirus' },
 ];
@@ -138,7 +138,7 @@ export default function Home() {
           <h1 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.5rem' }}>
             Search results for &quot;{searchQuery}&quot;
           </h1>
-          <Link to="/" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>← Back to home</Link>
+          <Link to="/" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>â† Back to home</Link>
         </div>
         {searchLoading ? (
           <div className="loading-pulse">
@@ -205,7 +205,7 @@ export default function Home() {
           },
         ]}
       />
-      {/* Hero – full viewport with 3D background */}
+      {/* Hero â€“ full viewport with 3D background */}
       <section className="home-hero">
         <div className="home-hero-bg">
           <Suspense fallback={null}>
@@ -222,7 +222,7 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="home-hero-label"
           >
-            Nepal TechGuard — Trusted Since 2024
+            Nepal TechGuard â€” Trusted Since 2024
           </motion.div>
           <div className="home-hero-title">
             {BANNER_TITLE_WORDS.map((word, i) => (
@@ -317,7 +317,7 @@ export default function Home() {
             Nepal TechGuard is your trusted source for genuine Windows, MS Office, Antivirus, and Adobe license keys. We deliver instantly via WhatsApp, SMS, and email within 60 seconds of purchase. Every key comes with a satisfaction guarantee and local support.
           </p>
           <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
-            Whether you need a Windows 11 Pro license, Office 2024 Professional Plus, or Quick Heal antivirus protection, we offer genuine product keys at competitive prices across Nepal. Our instant delivery means you get your activation key the same minute — no waiting for physical shipment.
+            Whether you need a Windows 11 Pro license, Office 2024 Professional Plus, or Quick Heal antivirus protection, we offer genuine product keys at competitive prices across Nepal. Our instant delivery means you get your activation key the same minute â€” no waiting for physical shipment.
           </p>
           <p style={{ lineHeight: 1.7 }}>
             We also help with <Link to="/blog">software licensing guides, activation troubleshooting, and security best practices</Link> so you can make confident purchasing decisions. Browse by category below to find the perfect license for your Windows PC, Mac, or mobile device.
@@ -325,7 +325,7 @@ export default function Home() {
         </div>
       </motion.section>
 
-      {/* Categories – scroll reveal with 3D animated background */}
+      {/* Categories â€“ scroll reveal with 3D animated background */}
       <Section3DBg className={sectionClassName} style={{ ...sectionStyle, paddingTop: '3rem', paddingBottom: '3rem' }}>
         <motion.section
           initial={{ opacity: 0 }}
@@ -340,7 +340,7 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.75rem', fontWeight: 700, marginBottom: '0.5rem' }}>Nepal TechGuard</h2>
-            <p style={{ color: 'var(--text-muted)', fontSize: '1rem' }}>Genuine Windows, MS Office & Antivirus License Keys – Instant delivery</p>
+            <p style={{ color: 'var(--text-muted)', fontSize: '1rem' }}>Genuine Windows, MS Office & Antivirus License Keys â€“ Instant delivery</p>
           </motion.div>
           <h2 style={titleStyle}>Shop by category</h2>
           <motion.div
@@ -357,7 +357,7 @@ export default function Home() {
         </motion.section>
       </Section3DBg>
 
-      {/* Featured products – scroll reveal */}
+      {/* Featured products â€“ scroll reveal */}
       <motion.section
         className={sectionClassName}
         style={sectionStyle}
@@ -427,9 +427,9 @@ function CategoryCard({ category }) {
         >
           <motion.div className="home-category-img" whileHover={{ scale: 1.03 }} transition={{ duration: 0.3 }}>
             {category.image_url ? (
-              <img src={category.image_url} alt="" />
+              <img src={category.image_url} alt="Nepal TechGuard" />
             ) : (
-              <span className="home-category-icon">📦</span>
+              <span className="home-category-icon">ðŸ“¦</span>
             )}
           </motion.div>
           <h3>{category.name}</h3>
@@ -447,7 +447,7 @@ function ProductCard({ product }) {
   const prices = variants.map((v) => Number(v.price)).filter((n) => Number.isFinite(n));
   const minPrice = prices.length ? Math.min(...prices) : Number(product.price_min || 0);
   const maxPrice = prices.length ? Math.max(...prices) : Number(product.price_max || minPrice);
-  const displayPrice = maxPrice > minPrice ? `₹${minPrice} – ₹${maxPrice}` : `₹${minPrice}`;
+  const displayPrice = maxPrice > minPrice ? `â‚¹${minPrice} â€“ â‚¹${maxPrice}` : `â‚¹${minPrice}`;
   const original = Number(product.original_price || variants?.[0]?.original_price || 0);
   const hasDiscount = original > 0 && original > minPrice;
   const productUrl = product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`;
@@ -463,10 +463,11 @@ function ProductCard({ product }) {
           transition={{ duration: 0.3 }}
         >
            {product.image_url && (
-             <div style={{ aspectRatio: 1 / 1, width: '100%', borderRadius: 8, marginBottom: 12, overflow: 'hidden', background: 'var(--surface2)' }}>
+             <div className="product-thumb" style={{ aspectRatio: 1 / 1, width: '100%', borderRadius: 8, marginBottom: 12, overflow: 'hidden', background: 'var(--surface2)' }}>
                <motion.img
+                 className="product-thumb-img"
                  src={product.image_url}
-                 alt=""
+                 alt="Nepal TechGuard"
                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
                  loading="lazy"
                  onError={(e) => {
@@ -483,7 +484,7 @@ function ProductCard({ product }) {
             <span style={{ fontWeight: 700, color: 'var(--accent)' }}>{displayPrice}</span>
             {hasDiscount && (
               <span style={{ fontSize: 13, color: 'var(--text-muted)', textDecoration: 'line-through' }}>
-                ₹{original}
+                â‚¹{original}
               </span>
             )}
           </div>
