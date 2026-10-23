@@ -73,6 +73,7 @@ export default function Category() {
       <SEO
         title={`${category.name} License Keys - Buy Online in Nepal`}
         description={categoryDesc}
+        keywords={`${category.name}, ${category.name} license key Nepal, buy ${category.name} Nepal, genuine ${category.name}, ${category.name} price Nepal, software license Nepal`}
         canonicalPath={canonicalPath}
         type="website"
         jsonLd={[categoryItemList, {

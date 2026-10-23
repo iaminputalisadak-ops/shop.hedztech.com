@@ -127,6 +127,7 @@ const productFaqJsonLd = {
         image={product.image_url}
         canonicalPath={canonicalPath}
         type="product"
+        keywords={`${product.name}, ${product.category_name}, ${product.brand_name || ''}, buy ${product.name} Nepal, genuine ${product.name}, ${product.name} price Nepal, software license Nepal`}
         jsonLd={combinedJsonLd}
       />
       {/* Breadcrumbs */}
@@ -230,6 +231,47 @@ const productFaqJsonLd = {
         </div>
       </div>
 
+      {/* Product Description for SEO */}
+      {(product.description || product.short_description) && (
+        <section className="product-description-section" style={{ marginTop: '2rem', padding: '1.5rem', background: 'var(--surface)', borderRadius: 'var(--radius)', border: '1px solid var(--border)' }}>
+          <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', marginBottom: '1rem', color: 'var(--text)' }}>
+            Product Description
+          </h2>
+          {product.short_description && (
+            <p style={{ color: 'var(--text-muted)', fontStyle: 'italic', marginBottom: '1rem', lineHeight: 1.6 }}>
+              {product.short_description}
+            </p>
+          )}
+          {product.description && (
+            <div style={{ color: 'var(--text)', lineHeight: 1.7, whiteSpace: 'pre-wrap' }}>
+              {product.description}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* FAQ Section for SEO */}
+      <section className="product-faq-section" style={{ marginTop: '2rem', padding: '1.5rem', background: 'var(--surface)', borderRadius: 'var(--radius)', border: '1px solid var(--border)' }}>
+        <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', marginBottom: '1rem', color: 'var(--text)' }}>
+          Frequently Asked Questions
+        </h2>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          {[
+            { q: 'Is this a genuine license key?', a: 'Yes, all keys sold by Nepal TechGuard are genuine and verified for online activation.' },
+            { q: 'How do I receive the key?', a: 'After purchase, the license key is delivered instantly via WhatsApp, SMS, and email within 60 seconds.' },
+            { q: 'Can I transfer this license?', a: 'This depends on the license type (Retail vs OEM). Check the product details or contact us for clarification.' },
+            { q: 'Do I get a refund if the key does not work?', a: 'We offer a money-back guarantee if the key cannot be activated. Contact our support within 7 days of purchase.' },
+            { q: 'How long does activation take?', a: 'Activation typically takes a few minutes. Our support team is available 24/7 to assist with any issues.' },
+            { q: 'Is there a warranty?', a: 'Yes, we offer a satisfaction guarantee. If you encounter any issues with activation, our team will provide assistance or replacement.' },
+          ].map((faq, i) => (
+            <details key={i} style={{ padding: '0.75rem', background: 'var(--surface2)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)' }}>
+              <summary style={{ fontWeight: 600, cursor: 'pointer', color: 'var(--text)' }}>{faq.q}</summary>
+              <p style={{ marginTop: '0.5rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
       {/* Related products */}
       {related.length > 0 && (
         <section className="product-related">
@@ -240,10 +282,10 @@ const productFaqJsonLd = {
             {related.slice(0, 4).map((p) => (
                <Link key={p.id} to={productUrl(p)} className="product-related-card">
                  {p.image_url ? (
-                   <img 
-                     src={p.image_url} 
-                     alt="" 
-                     loading="lazy"
+                    <img 
+                      src={p.image_url} 
+                      alt={p.name} 
+                      loading="lazy"
                      onError={(e) => {
                        e.target.onerror = null;
                        e.target.src = '/api/cover.php';

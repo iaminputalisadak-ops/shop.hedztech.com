@@ -64,7 +64,7 @@ export default function BlogIndex() {
           >
             <div style={{ aspectRatio: '16 / 9', background: 'var(--surface2)', borderBottom: '1px solid var(--border)' }}>
               {p.coverImage ? (
-                <img src={p.coverImage} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={p.coverImage} alt={p.title} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               ) : null}
             </div>
             <div style={{ padding: '1rem' }}>

@@ -102,7 +102,7 @@ export default function BlogPost() {
       <article className="card" style={{ overflow: 'hidden' }}>
         {post.coverImage ? (
           <div style={{ aspectRatio: '16 / 9', background: 'var(--surface2)', borderBottom: '1px solid var(--border)' }}>
-            <img src={post.coverImage} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+            <img src={post.coverImage} alt={post.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
         ) : null}
         <div style={{ padding: '1.5rem' }}>

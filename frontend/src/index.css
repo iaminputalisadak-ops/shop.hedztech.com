@@ -155,7 +155,9 @@ input, textarea, select {
   justify-content: center;
   gap: 0.25em 0.4em;
   line-height: 1.1;
-  margin-bottom: 1.25rem;
+  margin: 0 0 1.25rem;
+  font-size: inherit;
+  font-weight: inherit;
 }
 .home-hero-word {
   font-family: var(--font-head);

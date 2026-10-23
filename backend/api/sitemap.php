@@ -76,6 +76,8 @@ foreach ([
     dirname(__DIR__, 2) . '/frontend/public/blog-posts.json',
     dirname(__DIR__, 2) . '/frontend/dist/assets/blog-posts.json',
     __DIR__ . '/../assets/blog-posts.json',
+    __DIR__ . '/../blog-posts.json',
+    dirname(__DIR__) . '/blog-posts.json',
 ] as $file) {
     if (is_file($file)) {
         $blogFile = $file;

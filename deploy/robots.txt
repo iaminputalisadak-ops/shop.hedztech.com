@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /uploads/
+Disallow: /admin/
+Disallow: /backend/
+Disallow: /api/
+Disallow: /search
+Disallow: /cart
+Disallow: /checkout
+
+Sitemap: https://shop.hedztech.com/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+Sitemap: https://shop.hedztech.com/sitemap.xml

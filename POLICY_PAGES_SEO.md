@@ -1,209 +1,138 @@
-# Nepal TechGuard - Policy Pages (SEO-Optimized, Comprehensive)
-
-## 1. REFUND POLICY
-
-# Refund Policy | Nepal TechGuard - Genuine Software License Keys in Nepal
-
-**Last updated:** 2026
-
-At Nepal TechGuard, we are committed to 100% customer satisfaction. This Refund Policy outlines the conditions under which refunds are issued for digital software license keys purchased from our e-commerce website. Please read this policy carefully before making a purchase.
-
-### 1. Eligibility for Refund
-
-You are eligible for a full refund if:
-- The license key fails to activate due to a defect on our side (e.g., invalid, duplicate, or revoked key).
-- You receive a product that does not match the description on our website.
-- The key is not delivered within the promised timeframe (60 seconds) and cannot be resolved.
-
-Refund requests must be submitted within 7 days of purchase. You must provide your order number and a screenshot or error message showing the activation failure.
-
-### 2. Non-Refundable Items
-
-The following are non-refundable:
-- License keys that have been successfully activated on your device.
-- Subscriptions or accounts delivered on your own email (e.g., Microsoft 365, Adobe Creative Cloud) once activated.
-- Products purchased during promotional sales or with special discount codes, unless defective.
-- Digital products that have been delivered and are working as described.
-
-### 3. Refund Process
-
-To request a refund:
-1. Contact our support team at support@nepaltechguard.com or via WhatsApp with your order number.
-2. Describe the issue and attach a screenshot of the error.
-3. Our team will verify the issue within 24 hours.
-4. If eligible, the refund will be processed within 3-5 business days.
-5. Refunds are issued to the original payment method (eSewa, Khalti, bank transfer, etc.).
-
-### 4. Replacement Alternative
-
-In many cases, we provide a free replacement key instead of a refund, which is often faster and preferred by customers. Our team will offer this option when applicable.
-
-### 5. Contact Information
-
-- Email: support@nepaltechguard.com
-- Phone/WhatsApp: +977 9708962308
-- Address: Kathmandu, Nepal
-
-Nepal TechGuard reserves the right to update this Refund Policy at any time. Changes will be posted on this page.
-
----
-
-## 2. PRIVACY POLICY
-
-# Privacy Policy | Nepal TechGuard - Data Protection & Customer Privacy
-
-**Last updated:** 2026
-
-Nepal TechGuard ("we", "us", "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and safeguard your personal information when you visit our website and purchase genuine software license keys.
-
-### 1. Information We Collect
-
-We collect the following types of information:
-- **Personal identification:** Name, email address, phone number.
-- **Order information:** Product details, quantities, payment proof uploads.
-- **Technical data:** IP address, browser type, device information, and usage analytics.
-
-### 2. How We Use Your Information
-
-We use your information to:
-- Process and fulfill your orders and deliver license keys.
-- Communicate with you about your order, support, and updates.
-- Improve our website, products, and customer service.
-- Comply with legal obligations and prevent fraud.
-
-### 3. Data Sharing
-
-- We do not sell or rent your personal information to third parties.
-- We may share data with payment processors (e.g., eSewa, Khalti, bank transfer) to complete transactions.
-- We may disclose information if required by law or to protect our rights and users.
-
-### 4. Data Security
-
-- We use industry-standard security measures to protect your data.
-- Payment proofs are stored securely and accessible only to authorized staff.
-- We do not store full payment card details on our servers.
-
-### 5. Cookies
-
-- We use cookies to enhance your browsing experience and analyze site traffic.
-- You can disable cookies in your browser settings, though some features may not work properly.
-
-### 6. Your Rights
-
-- You may request access, correction, or deletion of your personal data.
-- Contact us at support@nepaltechguard.com for any privacy-related requests.
-
-### 7. Contact Information
-
-- Email: support@nepaltechguard.com
-- Phone/WhatsApp: +977 9708962308
-- Address: Kathmandu, Nepal
-
-Nepal TechGuard reserves the right to update this Privacy Policy at any time. Changes will be posted on this page.
-
----
-
-## 3. TERMS OF USE
-
-# Terms of Use | Nepal TechGuard - Software License Purchase Terms
-
-**Last updated:** 2026
-
-By accessing and using Nepal TechGuard (shop.hedztech.com), you agree to comply with and be bound by the following Terms of Use. Please read them carefully before using our services.
-
-### 1. Acceptance of Terms
-
-By using this website, you accept these terms in full. If you disagree with any part of these terms, please do not use our services.
-
-### 2. Products and Services
-
-- We sell genuine software license keys for Windows, MS Office, Antivirus, Adobe, and other software.
-- All products are digital and delivered via email, WhatsApp, and SMS.
-- License terms are governed by the respective software vendors (Microsoft, Adobe, etc.).
-
-### 3. User Obligations
-
-- You must provide accurate information when placing an order.
-- You must not resell, redistribute, or share license keys beyond your license terms.
-- You must not use our services for any illegal or unauthorized purpose.
-- You are responsible for maintaining the confidentiality of your account.
-
-### 4. Pricing and Availability
-
-- Prices are listed in Nepalese Rupees (NPR) and may change without notice.
-- We reserve the right to refuse or cancel any order.
-- Product availability is subject to stock and vendor supply.
-
-### 5. Intellectual Property
-
-- All content on this website, including text, images, and logos, is owned by Nepal TechGuard or its licensors.
-- You may not reproduce or distribute content without permission.
-
-### 6. Limitation of Liability
-
-- Nepal TechGuard is not liable for any indirect, incidental, or consequential damages arising from use of our products.
-- We provide activation support but are not responsible for issues caused by user hardware or third-party software.
-
-### 7. Governing Law
-
-- These terms are governed by the laws of Nepal. Any disputes will be resolved in Kathmandu, Nepal.
-
-### 8. Contact Information
-
-- Email: support@nepaltechguard.com
-- Phone/WhatsApp: +977 9708962308
-- Address: Kathmandu, Nepal
-
-Nepal TechGuard reserves the right to update these Terms of Use at any time. Changes will be posted on this page.
-
----
-
-## 4. DISCLAIMER
-
-# Disclaimer | Nepal TechGuard - Independent Software Reseller
-
-**Last updated:** 2026
-
-Nepal TechGuard is an independent software reseller. Please read this disclaimer carefully.
-
-### 1. Affiliation
-
-- Nepal TechGuard is not affiliated with, endorsed by, or sponsored by Microsoft, Adobe, or any other software vendor.
-- Product names, logos, and trademarks belong to their respective owners.
-
-### 2. Product Authenticity
-
-- We sell genuine software license keys sourced from authorized channels.
-- All keys are verified for activation before delivery.
-- We provide a satisfaction guarantee; contact us if a key fails to activate.
-
-### 3. No Warranty
-
-- While we strive for accuracy, we make no warranties regarding the completeness or reliability of information on this website.
-- Use of our products is at your own risk.
-
-### 4. Limitation of Liability
-
-- Nepal TechGuard shall not be liable for any loss or damage arising from the use of our products or website.
-- We are not responsible for third-party software issues, hardware incompatibility, or user errors during installation.
-
-### 5. External Links
-
-- Our website may contain links to third-party sites. We are not responsible for their content or privacy practices.
-
-### 6. Contact Information
-
-- Email: support@nepaltechguard.com
-- Phone/WhatsApp: +977 9708962308
-- Address: Kathmandu, Nepal
-
-Nepal TechGuard reserves the right to update this Disclaimer at any time. Changes will be posted on this page.
-
----
-
-## SEO KEYWORDS
-
-- **Refund Policy:** refund policy Nepal, software refund, license key refund, money back guarantee software Nepal, Nepal TechGuard refund
-- **Privacy Policy:** privacy policy Nepal, data protection Nepal, software privacy, customer data Nepal TechGuard
-- **Terms of Use:** terms of use Nepal, software license terms, e-commerce terms Nepal, Nepal TechGuard terms
-- **Disclaimer:** disclaimer Nepal, software reseller disclaimer, independent reseller Nepal, Nepal TechGuard disclaimer
+#!/usr/bin/env python3
+"""
+Parse product list (tab-separated) and generate SQL INSERT statements.
+Usage: python parse_products.py input.txt > output.sql
+Input format (tab-separated):
+  Category  Product Name  Price(NPR)  Warranty  Notes
+"""
+import sys, re
+
+CAT_MAP = {
+    "Windows": "windows",
+    "Windows Bundle Keys": "bundle-keys",
+    "Win Enterprise": "windows-enterprise",
+    "Office 365": "microsoft-365-office-365",
+    "VMware": "vmware-virtualization",
+    "Power BI": "power-bi",
+    "Office 2024": "office-2024",
+    "Office 2021": "office-2021",
+    "Office 2019": "office-2019",
+    "Office 2016": "office-2016-2013-2010",
+    "Office 2013 2010": "office-2016-2013-2010",
+    "Project": "project",
+    "Visio": "visio",
+    "Visual": "utility-software",
+    "Access": "access",
+    "word Excel Powerpoint Outlook": "ms-office",
+    "Server": "server-sql",
+    "Autodesk": "design-architecture-software",
+    "Parallel Desktop": "parallel-desktop",
+    "Norton": "antivirus-security",
+    "McAfee": "antivirus-security",
+    "Youtube": "streaming-subscriptions",
+    "Gemini": "ai-others",
+    "chatgpt": "ai-others",
+    "Perplexity pro": "ai-others",
+    "Grammarly": "grammarly",
+    "DAZN": "streaming-subscriptions",
+    "Netflix": "streaming-subscriptions",
+    "Spotify": "streaming-subscriptions",
+    "Archicad": "design-architecture-software",
+    "Adobe": "adobe-products",
+    "Nitro": "nitro",
+    "CorelDRAW Key": "coreldraw",
+    "Corona": "creative-video-tools",
+    "Sketchup": "design-architecture-software",
+    "V Ray": "creative-video-tools",
+    "Camtasia": "creative-video-tools",
+    "LinkedIn": "utility-software",
+    "CCleaner": "utility-software",
+    "Macrorit": "utility-software",
+    "Aomei": "utility-software",
+    "IBM SPSS": "utility-software",
+    "Designer softwares": "design-architecture-software",
+    "InVideo": "invideo",
+    "Figma": "design-architecture-software",
+    "Capcut Pro": "creative-video-tools",
+    "Canva": "canva",
+    "Quickbook key": "accounting-software",
+    "Crack": "other",
+}
+
+def slugify(name):
+    s = name.lower().strip()
+    s = re.sub(r'[^a-z0-9]+', '-', s)
+    s = s.strip('-')
+    return s[:100]
+
+def parse_price(p):
+    p = p.replace('NPR', '').replace(',', '').replace('sold out', '').strip()
+    try:
+        return float(p)
+    except:
+        return 0
+
+def main():
+    if len(sys.argv) < 2:
+        print("Usage: python parse_products.py input.txt", file=sys.stderr)
+        sys.exit(1)
+    with open(sys.argv[1], 'r', encoding='utf-8') as f:
+        lines = f.readlines()
+
+    current_cat = None
+    products = []
+    for line in lines:
+        line = line.rstrip('\n')
+        if not line.strip():
+            continue
+        parts = [p.strip() for p in line.split('\t')]
+        if parts[0] in CAT_MAP:
+            current_cat = parts[0]
+            continue
+        if len(parts) >= 3 and parts[1] and current_cat:
+            name = parts[1]
+            price = parse_price(parts[2]) if len(parts) > 2 else 0
+            warranty = parts[3] if len(parts) > 3 else ''
+            if name and price > 0:
+                slug = slugify(name)
+                price_plus = price + 500
+                products.append({
+                    'cat': current_cat,
+                    'slug': CAT_MAP.get(current_cat, 'other'),
+                    'name': name,
+                    'slug_name': slug,
+                    'price': price_plus,
+                    'warranty': warranty,
+                })
+
+    print("USE nepal_techguard;")
+    print("SET @img = '/Nepal-TechGuard/backend/uploads/windows-10-enterprise-ltsc-2021.png';")
+    print()
+    by_cat = {}
+    for p in products:
+        by_cat.setdefault(p['slug'], []).append(p)
+
+    for cat_slug, prods in by_cat.items():
+        print(f"-- {cat_slug} ({len(prods)} products)")
+        vals = []
+        for p in prods:
+            short = (p['warranty'] + ' warranty') if p['warranty'] else 'License key'
+            name_esc = p['name'].replace("'", "''")
+            short_esc = short.replace("'", "''")
+            v = f"((SELECT id FROM categories WHERE slug='{cat_slug}' LIMIT 1), '{name_esc}', '{p['slug_name']}', '{short_esc}', {p['price']}, {p['price']}, @img, 'Generic', 'Nepal', 0, 1)"
+            vals.append(v)
+        print("INSERT INTO products (category_id, name, slug, short_description, price_min, price_max, image_url, brand_name, region, is_featured, is_active) VALUES")
+        print(",\n".join(vals) + ";")
+        print()
+
+    print("-- Add default variants for new products")
+    print("INSERT INTO product_variants (product_id, name, price, stock)")
+    print("SELECT p.id, 'Default', p.price_min, 0 FROM products p WHERE p.image_url = @img AND NOT EXISTS (SELECT 1 FROM product_variants pv WHERE pv.product_id = p.id);")
+    print()
+    print(f"-- Total products to add: {len(products)}")
+
+if __name__ == '__main__':
+    main()
+PY
+Set-Content -Path "D:\Websites\shop hedztech\scripts\parse_products.py" -Value $script -Encoding utf8
+Write-Output "created"

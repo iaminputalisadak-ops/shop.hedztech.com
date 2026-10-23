@@ -11,7 +11,7 @@ import { useCart } from '../context/CartContext';
 
 const BANNER_TITLE = 'Genuine Software & License Keys';
 const BANNER_TITLE_WORDS = ['Genuine', 'Software', '&', 'License', 'Keys'];
-const BANNER_SUBTITLE = 'Windows â€¢ MS Office â€¢ Antivirus â€¢ Adobe â€“ Instant delivery, secure payment';
+const BANNER_SUBTITLE = 'Windows • MS Office • Antivirus • Adobe – Instant delivery, secure payment';
 const DEFAULT_DESC = 'Buy genuine Windows, MS Office, Antivirus & Adobe license keys in Nepal. Instant delivery via WhatsApp, SMS & Email. Trusted since 2024.';
 
 const sectionStyle = { padding: '2rem 1.5rem', maxWidth: 1200, margin: '0 auto' };
@@ -36,7 +36,7 @@ const FALLBACK_PRODUCTS = [
   { id: 1, name: 'Windows 11 Pro Retail Key', price_min: 549, original_price: 11489, variants: [{ price: 549 }], category_slug: 'windows' },
   { id: 2, name: 'Windows 10 Pro Retail Key', price_min: 549, original_price: 8900, variants: [{ price: 549 }], category_slug: 'windows' },
   { id: 3, name: 'MS Office 2021 Pro Plus', price_min: 449, original_price: 0, variants: [{ price: 449 }], category_slug: 'ms-office' },
-  { id: 4, name: 'Office 365 Pro Plus â€“ 5 Devices', price_min: 349, original_price: 6499, variants: [{ price: 349 }], category_slug: 'ms-office' },
+  { id: 4, name: 'Office 365 Pro Plus – 5 Devices', price_min: 349, original_price: 6499, variants: [{ price: 349 }], category_slug: 'ms-office' },
   { id: 5, name: 'Quick Heal Total Security 1 Year', price_min: 1299, original_price: 0, variants: [{ price: 1299 }], category_slug: 'antivirus' },
   { id: 6, name: 'K7 Total Security 1 User 1 Year', price_min: 499, original_price: 0, variants: [{ price: 499 }], category_slug: 'antivirus' },
 ];
@@ -138,7 +138,7 @@ export default function Home() {
           <h1 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.5rem' }}>
             Search results for &quot;{searchQuery}&quot;
           </h1>
-          <Link to="/" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>â† Back to home</Link>
+          <Link to="/" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>← Back to home</Link>
         </div>
         {searchLoading ? (
           <div className="loading-pulse">
@@ -189,6 +189,16 @@ export default function Home() {
           },
           {
             '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: [
+              { '@type': 'Question', name: 'Where can I buy a genuine Windows 11 Pro key in Nepal?', acceptedAnswer: { '@type': 'Answer', text: 'You can buy a genuine Windows 11 Pro retail key online at Nepal TechGuard (shop.hedztech.com). Pay in NPR via eSewa, Khalti or bank transfer and receive your key instantly on WhatsApp, SMS and email with free activation support.' } },
+              { '@type': 'Question', name: 'How much does Microsoft Office cost in Nepal?', acceptedAnswer: { '@type': 'Answer', text: 'At Nepal TechGuard, Microsoft Office license keys in Nepal start from a few hundred rupees for promotional offers, with Office 2021 and Office 2024 Professional Plus one-time licenses and Microsoft 365 subscriptions available. Check the MS Office category for current NPR prices.' } },
+              { '@type': 'Question', name: 'How fast is delivery after I pay?', acceptedAnswer: { '@type': 'Answer', text: 'License keys are delivered digitally within a few minutes after payment verification, by email, SMS and WhatsApp anywhere in Nepal.' } },
+              { '@type': 'Question', name: 'What if my license key does not activate?', acceptedAnswer: { '@type': 'Answer', text: 'Contact Nepal TechGuard on WhatsApp at +977 9708962308 with a screenshot of the error. You get a free replacement key, or a full refund under our 7-day Refund Policy if a replacement cannot fix it.' } },
+            ],
+          },
+          {
+            '@context': 'https://schema.org',
             '@type': 'Organization',
             name: 'Nepal TechGuard',
             url: typeof window !== 'undefined' ? window.location.origin + (import.meta.env.BASE_URL || '/').replace(/\/$/, '') : '',
@@ -205,7 +215,7 @@ export default function Home() {
           },
         ]}
       />
-      {/* Hero â€“ full viewport with 3D background */}
+      {/* Hero – full viewport with 3D background */}
       <section className="home-hero">
         <div className="home-hero-bg">
           <Suspense fallback={null}>
@@ -222,9 +232,9 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="home-hero-label"
           >
-            Nepal TechGuard â€” Trusted Since 2024
+            Nepal TechGuard — Trusted Since 2024
           </motion.div>
-          <div className="home-hero-title">
+          <h1 className="home-hero-title">
             {BANNER_TITLE_WORDS.map((word, i) => (
               <motion.span
                 key={word + i}
@@ -236,7 +246,7 @@ export default function Home() {
                 {word}
               </motion.span>
             ))}
-          </div>
+          </h1>
           <motion.p
             className="home-hero-subtitle"
             initial={{ opacity: 0 }}
@@ -317,7 +327,7 @@ export default function Home() {
             Nepal TechGuard is your trusted source for genuine Windows, MS Office, Antivirus, and Adobe license keys. We deliver instantly via WhatsApp, SMS, and email within 60 seconds of purchase. Every key comes with a satisfaction guarantee and local support.
           </p>
           <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
-            Whether you need a Windows 11 Pro license, Office 2024 Professional Plus, or Quick Heal antivirus protection, we offer genuine product keys at competitive prices across Nepal. Our instant delivery means you get your activation key the same minute â€” no waiting for physical shipment.
+            Whether you need a Windows 11 Pro license, Office 2024 Professional Plus, or Quick Heal antivirus protection, we offer genuine product keys at competitive prices across Nepal. Our instant delivery means you get your activation key the same minute — no waiting for physical shipment.
           </p>
           <p style={{ lineHeight: 1.7 }}>
             We also help with <Link to="/blog">software licensing guides, activation troubleshooting, and security best practices</Link> so you can make confident purchasing decisions. Browse by category below to find the perfect license for your Windows PC, Mac, or mobile device.
@@ -325,7 +335,7 @@ export default function Home() {
         </div>
       </motion.section>
 
-      {/* Categories â€“ scroll reveal with 3D animated background */}
+      {/* Categories – scroll reveal with 3D animated background */}
       <Section3DBg className={sectionClassName} style={{ ...sectionStyle, paddingTop: '3rem', paddingBottom: '3rem' }}>
         <motion.section
           initial={{ opacity: 0 }}
@@ -340,7 +350,7 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.75rem', fontWeight: 700, marginBottom: '0.5rem' }}>Nepal TechGuard</h2>
-            <p style={{ color: 'var(--text-muted)', fontSize: '1rem' }}>Genuine Windows, MS Office & Antivirus License Keys â€“ Instant delivery</p>
+            <p style={{ color: 'var(--text-muted)', fontSize: '1rem' }}>Genuine Windows, MS Office & Antivirus License Keys – Instant delivery</p>
           </motion.div>
           <h2 style={titleStyle}>Shop by category</h2>
           <motion.div
@@ -357,7 +367,7 @@ export default function Home() {
         </motion.section>
       </Section3DBg>
 
-      {/* Featured products â€“ scroll reveal */}
+      {/* Featured products – scroll reveal */}
       <motion.section
         className={sectionClassName}
         style={sectionStyle}
@@ -400,6 +410,32 @@ export default function Home() {
         </motion.div>
       </motion.section>
 
+      {/* SEO buying guide + internal links */}
+      <section className={sectionClassName} style={sectionStyle}>
+        <div style={{ maxWidth: 860, margin: '0 auto' }}>
+          <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.4rem', fontWeight: 700, marginBottom: '1rem' }}>Buy Software License Keys Online in Nepal</h2>
+          <p style={{ lineHeight: 1.75, marginBottom: '1rem' }}>
+            Looking for a <Link to="/category/windows">Windows 11 Pro key in Nepal</Link>, a <Link to="/category/ms-office">Microsoft Office 2021 or Office 2024 license</Link>, or <Link to="/category/antivirus">antivirus for your PC</Link>? Nepal TechGuard delivers genuine activation keys anywhere in Nepal — Kathmandu, Pokhara, Chitwan, Biratnagar and beyond — within minutes of payment. Pay easily in Nepali Rupees (NPR) with eSewa, Khalti, mobile banking or bank transfer.
+          </p>
+          <h3 style={{ fontFamily: 'var(--font-head)', fontSize: '1.1rem', margin: '1.25rem 0 .5rem' }}>Most searched software in Nepal</h3>
+          <ul style={{ lineHeight: 1.9, marginLeft: '1.25rem', marginBottom: '1rem' }}>
+            <li><Link to="/category/windows">Windows 11 Pro &amp; Windows 10 Pro retail keys</Link> — lifetime activation for 1 PC</li>
+            <li><Link to="/category/ms-office">Office 2024 Professional Plus &amp; Office 2021 keys</Link> — one-time payment, no subscription</li>
+            <li><Link to="/category/ms-office">Microsoft 365 subscriptions</Link> — Word, Excel, PowerPoint on multiple devices</li>
+            <li><Link to="/category/antivirus">Antivirus license keys</Link> — Quick Heal, Kaspersky, McAfee and more</li>
+            <li><Link to="/category/design-editing">Adobe &amp; design tools</Link> — Creative Cloud, Canva Pro</li>
+          </ul>
+          <h3 style={{ fontFamily: 'var(--font-head)', fontSize: '1.1rem', margin: '1.25rem 0 .5rem' }}>How buying works</h3>
+          <p style={{ lineHeight: 1.75, marginBottom: '1rem' }}>
+            Choose your product, pay in NPR, and your key arrives on WhatsApp, SMS and email with step-by-step activation instructions. Need help first? Read our <Link to="/blog">software buying guides for Nepal</Link> and <Link to="/faq">frequently asked questions</Link>, or message us on WhatsApp at +977 9708962308.
+          </p>
+          <h3 style={{ fontFamily: 'var(--font-head)', fontSize: '1.1rem', margin: '1.25rem 0 .5rem' }}>Shop with confidence</h3>
+          <p style={{ lineHeight: 1.75 }}>
+            Every key is covered by our <Link to="/refund-policy">Refund Policy</Link> (free replacement or refund if a key cannot activate), your data is protected under our <Link to="/privacy-policy">Privacy Policy</Link>, and purchases follow our <Link to="/terms">Terms of Use</Link> and <Link to="/disclaimer">Disclaimer</Link>. That is why students, offices and IT shops across Nepal buy genuine software from Nepal TechGuard.
+          </p>
+        </div>
+      </section>
+
       {apiOffline && (
         <motion.section
           className={sectionClassName}
@@ -427,7 +463,7 @@ function CategoryCard({ category }) {
         >
           <motion.div className="home-category-img" whileHover={{ scale: 1.03 }} transition={{ duration: 0.3 }}>
             {category.image_url ? (
-              <img src={category.image_url} alt="Nepal TechGuard" />
+              <img src={category.image_url} alt={`${category.name} license keys in Nepal - Nepal TechGuard`} loading="lazy" />
             ) : (
               <span className="home-category-icon">ðŸ“¦</span>
             )}
@@ -467,7 +503,7 @@ function ProductCard({ product }) {
                <motion.img
                  className="product-thumb-img"
                  src={product.image_url}
-                 alt="Nepal TechGuard"
+                 alt={`${product.name} - buy in Nepal at Nepal TechGuard`}
                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
                  loading="lazy"
                  onError={(e) => {

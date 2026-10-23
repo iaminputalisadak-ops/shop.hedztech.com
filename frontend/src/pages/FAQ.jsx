@@ -117,6 +117,13 @@ export default function FAQPage() {
         </div>
       ))}
 
+      <div className="card" style={{ padding: '1.25rem', marginBottom: '1.25rem' }}>
+        <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.75rem' }}>Policies &amp; help</h2>
+        <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, fontSize: '0.92rem' }}>
+          Read our <Link to="/refund-policy">Refund Policy</Link> for replacement and NPR refund details, our <Link to="/privacy-policy">Privacy Policy</Link> for how your data is handled, the <Link to="/terms">Terms of Use</Link> for buying genuine keys in Nepal, and our <Link to="/disclaimer">Disclaimer</Link>. Browse <Link to="/category/windows">Windows keys</Link>, <Link to="/category/ms-office">MS Office licenses</Link> and <Link to="/category/antivirus">antivirus keys</Link>, or read the <Link to="/blog">Nepal software buying guides</Link>.
+        </p>
+      </div>
+
       <div style={{ textAlign: 'center', marginTop: '2rem', padding: '1.5rem', background: 'var(--surface2)', borderRadius: 'var(--radius)' }}>
         <p style={{ marginBottom: '0.75rem', fontWeight: 600 }}>Still have a question?</p>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
