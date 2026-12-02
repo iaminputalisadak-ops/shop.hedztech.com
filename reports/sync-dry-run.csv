@@ -1,0 +1,371 @@
+section,sheet_row,sheet_name,live_id,live_name,old_price,new_price,changed,score,notes
+MATCHED,6,chatgpt Plus in user's email for one month,201,chatgpt Plus in user's email for one month,2000.0,2000,no,1.0,
+MATCHED,7,chatgpt Plus in user's email for 12 months,202,chatgpt Plus in user's email for 12 months,16000.0,16000,no,1.0,
+MATCHED,8,Chatgpt Plus private_1 month,203,Chatgpt Plus private_1 month,2000.0,2000,no,1.0,
+MATCHED,9,Chatgpt Plus private_ 3 months,204,Chatgpt Plus private_ 3 months,4000.0,4000,no,1.0,
+MATCHED,10,Google Gemini AI pro in user's email for 12 months,205,Google Gemini AI pro in user's email for 12 months,6000.0,6000,no,1.0,
+MATCHED,11,Canva Pro shared (1 Month),206,Canva Pro shared (1 Month),500.0,500,no,1.0,
+MATCHED,12,Canva Pro shared (3 Months),207,Canva Pro shared (3 Months),1000.0,1000,no,1.0,
+MATCHED,13,Canva Pro shared (6 Months),208,Canva Pro shared (6 Months),2000.0,2000,no,1.0,
+MATCHED,14,Canva Pro shared (1 Year),209,Canva Pro shared (1 Year),4000.0,4000,no,1.0,
+MATCHED,15,Canva Pro private (1 Month),210,Canva Pro private (1 Month),2000.0,2000,no,1.0,
+MATCHED,16,Canva Pro private (3 Months),211,Canva Pro private (3 Months),4000.0,4000,no,1.0,
+MATCHED,17,Canva Pro private (6 Months),212,Canva Pro private (6 Months),8000.0,8000,no,1.0,
+MATCHED,20,Gamma AI Plus shared (1 Month),214,Gamma AI Plus shared (1 Month),1000.0,1000,no,1.0,
+MATCHED,21,Gamma AI Plus shared (3 Months),215,Gamma AI Plus shared (3 Months),2000.0,2000,no,1.0,
+MATCHED,22,Gamma AI Plus shared (6 Months),216,Gamma AI Plus shared (6 Months),4000.0,4000,no,1.0,
+MATCHED,23,Gamma AI Plus private (1 Year),217,Gamma AI Plus private (1 Year),2000.0,2000,no,1.0,
+MATCHED,24,Gamma AI Plus private (1 Month),218,Gamma AI Plus private (1 Month),4000.0,4000,no,1.0,
+MATCHED,25,Gamma AI Plus private (3 Months),219,Gamma AI Plus private (3 Months),8000.0,8000,no,1.0,
+MATCHED,26,Gamma AI Plus private (6 Months),220,Gamma AI Plus private (6 Months),16000.0,16000,no,1.0,
+MATCHED,27,Write Human Basic private (1 Year),221,Write Human Basic private (1 Year),3000.0,3000,no,1.0,
+MATCHED,28,Write Human Basic private (1 Month),222,Write Human Basic private (1 Month),6000.0,6000,no,1.0,
+MATCHED,29,Write Human Basic private (3 Months),223,Write Human Basic private (3 Months),12000.0,12000,no,1.0,
+MATCHED,30,Write Human Basic private (6 Months),224,Write Human Basic private (6 Months),24000.0,24000,no,1.0,
+MATCHED,31,Windows 10/11 Pro Retail Key (1 PC),10,Windows 10/11 Pro Retail Key (1 PC),900.0,900,no,1.0,
+MATCHED,32,Windows 10/11 Pro OEM Key (1 PC),11,Windows 10/11 Pro OEM Key (1 PC),1700.0,1700,no,1.0,
+MATCHED,33,Windows 10/11 Pro OEM Key (1 PC) >10 pcs,225,Windows 10/11 Pro OEM Key (1 PC) >10 pcs,1300.0,1300,no,1.0,
+MATCHED,34,Windows 10/11 Pro OEM Key (5 PC),226,Windows 10/11 Pro OEM Key (5 PC),7500.0,7500,no,1.0,
+MATCHED,35,Windows 10/11 Pro Education OEM,227,Windows 10/11 Pro Education OEM,1000.0,1000,no,1.0,
+MATCHED,36,Windows 11/10 Home Retail Key (5 PC),18,Windows 11/10 Home Retail Key (5 PC),8500.0,8500,no,1.0,
+MATCHED,37,Windows 7 Pro/Home MAK Key (20 PC),228,Windows 7 Pro/Home MAK Key (20 PC),4000.0,4000,no,1.0,
+MATCHED,38,Windows 10/11 Pro MAK Key (20 PC),19,Windows 10/11 Pro MAK Key (20 PC),10000.0,10000,no,1.0,
+MATCHED,39,Windows 10 Enrerprise Mac Key(20 pc),25,Windows 10 Enrerprise Mac Key(20 pc),5000.0,5000,no,1.0,
+MATCHED,40,Windows 10 Enrerprise Mac Key(50 pc),26,Windows 10 Enrerprise Mac Key(50 pc),7000.0,7000,no,1.0,
+MATCHED,41,Office 365 A3 5 users PC/MAC account and password in desktop apps with 100GB one drive Customized Name,229,Office 365 A3 5 users PC/MAC account and password in desktop apps with 100GB one drive Customized Name,1600.0,1600,no,1.0,
+MATCHED,42,Office 365 A3 pro 5 users PC/MAC account and password with desktop apps without onedrive,230,Office 365 A3 pro 5 users PC/MAC account and password with desktop apps without onedrive,1000.0,1000,no,1.0,
+MATCHED,43,Office 365 A3 5 users PC/Mac (Account+Password) in desktop apps without onedrive Customized Name,231,Office 365 A3 5 users PC/Mac (Account+Password) in desktop apps without onedrive Customized Name,1300.0,1300,no,1.0,
+MATCHED,44,Office 365 E3 (Onedrive 5TB) Account + password with copilot,29,Office 365 E3 (Onedrive 5TB) Account + password with copilot,6000.0,6000,no,1.0,
+MATCHED,45,Office 365 E3 (Onedrive 5TB) Account + password in customized name with copilot,232,Office 365 E3 (Onedrive 5TB) Account + password in customized name with copilot,7000.0,7000,no,1.0,
+MATCHED,46,Office 365 E3 Admin accounts with 25 users each with 5TB with copilot,233,Office 365 E3 Admin accounts with 25 users each with 5TB with copilot,30000.0,30000,no,1.0,
+MATCHED,47,Microsoft 365 Business Standard Key for one year with Teams,234,Microsoft 365 Business Standard Key for one year with Teams,20000.0,20000,no,1.0,
+MATCHED,48,Microsoft 365 Business Premium Nonprofit 10 users admin account and password,235,Microsoft 365 Business Premium Nonprofit 10 users admin account and password,145000.0,145000,no,1.0,
+MATCHED,49,Microsoft 365 Business Basic Nonprofit 300 users admin account and password,236,Microsoft 365 Business Basic Nonprofit 300 users admin account and password,150000.0,150000,no,1.0,
+MATCHED,50,Office 365 Personal 1TB 1Year activate user's own account (need user's login detail),237,Office 365 Personal 1TB 1Year activate user's own account (need user's login detail),8000.0,8000,no,1.0,
+MATCHED,51,Office 365 Personal 1TB 1Year Key activate user's own account (Japan works globally),238,Office 365 Personal 1TB 1Year Key activate user's own account (Japan works globally),9500.0,9500,no,1.0,
+MATCHED,52,Office 365 Family 6 users 6TB 1Year Key activate user's own account (China HK works globally),239,Office 365 Family 6 users 6TB 1Year Key activate user's own account (China HK works globally),11000.0,11000,no,1.0,
+MATCHED,53,Office 365 Family Account in user's own email 1TB 1Year (global),240,Office 365 Family Account in user's own email 1TB 1Year (global),7200.0,7200,no,1.0,
+MATCHED,54,Microsoft 365 Premium admin account with Copilot features for one year renew user's email 6 TB Onedrive For one to six people (global),241,Microsoft 365 Premium admin account with Copilot features for one year renew user's email 6 TB Onedrive For one to six people (global),11000.0,11000,no,1.0,
+MATCHED,55,Microsoft 365 Premium user for one year in user's own email 1 TB Onedrive (global),242,Microsoft 365 Premium user for one year in user's own email 1 TB Onedrive (global),7200.0,7200,no,1.0,
+MATCHED,56,office 2024 pro plus MAK/Volume key for 50 pcs,243,office 2024 pro plus MAK/Volume key for 50 pcs,50000.0,50000,no,1.0,
+MATCHED,57,office 2024 pro plus MAK/Volume key for 100 pcs,244,office 2024 pro plus MAK/Volume key for 100 pcs,80000.0,80000,no,1.0,
+MATCHED,58,office 2024 pro plus MAK/Volume key for 500 pcs,245,office 2024 pro plus MAK/Volume key for 500 pcs,100000.0,100000,no,1.0,
+MATCHED,60,Office 2024 Home and Business win /mac Bind key,39,Office 2024 Home and Business win /mac Bind key,40000.0,40000,no,1.0,
+MATCHED,62,Office 2024 Home and Student win /mac,40,Office 2024 Home and Student win /mac,20000.0,20000,no,1.0,
+MATCHED,64,Office 2021 LTSC Professional Plus MAK Key 100 PC,246,Office 2021 LTSC Professional Plus MAK Key 100 PC,70000.0,70000,no,1.0,
+MATCHED,65,Office 2021 professional plus phone key with CID,41,Office 2021 professional plus phone key with CID,1200.0,1200,no,1.0,
+MATCHED,66,Office 2021 professional plus phone key,247,Office 2021 professional plus phone key,1000.0,1000,no,1.0,
+MATCHED,67,Office 2021 Professional Plus Key (1 PC),42,Office 2021 Professional Plus Key (1 PC),2500.0,2500,no,1.0,
+MATCHED,68,office 2021 professional plus key (5 pc),43,office 2021 professional plus key (5 pc),6000.0,6000,no,1.0,
+MATCHED,69,Office 2021 Professional Plus Key (1 PC Bind Account),44,Office 2021 Professional Plus Key (1 PC Bind Account),7000.0,7000,no,1.0,
+MATCHED,70,"Office 2021 Home Business Key 1 PC/Mac (Bind Account) Excluding Japan, China and Brazil",248,"Office 2021 Home Business Key 1 PC/Mac (Bind Account) Excluding Japan, China and Brazil",40000.0,40000,no,1.0,
+MATCHED,71,Office 2021 Home Business Key (1 MAC Bind Account),46,Office 2021 Home Business Key (1 MAC Bind Account),7500.0,7500,no,1.0,
+MATCHED,72,Office 2021 Home Student Key (1 PC Bind Account),47,Office 2021 Home Student Key (1 PC Bind Account),30000.0,30000,no,1.0,
+MATCHED,74,office 2019 professional plus key (1 PC),48,office 2019 professional plus key (1 PC),2500.0,2500,no,1.0,
+MATCHED,75,office 2019 professional plus key (5 pc),249,office 2019 professional plus key (5 pc),6000.0,6000,no,1.0,
+MATCHED,76,Office 2019 Professional Plus Key (1 PC Bind Account),49,Office 2019 Professional Plus Key (1 PC Bind Account),6500.0,6500,no,1.0,
+MATCHED,77,Office 2019 Home Business Key (1 MAC Bind Account),53,Office 2019 Home Business Key (1 MAC Bind Account),5500.0,5500,no,1.0,
+MATCHED,78,Office 2019 Home Student Key (1 PC Bind Account) for windows,54,Office 2019 Home Student Key (1 PC Bind Account) for windows,15000.0,15000,no,1.0,
+MATCHED,79,Capcut Pro shared (1 Month),250,Capcut Pro shared (1 Month),500.0,500,no,1.0,
+MATCHED,80,Capcut Pro shared (3 Month),251,Capcut Pro shared (3 Month),1000.0,1000,no,1.0,
+MATCHED,81,Capcut Pro shared (6 Month),252,Capcut Pro shared (6 Month),2000.0,2000,no,1.0,
+MATCHED,82,Capcut Pro shared (1 Year ),253,Capcut Pro shared (1 Year ),4000.0,4000,no,1.0,
+MATCHED,83,SQL Server 2022 Standard,254,SQL Server 2022 Standard,16000.0,16000,no,1.0,
+MATCHED,84,SQL Server 2010/2012/2013/2014/2016/2017/2019 Standard Retail Key (1 PC),255,SQL Server 2010/2012/2013/2014/2016/2017/2019 Standard Retail Key (1 PC),6000.0,6000,no,1.0,
+MATCHED,85,Server 2025 Standard/Datacenter Retail Key (2 PC),79,Server 2025 Standard/Datacenter Retail Key (2 PC),15000.0,15000,no,1.0,
+MATCHED,86,Server 2022 Standard/Datacenter Retail Key (2 PC),80,Server 2022 Standard/Datacenter Retail Key (2 PC),15000.0,15000,no,1.0,
+MATCHED,87,Server 2021 Standard/Datacenter Retail Key (2 PC),81,Server 2021 Standard/Datacenter Retail Key (2 PC),15000.0,15000,no,1.0,
+MATCHED,88,Server 2019 Standard/Datacenter Retail Key (2 PC),82,Server 2019 Standard/Datacenter Retail Key (2 PC),15000.0,15000,no,1.0,
+MATCHED,89,Server 2016 Standard/Datacenter/Essential Retail Key (2 PC),83,Server 2016 Standard/Datacenter/Essential Retail Key (2 PC),15000.0,15000,no,1.0,
+MATCHED,90,Server 2012 Foundation key,256,Server 2012 Foundation key,5000.0,5000,no,1.0,
+MATCHED,91,Server 2019 Enterprise,76,Server 2019 Enterprise,45000.0,45000,no,1.0,
+MATCHED,92,Windows Server 2025 Remote Desktop Services Device/User Connections 50 CAL,257,Windows Server 2025 Remote Desktop Services Device/User Connections 50 CAL,12000.0,12000,no,1.0,
+MATCHED,93,Windows Server 2022 Remote Desktop Services Device/User Connections 50 CAL,258,Windows Server 2022 Remote Desktop Services Device/User Connections 50 CAL,12000.0,12000,no,1.0,
+MATCHED,94,Windows Server 2019 Remote Desktop Services Device/User Connections 50 CAL,259,Windows Server 2019 Remote Desktop Services Device/User Connections 50 CAL,12000.0,12000,no,1.0,
+MATCHED,95,Windows Server 2016 Remote Desktop Services Device/User Connections 50 CAL,260,Windows Server 2016 Remote Desktop Services Device/User Connections 50 CAL,12000.0,12000,no,1.0,
+MATCHED,96,Windows Server 2012 Remote Desktop Services Device/User Connections 50 CAL,261,Windows Server 2012 Remote Desktop Services Device/User Connections 50 CAL,12000.0,12000,no,1.0,
+MATCHED,97,Youtube premium Individual 12 months in user's own email,262,Youtube premium Individual 12 months in user's own email,2000.0,2000,no,1.0,
+MATCHED,98,"Turnitin private package 1 (5 files per 10 days, third party website) (1 Month)",263,"Turnitin private package 1 (5 files per 10 days, third party website) (1 Month)",3500.0,3500,no,1.0,
+MATCHED,99,"Turnitin private package 1 (5 files per 10 days, third party website) (3 Months)",264,"Turnitin private package 1 (5 files per 10 days, third party website) (3 Months)",7000.0,7000,no,1.0,
+MATCHED,100,"Turnitin private package 1 (5 files per 10 days, third party website) (6 Months)",265,"Turnitin private package 1 (5 files per 10 days, third party website) (6 Months)",14000.0,14000,no,1.0,
+MATCHED,101,"Turnitin private package 1 (5 files per 10 days, third party website) (1 Year)",266,"Turnitin private package 1 (5 files per 10 days, third party website) (1 Year)",28000.0,28000,no,1.0,
+MATCHED,103,"Turnitin private package 3 (15 files per 15 days, third party website) (1 Month)",267,"Turnitin private package 3 (15 files per 15 days, third party website) (1 Month)",4500.0,4500,no,1.0,
+MATCHED,104,"Turnitin private package 3 (15 files per 15 days, third party website) (3 Months)",268,"Turnitin private package 3 (15 files per 15 days, third party website) (3 Months)",9000.0,9000,no,1.0,
+MATCHED,105,"Turnitin private package 3 (15 files per 15 days, third party website) (6 Months)",269,"Turnitin private package 3 (15 files per 15 days, third party website) (6 Months)",18000.0,18000,no,1.0,
+MATCHED,106,"Turnitin private package 3 (15 files per 15 days, third party website) (1 Year)",270,"Turnitin private package 3 (15 files per 15 days, third party website) (1 Year)",36000.0,36000,no,1.0,
+MATCHED,108,"Turnitin private package 4(50 files per month, third party website) (1 Month)",271,"Turnitin private package 4(50 files per month, third party website) (1 Month)",7500.0,7500,no,1.0,
+MATCHED,109,"Turnitin private package 4(50 files per month, third party website) (3 Months)",272,"Turnitin private package 4(50 files per month, third party website) (3 Months)",15000.0,15000,no,1.0,
+MATCHED,110,"Turnitin private package 4(50 files per month, third party website) (6 Months)",273,"Turnitin private package 4(50 files per month, third party website) (6 Months)",30000.0,30000,no,1.0,
+MATCHED,111,"Turnitin private package 4(50 files per month, third party website) (1 Year)",274,"Turnitin private package 4(50 files per month, third party website) (1 Year)",60000.0,60000,no,1.0,
+MATCHED,112,VMware workstation pro 17 lifelong key for windows,35,VMware workstation pro 17 lifelong key for windows,1500.0,1500,no,1.0,
+MATCHED,113,VMware Fusion Pro 13 lifelong key for mac,36,VMware Fusion Pro 13 lifelong key for mac,1500.0,1500,no,1.0,
+MATCHED,115,Power Bi account for lifetime,37,Power Bi account for lifetime,3000.0,3000,no,1.0,
+MATCHED,116,Power Bi Pro account for lifetime,38,Power Bi Pro account for lifetime,4000.0,4000,no,1.0,
+MATCHED,117,Power Bi Pro account for lifetime in customize name,275,Power Bi Pro account for lifetime in customize name,4500.0,4500,no,1.0,
+MATCHED,119,Commercial AutoCAD 1 Year,276,Commercial AutoCAD 1 Year,50000.0,50000,no,1.0,
+MATCHED,120,Commercial Fusion 360/ Revit/ Inventor pro/ maya/ autocad LT... 1 year,98,Commercial Fusion 360/ Revit/ Inventor pro/ maya/ autocad LT... 1 year,50000.0,50000,no,1.0,
+MATCHED,121,Commercial Forma Design Collaboration ( BIM Collaborate Pro) 1 year,277,Commercial Forma Design Collaboration ( BIM Collaborate Pro) 1 year,50000.0,50000,no,1.0,
+MATCHED,122,Commercial Product Design & Manufacturing PDMC commercial 1 year,278,Commercial Product Design & Manufacturing PDMC commercial 1 year,100000.0,100000,no,1.0,
+MATCHED,123,Commercial Architecture Engineering & construction collection AEC commercial 1 year,279,Commercial Architecture Engineering & construction collection AEC commercial 1 year,100000.0,100000,no,1.0,
+MATCHED,124,Autodesk commercial All Apps 1 year,102,Autodesk commercial All Apps 1 year,200000.0,200000,no,1.0,
+MATCHED,125,Autodesk construction cloud:,280,Autodesk construction cloud:,150000.0,150000,no,1.0,
+MATCHED,134,Project standard 2024 Bind key,281,Project standard 2024 Bind key,17500.0,17500,no,1.0,
+MATCHED,135,Project pro 2024 Bind key,62,Project pro 2024 Bind key,15000.0,15000,no,1.0,
+MATCHED,136,Project Professional 2021 Key (2 PC),63,Project Professional 2021 Key (2 PC),2500.0,2500,no,1.0,
+MATCHED,142,Access 2024 Bind key,282,Access 2024 Bind key,12000.0,12000,no,1.0,
+MATCHED,143,Access 2016 Key (2 PC),74,Access 2016 Key (2 PC),2000.0,2000,no,1.0,
+MATCHED,144,Access 2021 Key (2 PC),75,Access 2021 Key (2 PC),2500.0,2500,no,1.0,
+MATCHED,146,Word 2024 Bind key,283,Word 2024 Bind key,6000.0,6000,no,1.0,
+MATCHED,147,Excel 2024 Bind key,284,Excel 2024 Bind key,6000.0,6000,no,1.0,
+MATCHED,148,Powerpoint 2024 Bind key,285,Powerpoint 2024 Bind key,6000.0,6000,no,1.0,
+MATCHED,149,Outlook 2024 Bind key,286,Outlook 2024 Bind key,6000.0,6000,no,1.0,
+MATCHED,155,Solidworks for 1 year edu account and password with watermark,287,Solidworks for 1 year edu account and password with watermark,150000.0,150000,no,1.0,
+MATCHED,156,Flowjo 10.10 Lifetime License for WIN and MAC,288,Flowjo 10.10 Lifetime License for WIN and MAC,15000.0,15000,no,1.0,
+MATCHED,157,Trend Micro Maximum Security 1 Device 1 Year Key,167,Trend Micro Maximum Security 1 Device 1 Year Key,3000.0,3000,no,1.0,
+MATCHED,158,Bitdefender Total Security 5 Devices 90 Days (account),169,Bitdefender Total Security 5 Devices 90 Days (account),3500.0,3500,no,1.0,
+MATCHED,159,JetBrains edu Family bucket subscription with all pro features 2023 (1 Device),289,JetBrains edu Family bucket subscription with all pro features 2023 (1 Device),8000.0,8000,no,1.0,
+MATCHED,160,Acronis Cyber Protect home OFFICE license for 1 user,290,Acronis Cyber Protect home OFFICE license for 1 user,12000.0,12000,no,1.0,
+MATCHED,161,EndNote 2025 Official license (1 Device) for mac and windows,291,EndNote 2025 Official license (1 Device) for mac and windows,7000.0,7000,no,1.0,
+MATCHED,162,EndNote 21 Official license (1 Device) for mac and windows,292,EndNote 21 Official license (1 Device) for mac and windows,5000.0,5000,no,1.0,
+MATCHED,163,Internet Download Manager official license/ IDM,173,Internet Download Manager official license/ IDM,8000.0,8000,no,1.0,
+MATCHED,164,Matlab 2016-2025 A/B Programming Software (Official Download),293,Matlab 2016-2025 A/B Programming Software (Official Download),7000.0,7000,no,1.0,
+MATCHED,165,Tableau Pro version Desktop Business and analytics license,294,Tableau Pro version Desktop Business and analytics license,3500.0,3500,no,1.0,
+MATCHED,166,Bluebeam Revu 20 (20.3.15),295,Bluebeam Revu 20 (20.3.15),4500.0,4500,no,1.0,
+MATCHED,167,"Maxon account ( Cinema 4d, Forger red giant, redshift) for 1 year",296,"Maxon account ( Cinema 4d, Forger red giant, redshift) for 1 year",65000.0,65000,no,1.0,
+MATCHED,168,"Maxon in user's own account ( Cinema 4d, Forger red giant, redshift) for 1 year",297,"Maxon in user's own account ( Cinema 4d, Forger red giant, redshift) for 1 year",150000.0,150000,no,1.0,
+MATCHED,169,Rhino 8 in user's own account for lifelong,298,Rhino 8 in user's own account for lifelong,150000.0,150000,no,1.0,
+MATCHED,170,Autodesk AutoCAD edu 1 Year,103,Autodesk AutoCAD edu 1 Year,2000.0,2000,no,1.0,
+MATCHED,171,Autodesk AutoCAD edu 3 Year,104,Autodesk AutoCAD edu 3 Year,5000.0,5000,no,1.0,
+MATCHED,172,Autodesk One edu Software 1 Year Inventor Professional/Maya/Civil 3D/Revit/ autocad LT etc.,299,Autodesk One edu Software 1 Year Inventor Professional/Maya/Civil 3D/Revit/ autocad LT etc.,2000.0,2000,no,1.0,
+MATCHED,173,Autodesk One edu Software 3 Year,106,Autodesk One edu Software 3 Year,5000.0,5000,no,1.0,
+MATCHED,175,Autodesk Architecture Engineering & construction collection AEC edu 1 year,300,Autodesk Architecture Engineering & construction collection AEC edu 1 year,7500.0,7500,no,1.0,
+MATCHED,176,Autodesk Architecture Engineering & construction collection AEC edu 3 years,301,Autodesk Architecture Engineering & construction collection AEC edu 3 years,12000.0,12000,no,1.0,
+MATCHED,177,Autodesk Product Design and Manufacturing Collection edu (13 apps included) 1 Year,302,Autodesk Product Design and Manufacturing Collection edu (13 apps included) 1 Year,7000.0,7000,no,1.0,
+MATCHED,178,Autodesk Product Design and Manufacturing Collection edu (13 apps included) 3 Year,303,Autodesk Product Design and Manufacturing Collection edu (13 apps included) 3 Year,12000.0,12000,no,1.0,
+MATCHED,179,Autodesk All 40 edu apps 1 Year,111,Autodesk All 40 edu apps 1 Year,7000.0,7000,no,1.0,
+MATCHED,180,Autodesk All 40 edu apps 3 Year,304,Autodesk All 40 edu apps 3 Year,12000.0,12000,no,1.0,
+MATCHED,183,Parallel Desktop 19 Standard key lifelong,113,Parallel Desktop 19 Standard key lifelong,12000.0,12000,no,1.0,
+MATCHED,184,Parallel Desktop 19 Pro key lifelong,114,Parallel Desktop 19 Pro key lifelong,14000.0,14000,no,1.0,
+MATCHED,185,Parallel Desktop 19 Business key lifelong,115,Parallel Desktop 19 Business key lifelong,16000.0,16000,no,1.0,
+MATCHED,186,Parallel Desktop 20 Standard key lifelong,116,Parallel Desktop 20 Standard key lifelong,12000.0,12000,no,1.0,
+MATCHED,187,Parallel Desktop 20 Pro key lifelong,117,Parallel Desktop 20 Pro key lifelong,14000.0,14000,no,1.0,
+MATCHED,188,Parallel Desktop 20 Business key lifelong,118,Parallel Desktop 20 Business key lifelong,16000.0,16000,no,1.0,
+MATCHED,189,Parallel Desktop 26 Standard key lifelong,305,Parallel Desktop 26 Standard key lifelong,14000.0,14000,no,1.0,
+MATCHED,190,Parallel Desktop 26 Pro key lifelong,306,Parallel Desktop 26 Pro key lifelong,15000.0,15000,no,1.0,
+MATCHED,191,Parallel Desktop 26 Business key lifelong,307,Parallel Desktop 26 Business key lifelong,16000.0,16000,no,1.0,
+MATCHED,192,Norton 360 Premium Key (1 pc 1 year),308,Norton 360 Premium Key (1 pc 1 year),2000.0,2000,no,1.0,
+MATCHED,193,"Norton 360 Premium 10 Devices 1 Year Key Global License (account, password and key)",309,"Norton 360 Premium 10 Devices 1 Year Key Global License (account, password and key)",13000.0,13000,no,1.0,
+MATCHED,194,Norton 360 Deluxe Key (1 pc 1 year),310,Norton 360 Deluxe Key (1 pc 1 year),3000.0,3000,no,1.0,
+MATCHED,195,Norton 360 Deluxe (5 pc 1 year Account+Key),311,Norton 360 Deluxe (5 pc 1 year Account+Key),10000.0,10000,no,1.0,
+MATCHED,196,Norton Security Deluxe (3 pc 1 year Bind Account+Key),312,Norton Security Deluxe (3 pc 1 year Bind Account+Key),7500.0,7500,no,1.0,
+MATCHED,197,Norton Security Deluxe (5 pc 1 year Bind Account+Key),313,Norton Security Deluxe (5 pc 1 year Bind Account+Key),10000.0,10000,no,1.0,
+MATCHED,198,Norton Security Premium (10 pc 1 year Bind Account+Key),314,Norton Security Premium (10 pc 1 year Bind Account+Key),13000.0,13000,no,1.0,
+MATCHED,199,Norton Security Premium (10 pc 2 year Bind Account+Key),315,Norton Security Premium (10 pc 2 year Bind Account+Key),20000.0,20000,no,1.0,
+MATCHED,200,Norton Security Premium (10 pc 3 year Bind Account+Key),316,Norton Security Premium (10 pc 3 year Bind Account+Key),25000.0,25000,no,1.0,
+MATCHED,202,McAfee Internet Security 10 Devices 1 Year Bind Key,317,McAfee Internet Security 10 Devices 1 Year Bind Key,3000.0,3000,no,1.0,
+MATCHED,203,McAfee LiveSafe 2024 1 Device 1 Year Key,318,McAfee LiveSafe 2024 1 Device 1 Year Key,2250.0,2250,no,1.0,
+MATCHED,204,McAfee LiveSafe 2024 unlimited Devices 1 Year extend,319,McAfee LiveSafe 2024 unlimited Devices 1 Year extend,5000.0,5000,no,1.0,
+MATCHED,205,McAfee Total Protection 2024 1 Device 1 Year Bind Key,320,McAfee Total Protection 2024 1 Device 1 Year Bind Key,3600.0,3600,no,1.0,
+MATCHED,206,McAfee Total Protection 2024 10 Devices 1 Year Bind Key,321,McAfee Total Protection 2024 10 Devices 1 Year Bind Key,6000.0,6000,no,1.0,
+MATCHED,207,Perplexity Pro 12 months in user's own Email,322,Perplexity Pro 12 months in user's own Email,14000.0,14000,no,1.0,
+MATCHED,209,Grammarly 3 months edu exclusive account (extremely stable),323,Grammarly 3 months edu exclusive account (extremely stable),10500.0,10500,no,1.0,
+MATCHED,210,Grammarly 1 year edu exclusive account,324,Grammarly 1 year edu exclusive account,21000.0,21000,no,1.0,
+MATCHED,212,DAZN Premium 1 account for 1 month,325,DAZN Premium 1 account for 1 month,2000.0,2000,no,1.0,
+MATCHED,214,"Netflix Premium 1 account (4K/UHD, 4 devices) for 1 month",377,"Netflix Premium 1 account (4K/UHD, 4 devices) for 1 month",0.0,,yes,1.0,sold_out
+MATCHED,215,"Netflix Premium 1 account (4K/UHD, 1 device) for 1 month",378,"Netflix Premium 1 account (4K/UHD, 1 device) for 1 month",0.0,,yes,1.0,sold_out
+MATCHED,217,Spotify Premium 6 months Extend your own account//new account,379,Spotify Premium 6 months Extend your own account/new account,0.0,,yes,1.0,sold_out
+MATCHED,218,Spotify Premium 12 Months Extend your own account/ new account,380,Spotify Premium 12 Months Extend your own account/new account,0.0,,yes,1.0,sold_out
+MATCHED,220,Archicad education key 29~ 25 1 year (key and email will be sent),330,Archicad education key 29~ 25 1 year (key and email will be sent),15000.0,15000,no,1.0,
+MATCHED,221,Archicad education key 29~ 25 2 years (key and email will be sent),331,Archicad education key 29~ 25 2 years (key and email will be sent),25000.0,25000,no,1.0,
+MATCHED,223,Adobe Creative Cloud all apps Enterprise subscription for 12 months,332,Adobe Creative Cloud all apps Enterprise subscription for 12 months,28000.0,28000,no,1.0,
+MATCHED,224,Adobe Creative Cloud all apps Enterprise subscription for 6 months,333,Adobe Creative Cloud all apps Enterprise subscription for 6 months,18000.0,18000,no,1.0,
+MATCHED,225,Adobe Creative Cloud all apps Enterprise subscription for 3 months,334,Adobe Creative Cloud all apps Enterprise subscription for 3 months,10000.0,10000,no,1.0,
+MATCHED,226,Adobe Creative Cloud all apps Enterprise subscription for 12 months (profile name without school/academy),335,Adobe Creative Cloud all apps Enterprise subscription for 12 months (profile name without school/academy),30000.0,30000,no,1.0,
+MATCHED,227,Adobe Creative Cloud ONE app Enterprise subscription for 12 months (profile name without school/academy),336,Adobe Creative Cloud ONE app Enterprise subscription for 12 months (profile name without school/academy),27000.0,27000,no,1.0,
+MATCHED,228,Adobe Creative cloud all apps redeem key for individuals for 12 months (Japan key works globally) with 4000 credits STABLE,337,Adobe Creative cloud all apps redeem key for individuals for 12 months (Japan key works globally) with 4000 credits STABLE,55000.0,55000,no,1.0,
+MATCHED,229,Adobe Creative Cloud all apps redeem key for individuals for 12 months (Europe key works globally) with 4000 credits STABLE,338,Adobe Creative Cloud all apps redeem key for individuals for 12 months (Europe key works globally) with 4000 credits STABLE,110000.0,110000,no,1.0,
+MATCHED,230,Adobe Acrobat redeem key for individuals for 12 months (Japan key works globally) STABLE,339,Adobe Acrobat redeem key for individuals for 12 months (Japan key works globally) STABLE,35000.0,35000,no,1.0,
+MATCHED,231,Adobe Illustrator redeem key for individuals for 12 months (Japan key works globally) STABLE,340,Adobe Illustrator redeem key for individuals for 12 months (Japan key works globally) STABLE,28000.0,28000,no,1.0,
+MATCHED,232,Adobe PS and LR redeem key for individuals for 12 months (Japan key works globally) STABLE,341,Adobe PS and LR redeem key for individuals for 12 months (Japan key works globally) STABLE,35000.0,35000,no,1.0,
+MATCHED,233,Adobe Acrobat Pro DC 2017 Lifetime mac license,140,Adobe Acrobat Pro DC 2017 Lifetime mac license,40000.0,40000,no,1.0,
+MATCHED,234,Adobe acrobat pro DC 2020 Lifetime win license,342,Adobe acrobat pro DC 2020 Lifetime win license,10000.0,10000,no,1.0,
+MATCHED,235,Adobe acrobat pro DC 2022 Lifetime win license,343,Adobe acrobat pro DC 2022 Lifetime win license,15000.0,15000,no,1.0,
+MATCHED,237,Nitro pro 14 key,189,Nitro pro 14 key,2000.0,2000,no,1.0,
+MATCHED,238,nitro pro 10 key ( Online Activation),344,nitro pro 10 key ( Online Activation),2000.0,2000,no,1.0,
+MATCHED,240,Coreldraw 2024 technical suite for windows commercial license,345,Coreldraw 2024 technical suite for windows commercial license,35000.0,35000,no,1.0,
+MATCHED,241,Coreldraw 2024 graphics suite for Mac commercial license,346,Coreldraw 2024 graphics suite for Mac commercial license,70000.0,70000,no,1.0,
+MATCHED,242,Coreldraw 2024 graphics suite for Windows commercial license,347,Coreldraw 2024 graphics suite for Windows commercial license,80000.0,80000,no,1.0,
+MATCHED,243,Coreldraw 2025 Technical Suit for Windows commercial license,348,Coreldraw 2025 Technical Suit for Windows commercial license,85000.0,85000,no,1.0,
+MATCHED,244,CorelDraw graphics suite 2024 license and download pack for mac,349,CorelDraw graphics suite 2024 license and download pack for mac,8000.0,8000,no,1.0,
+MATCHED,245,CorelDraw technical suite 2024 license and download pack for windows,350,CorelDraw technical suite 2024 license and download pack for windows,8000.0,8000,no,1.0,
+MATCHED,246,CorelDraw technical suite 2025 license and download pack for windows,351,CorelDraw technical suite 2025 license and download pack for windows,10000.0,10000,no,1.0,
+MATCHED,247,CorelDraw technical suite 2024 license and download pack for mac,352,CorelDraw technical suite 2024 license and download pack for mac,10000.0,10000,no,1.0,
+MATCHED,248,CorelDraw graphics suite 2026 license and download pack for mac,353,CorelDraw graphics suite 2026 license and download pack for mac,12000.0,12000,no,1.0,
+MATCHED,249,CorelDraw graphics suite/Technical Suite 2026 license and download pack for windows,354,CorelDraw graphics suite/Technical Suite 2026 license and download pack for windows,12000.0,12000,no,1.0,
+MATCHED,251,Corona account and password,381,Corona account and password,0.0,,yes,1.0,sold_out
+MATCHED,252,Corona 12 premium commercial in user's own ID,382,Corona 12 premium commercial in user's own ID,0.0,,yes,1.0,sold_out
+MATCHED,254,Sketchup pro 2025/2024 installation for 1 year,357,Sketchup pro 2025/2024 installation for 1 year,40000.0,40000,no,1.0,
+MATCHED,255,Enscape edu for 1 year in user's ID without watermark,358,Enscape edu for 1 year in user's ID without watermark,40000.0,40000,no,1.0,
+MATCHED,261,camtasia essential 2024 lifetime key,359,camtasia essential 2024 lifetime key,28000.0,28000,no,1.0,
+MATCHED,262,camtasia essential 1 year key in lastest version,360,camtasia essential 1 year key in lastest version,22000.0,22000,no,1.0,
+MATCHED,264,LinkedIn premium Career Premium redeem link for 12 months,361,LinkedIn premium Career Premium redeem link for 12 months,15000.0,15000,no,1.0,
+MATCHED,265,LinkedIn premium business Premium redeem link for 2 months,362,LinkedIn premium business Premium redeem link for 2 months,6000.0,6000,no,1.0,
+MATCHED,266,LinkedIn premium business Premium redeem link for 12 months direct redeem link,363,LinkedIn premium business Premium redeem link for 12 months direct redeem link,30000.0,30000,no,1.0,
+MATCHED,268,CCleaner Pro Key 1 PC 1 Year,156,CCleaner Pro Key 1 PC 1 Year,4000.0,4000,no,1.0,
+MATCHED,269,CCleaner Pro Plus Key 3 PC 1 Year,157,CCleaner Pro Plus Key 3 PC 1 Year,5000.0,5000,no,1.0,
+MATCHED,270,CCleaner for mac,158,CCleaner for mac,5000.0,5000,no,1.0,
+MATCHED,272,Macrorit Partition Expert Pro,159,Macrorit Partition Expert Pro,4000.0,4000,no,1.0,
+MATCHED,273,Macrorit Partition Expert Server,160,Macrorit Partition Expert Server,6000.0,6000,no,1.0,
+MATCHED,274,Macrorit Partition Expert Unlimited,161,Macrorit Partition Expert Unlimited,8000.0,8000,no,1.0,
+MATCHED,276,Aomei Partition Assistant Professional 8.5 lifetime,162,Aomei Partition Assistant Professional 8.5 lifetime,2000.0,2000,no,1.0,
+MATCHED,277,Aomei Partition Assistant Server 8.5 lifetime,163,Aomei Partition Assistant Server 8.5 lifetime,2500.0,2500,no,1.0,
+MATCHED,278,Aomei Partition Assistant Unlimited 8.5 lifetime,164,Aomei Partition Assistant Unlimited 8.5 lifetime,3500.0,3500,no,1.0,
+MATCHED,279,Aomei Partition Assistant Technician 8.5 lifetime,165,Aomei Partition Assistant Technician 8.5 lifetime,5000.0,5000,no,1.0,
+MATCHED,281,IBM SPSS 31 Lifetime key for mac and windows,364,IBM SPSS 31 Lifetime key for mac and windows,12000.0,12000,no,1.0,
+MATCHED,282,IBM SPSS 30 Lifetime key for mac and windows,365,IBM SPSS 30 Lifetime key for mac and windows,11000.0,11000,no,1.0,
+MATCHED,283,IBM SPSS 28 Lifetime key for mac and windows,366,IBM SPSS 28 Lifetime key for mac and windows,10000.0,10000,no,1.0,
+MATCHED,334,InVideo in your own ID 3 Month,180,InVideo in your own ID 3 Month,6000.0,6000,no,1.0,
+MATCHED,335,InVideo in your own ID 6 Months,181,InVideo in your own ID 6 Months,8000.0,8000,no,1.0,
+MATCHED,336,InVideo in your own ID 12 Month,182,InVideo in your own ID 12 Month,12000.0,12000,no,1.0,
+MATCHED,338,Figma edu Pro activated under clients id 12 months,367,Figma edu Pro activated under clients id 12 months,8000.0,8000,no,1.0,
+MATCHED,340,Capcut Pro activated under clients id 6 months,368,Capcut Pro activated under clients id 6 months,8000.0,8000,no,1.0,
+MATCHED,341,Capcut Pro activated under clients id 12 months,369,Capcut Pro activated under clients id 12 months,14000.0,14000,no,1.0,
+MATCHED,343,Canva Pro Private Account 1 Year,183,Canva Pro Private Account 1 Year,4000.0,4000,no,1.0,
+MATCHED,344,Canva Edu Private Account Lifetime,184,Canva Edu Private Account Lifetime,1000.0,1000,no,1.0,
+MATCHED,345,Canva Edu Admin pannel with 490 seats for lifelong,370,Canva Edu Admin pannel with 490 seats for lifelong,80000.0,80000,no,1.0,
+MATCHED,347,QuickBooks Enterprise Solutions 24.0 2024 US,190,QuickBooks Enterprise Solutions 24.0 2024 US,5000.0,5000,no,1.0,
+MATCHED,348,QuickBook Enterprise Solutions 23.0 2023 US,191,QuickBook Enterprise Solutions 23.0 2023 US,6000.0,6000,no,1.0,
+MATCHED,349,QuickBook Enterprise Solutions 2023 Canada,192,QuickBook Enterprise Solutions 2023 Canada,6000.0,6000,no,1.0,
+MATCHED,350,QuickBook Desktop Pro 2020 For Mac,193,QuickBook Desktop Pro 2020 For Mac,6000.0,6000,no,1.0,
+MATCHED,351,QuickBook Enterprise Accountant Edition 2023 US,194,QuickBook Enterprise Accountant Edition 2023 US,6000.0,6000,no,1.0,
+MATCHED,352,QuickBook Enterprise Solutions Accountant Edition 2018 US,195,QuickBook Enterprise Solutions Accountant Edition 2018 US,6000.0,6000,no,1.0,
+AMBIGUOUS,18,Canva Pro private (1 Year),213,Canva Pro private (1 Year),4000.0,500,review,1.0,Sheet lists NPR 500 for Canva Pro private 1 Year; shared 1 Year is NPR 4000 — likely typo
+ON_SITE_NOT_IN_SHEET,,,55,Office 2016 professional plus bind for windows,8550.0,,keep,,office-2016-2013-2010
+ON_SITE_NOT_IN_SHEET,,,56,Office 2016 Professional Plus Key (5 PC),6750.0,,keep,,office-2016-2013-2010
+ON_SITE_NOT_IN_SHEET,,,65,Project professional 2019 bind key 1 PC,3150.0,,keep,,project
+ON_SITE_NOT_IN_SHEET,,,97,Autodesk AutoCAD commercial 1 Year,91530.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,134,Adobe Creative Cloud all apps Enterprise 12 months,21000.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,141,Adobe Acrobat Pro DC 2019 Lifetime Windows,27918.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,146,CorelDraw 2024 Windows Preactivated,9306.0,,keep,,coreldraw
+ON_SITE_NOT_IN_SHEET,,,1,Windows 11 Pro Retail Key,549.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,2,Windows 10 Pro Retail Key,549.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,4,MS Office 2021 Pro Plus,449.0,,keep,,ms-office
+ON_SITE_NOT_IN_SHEET,,,5,Office 365 Pro Plus ??? 5 Devices,349.0,,keep,,ms-office
+ON_SITE_NOT_IN_SHEET,,,7,Quick Heal Total Security 1 User 1 Year,1299.0,,keep,,antivirus
+ON_SITE_NOT_IN_SHEET,,,8,K7 Total Security 1 User 1 Year,499.0,,keep,,antivirus
+ON_SITE_NOT_IN_SHEET,,,200,Windows 10 pro activation code,1000.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,27,Windows 10/11 Home OEM Key (1 PC),1200.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,28,Office 365 A3 5 users PC/Mac (Account+Password),600.0,,keep,,microsoft-365-office-365
+ON_SITE_NOT_IN_SHEET,,,30,Office 365 E3 MSDN Administrator account with 25 users,360000.0,,keep,,microsoft-365-office-365
+ON_SITE_NOT_IN_SHEET,,,31,Office 365 Personal 1TB 1Year (Key to Extend),13500.0,,keep,,microsoft-365-office-365
+ON_SITE_NOT_IN_SHEET,,,32,Office 365 Family 6 users 6TB 1Year Global license,24000.0,,keep,,microsoft-365-office-365
+ON_SITE_NOT_IN_SHEET,,,33,Office 365 Family 6 users 6TB 1Year (key to Extend),15000.0,,keep,,microsoft-365-office-365
+ON_SITE_NOT_IN_SHEET,,,34,Microsoft 365 Business Premium Global Admin 10 users,150000.0,,keep,,microsoft-365-office-365
+ON_SITE_NOT_IN_SHEET,,,45,Office 2021 Home Business Key 1 PC/Mac (Bind Account),81000.0,,keep,,office-2021
+ON_SITE_NOT_IN_SHEET,,,50,Office 2019 professional plus key for 5 devices,11700.0,,keep,,office-2019
+ON_SITE_NOT_IN_SHEET,,,51,Office 2019 Home Business Key 1 PC/Mac (Bind Account),45000.0,,keep,,office-2019
+ON_SITE_NOT_IN_SHEET,,,52,Office 2019 Home Business Key (1 PC),13500.0,,keep,,office-2019
+ON_SITE_NOT_IN_SHEET,,,57,Office 2016 Home Business Key (1 MAC Bind Account),6300.0,,keep,,office-2016-2013-2010
+ON_SITE_NOT_IN_SHEET,,,58,Office 2016 Home Student Key (1 PC),3060.0,,keep,,office-2016-2013-2010
+ON_SITE_NOT_IN_SHEET,,,59,Office 2013 Professional Plus Key (5 PC),5400.0,,keep,,office-2016-2013-2010
+ON_SITE_NOT_IN_SHEET,,,60,Office 2010 Professional Plus Key (5 PC),5400.0,,keep,,office-2016-2013-2010
+ON_SITE_NOT_IN_SHEET,,,61,Project standard 2024 (5 pc),27000.0,,keep,,project
+ON_SITE_NOT_IN_SHEET,,,64,Project Professional 2021 Key (5 PC),2700.0,,keep,,project
+ON_SITE_NOT_IN_SHEET,,,66,Project Professional 2019 Key (2 PC),1800.0,,keep,,project
+ON_SITE_NOT_IN_SHEET,,,67,Project Professional 2016 Key (2 PC),1800.0,,keep,,project
+ON_SITE_NOT_IN_SHEET,,,68,Visio Professional 2024 Key (5 PC),27000.0,,keep,,visio
+ON_SITE_NOT_IN_SHEET,,,69,Visio Professional 2024 Bind Key for 1 pc,15750.0,,keep,,visio
+ON_SITE_NOT_IN_SHEET,,,70,Visio Professional 2021 Key (2 PC),1800.0,,keep,,visio
+ON_SITE_NOT_IN_SHEET,,,71,Visio Professional 2019 Bind Key 1 PC,3600.0,,keep,,visio
+ON_SITE_NOT_IN_SHEET,,,72,Visio Professional 2019 Key (2 PC),2025.0,,keep,,visio
+ON_SITE_NOT_IN_SHEET,,,73,Visio Professional 2016 Key (2 PC),2250.0,,keep,,visio
+ON_SITE_NOT_IN_SHEET,,,77,SQL Server 2010/2013/2016/2019 Standard Retail Key (1 PC),9000.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,78,SQL Server 2022 standard Retail Key (1 PC),37500.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,84,Windows Server 2022 RDS 50 CAL,6300.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,85,Windows Server 2019 RDS 50 CAL,9000.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,86,Windows Server 2016 RDS 50 CAL,9000.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,87,Windows Server 2012 R2 RDS 50 CAL,9000.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,88,Windows Server 2012 RDS 50 CAL,5583.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,89,Windows Server 2008 RDS 50 CAL,5583.0,,keep,,server-sql
+ON_SITE_NOT_IN_SHEET,,,90,Google Drive without limits,7714.0,,keep,,cloud-storage
+ON_SITE_NOT_IN_SHEET,,,91,Google Drive 10TB,3724.0,,keep,,cloud-storage
+ON_SITE_NOT_IN_SHEET,,,92,Google Drive 2TB,6000.0,,keep,,cloud-storage
+ON_SITE_NOT_IN_SHEET,,,93,Google Drive 100GB,2400.0,,keep,,cloud-storage
+ON_SITE_NOT_IN_SHEET,,,99,Autodesk BIM Collaborate Pro 1 Year,91530.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,100,Autodesk PDMD Package 1 Year,111870.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,101,Autodesk AEC Package 1 Year,122040.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,105,Autodesk One Software Edu 1 Year,3559.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,107,Autodesk AEC edu Collection 1 Year,17798.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,108,Autodesk AEC Collection edu 3 Years,30510.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,109,Autodesk PDM Edu Collection 1 Year,15255.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,110,Autodesk PDM Edu Collection 3 Year,30510.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,112,Autodesk All 40 apps Edu 3 Year,35595.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,132,Archicad version 22 Mac and PC 1 year,15000.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,147,Corona renderer account and password,83754.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,148,V-Ray account 1 year,116325.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,149,Sketchup pro 1 year subscription,93060.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,150,Sketchup studio with Vray 1 year,102366.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,151,Enscape 1 year account,93060.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,152,Rhino 8 lifetime user account,325710.0,,keep,,design-architecture-software
+ON_SITE_NOT_IN_SHEET,,,133,Adobe creative cloud admin panel 500 users,138000.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,135,Adobe ONE Software 1 Year enterprise,30244.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,136,Adobe Photoshop Elements 2023 win/mac Lifelong,32571.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,137,Adobe Premiere Elements 2023 win/mac Lifelong,32571.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,138,Adobe Premiere Elements 2021 win/mac Lifelong,27918.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,139,Adobe Acrobat Pro DC 2017 Lifetime Windows,69795.0,,keep,,adobe-products
+ON_SITE_NOT_IN_SHEET,,,142,CorelDRAW Graphic/Technical suite 2021 Windows,37224.0,,keep,,coreldraw
+ON_SITE_NOT_IN_SHEET,,,143,CorelDRAW Graphic/Technical suite 2022 PC/Mac,55836.0,,keep,,coreldraw
+ON_SITE_NOT_IN_SHEET,,,144,CorelDRAW 2023 graphic suit key PC/MAC,93060.0,,keep,,coreldraw
+ON_SITE_NOT_IN_SHEET,,,145,CorelDRAW 2024 graphic suit key PC/MAC,120978.0,,keep,,coreldraw
+ON_SITE_NOT_IN_SHEET,,,120,Youtube premium 1 year in user ID,3200.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,121,Netflix Premium 5 Screens 3 Months,4200.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,122,Netflix Premium 5 Screens 6 Months,8000.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,123,Netflix Premium 5 Screens 12 Months,18000.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,124,Netflix Premium 1 Screen 6 Months,3000.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,125,Netflix Premium 1 Screen 12 Months,6000.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,128,Spotify Premium Account 6 Months,4500.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,129,Spotify Premium Account 12 Months,8700.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,130,Spotify Premium 6 Months Extend own account,4500.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,131,Spotify Premium 12 Months Extend own account,8700.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,153,LinkedIn premium career 12 months,23265.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,154,LinkedIn premium business 6 months,11632.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,155,LinkedIn premium business 12 months,20938.0,,keep,,streaming-subscriptions
+ON_SITE_NOT_IN_SHEET,,,171,Acronis Cyber Protect Home Office 1 user,16285.0,,keep,,utility-software
+ON_SITE_NOT_IN_SHEET,,,177,Maxon account Cinema 4D Redshift 1 year,130284.0,,keep,,creative-video-tools
+ON_SITE_NOT_IN_SHEET,,,178,Maxon in user own account 1 year,325710.0,,keep,,creative-video-tools
+ON_SITE_NOT_IN_SHEET,,,119,ChatGPT 1 month account,3000.0,,keep,,ai-others
+ON_SITE_NOT_IN_SHEET,,,196,Adobe Acrobat Pro DC 2021 Installation Mac/PC,1330.0,,keep,,installation-services
+ON_SITE_NOT_IN_SHEET,,,197,Adobe Illustrator 2021/2020/2018/CS6 Installation,4653.0,,keep,,installation-services
+ON_SITE_NOT_IN_SHEET,,,198,Photoshop 2021 Installation,4653.0,,keep,,installation-services
+ON_SITE_NOT_IN_SHEET,,,199,SmartDraw 2013 Enterprise Installation,4653.0,,keep,,installation-services
+ON_SITE_NOT_IN_SHEET,,,94,Lumion PRO key for one year,90000.0,,keep,,lumion
+ON_SITE_NOT_IN_SHEET,,,95,Lumion edu account and password for one year,15750.0,,keep,,lumion
+ON_SITE_NOT_IN_SHEET,,,96,Lumion edu key bind to user ID,20250.0,,keep,,lumion
+ON_SITE_NOT_IN_SHEET,,,126,Grammarly 3 months edu,15000.0,,keep,,grammarly
+ON_SITE_NOT_IN_SHEET,,,127,Grammarly 1 year,28500.0,,keep,,grammarly
+ON_SITE_NOT_IN_SHEET,,,179,InVideo in your own ID 1 Month,2791.0,,keep,,invideo
+ON_SITE_NOT_IN_SHEET,,,185,Canva Edu Admin panel 490 seats lifelong,139590.0,,keep,,canva
+ON_SITE_NOT_IN_SHEET,,,186,Nitro Pro 11,2326.0,,keep,,nitro
+ON_SITE_NOT_IN_SHEET,,,187,Nitro Pro 12,2791.0,,keep,,nitro
+ON_SITE_NOT_IN_SHEET,,,188,Nitro Pro 13 key,2791.0,,keep,,nitro
+ON_SITE_NOT_IN_SHEET,,,166,IBM SPSS key for mac and windows,20938.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,168,ZebraDesigner 3 Pro activation license,8840.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,170,JetBrains Family bucket 2023 1 Device,10236.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,172,EndNote 21 Official license 1 Device,7444.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,174,Matlab 2016-2022A/B Programming Software,8840.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,175,Tableau Pro Desktop Business license,4653.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,176,Bluebeam Revu 20,6979.0,,keep,,other
+ON_SITE_NOT_IN_SHEET,,,20,Windows 10 Enterprise LTSC 2021 MAK Key (20 PC),9000.0,,keep,,windows-enterprise
+ON_SITE_NOT_IN_SHEET,,,21,Windows 10 Enterprise LTSC 2019 MAK Key (20 PC),9600.0,,keep,,windows-enterprise
+ON_SITE_NOT_IN_SHEET,,,22,Windows 10 Enterprise LTSC 2019 N MAK Key (20 PC),9600.0,,keep,,windows-enterprise
+ON_SITE_NOT_IN_SHEET,,,23,Windows 10 Enterprise LTSC 2019 MAK Key (50 PC),8400.0,,keep,,windows-enterprise
+ON_SITE_NOT_IN_SHEET,,,24,Windows 10 Enterprise LTSB 2016 MAK Key (20 PC),8400.0,,keep,,windows-enterprise
+ON_SITE_NOT_IN_SHEET,,,16,Windows 10/11 Home OEM Key (1 PC),1200.0,,keep,,bundle-keys
+ON_SITE_NOT_IN_SHEET,,,17,Windows 8.1 Pro Retail Key (5 PC),7200.0,,keep,,bundle-keys
+ON_SITE_NOT_IN_SHEET,,,9,Windows 8.1 Pro Retail Key (1 PC),1000.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,12,Windows 10 Education,6000.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,13,Windows 10 Workstation,6000.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,14,Windows 10 Student,10200.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,15,Windows 10/11 Pro N,7200.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,3,Windows 11 Home Retail License Key,549.0,,keep,,windows
+ON_SITE_NOT_IN_SHEET,,,6,MS Office 2019 Professional Plus,499.0,,keep,,ms-office
