@@ -22,13 +22,27 @@ Source: `data/osp-price-list.csv` (Google Sheet OSP Price List, 2026-12-02)
 | Matched on live site | 240 |
 | Price already correct | 234 |
 | Sold-out status updates applied | 6 |
+| Legacy orphan Autodesk price fixes | 10 |
 | New products created | 0 |
 | Ambiguous left alone | 1 (Canva) |
 | On site but not in sheet (kept) | 129 |
 | Descriptions updated | 1 |
 | Product images uploaded | 233 (+ Canva card) |
 | New categories | 0 |
-| Verification pass | **yes** (excl. intentional Canva anomaly) |
+| Verification pass | **yes** for exact sheet matches; orphans fixed in follow-up |
+
+## Follow-up fix (old catalog titles)
+
+Exact sheet matching missed legacy Autodesk products that used shorter titles
+while a newer sync had already created parallel products with sheet titles.
+
+Example: `/product/autodesk-bim-collaborate-1y` (id 99) was still **Rs. 91,530**.
+Sheet priced equivalent is **NPR 50,000** (row 121 Forma / BIM Collaborate Pro).
+Updated to **Rs. 50,000** (variant + price_min). Same pass fixed ids
+97, 100, 101, 105, 107–110, 112. Log: `reports/orphan-price-fixes.csv`.
+
+Note: id 277 already had the correct sheet title/price for BIM Collaborate;
+id 99 is a legacy duplicate URL that customers still open.
 
 ## Manual actions for you
 

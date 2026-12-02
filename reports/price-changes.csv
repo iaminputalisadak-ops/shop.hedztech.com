@@ -5,3 +5,13 @@ id,slug,name,old_price,new_price,action,ok,http
 380,spotify-premium-12-months-soldout,Spotify Premium 12 Months Extend your own account/new account,0.0,,mark_sold_out,True,200
 381,corona-account-password-soldout,Corona account and password,0.0,,mark_sold_out,True,200
 382,corona-12-premium-commercial-soldout,Corona 12 premium commercial in user's own ID,0.0,,mark_sold_out,True,200
+99,autodesk-bim-collaborate-1y,Autodesk BIM Collaborate Pro 1 Year,91530.0,50000.0,orphan_price_fix,True,200
+97,autodesk-autocad-commercial-1y,Autodesk AutoCAD commercial 1 Year,91530.0,50000.0,orphan_price_fix,True,200
+100,autodesk-pdmd-1y,Autodesk PDMD Package 1 Year,111870.0,100000.0,orphan_price_fix,True,200
+101,autodesk-aec-1y,Autodesk AEC Package 1 Year,122040.0,100000.0,orphan_price_fix,True,200
+105,autodesk-one-software-edu-1y,Autodesk One Software Edu 1 Year,3559.0,2000.0,orphan_price_fix,True,200
+107,autodesk-aec-edu-1y,Autodesk AEC edu Collection 1 Year,17798.0,7500.0,orphan_price_fix,True,200
+108,autodesk-aec-edu-3y,Autodesk AEC Collection edu 3 Years,30510.0,12000.0,orphan_price_fix,True,200
+109,autodesk-pdm-edu-1y,Autodesk PDM Edu Collection 1 Year,15255.0,7000.0,orphan_price_fix,True,200
+110,autodesk-pdm-edu-3y,Autodesk PDM Edu Collection 3 Year,30510.0,12000.0,orphan_price_fix,True,200
+112,autodesk-40-apps-edu-3y,Autodesk All 40 apps Edu 3 Year,35595.0,12000.0,orphan_price_fix,True,200

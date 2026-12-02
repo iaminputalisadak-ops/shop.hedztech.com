@@ -1,0 +1,116 @@
+{
+  "updated": 10,
+  "errors": [],
+  "log": [
+    {
+      "id": 99,
+      "slug": "autodesk-bim-collaborate-1y",
+      "name": "Autodesk BIM Collaborate Pro 1 Year",
+      "old_price": 91530.0,
+      "new_price": 50000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet row 121 Commercial Forma Design Collaboration (BIM Collaborate Pro) 1 year = NPR 50,000; blank 'Autodesk BIM Collaborate Pro' row has no price",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 97,
+      "slug": "autodesk-autocad-commercial-1y",
+      "name": "Autodesk AutoCAD commercial 1 Year",
+      "old_price": 91530.0,
+      "new_price": 50000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet row 119 Commercial AutoCAD 1 Year = NPR 50,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 100,
+      "slug": "autodesk-pdmd-1y",
+      "name": "Autodesk PDMD Package 1 Year",
+      "old_price": 111870.0,
+      "new_price": 100000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet row 122 Commercial PDMC 1 year = NPR 100,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 101,
+      "slug": "autodesk-aec-1y",
+      "name": "Autodesk AEC Package 1 Year",
+      "old_price": 122040.0,
+      "new_price": 100000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet row 123 Commercial AEC 1 year = NPR 100,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 105,
+      "slug": "autodesk-one-software-edu-1y",
+      "name": "Autodesk One Software Edu 1 Year",
+      "old_price": 3559.0,
+      "new_price": 2000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet Autodesk One edu Software 1 Year = NPR 2,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 107,
+      "slug": "autodesk-aec-edu-1y",
+      "name": "Autodesk AEC edu Collection 1 Year",
+      "old_price": 17798.0,
+      "new_price": 7500.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet AEC edu 1 year = NPR 7,500",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 108,
+      "slug": "autodesk-aec-edu-3y",
+      "name": "Autodesk AEC Collection edu 3 Years",
+      "old_price": 30510.0,
+      "new_price": 12000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet AEC edu 3 years = NPR 12,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 109,
+      "slug": "autodesk-pdm-edu-1y",
+      "name": "Autodesk PDM Edu Collection 1 Year",
+      "old_price": 15255.0,
+      "new_price": 7000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet PDM edu 1 Year = NPR 7,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 110,
+      "slug": "autodesk-pdm-edu-3y",
+      "name": "Autodesk PDM Edu Collection 3 Year",
+      "old_price": 30510.0,
+      "new_price": 12000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet PDM edu 3 Year = NPR 12,000",
+      "ok": true,
+      "http": 200
+    },
+    {
+      "id": 112,
+      "slug": "autodesk-40-apps-edu-3y",
+      "name": "Autodesk All 40 apps Edu 3 Year",
+      "old_price": 35595.0,
+      "new_price": 12000.0,
+      "action": "orphan_price_fix",
+      "reason": "Sheet Autodesk All 40 edu apps 3 Year = NPR 12,000",
+      "ok": true,
+      "http": 200
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+id,slug,name,old_price,new_price,action,reason,ok,http
+99,autodesk-bim-collaborate-1y,Autodesk BIM Collaborate Pro 1 Year,91530.0,50000.0,orphan_price_fix,"Sheet row 121 Commercial Forma Design Collaboration (BIM Collaborate Pro) 1 year = NPR 50,000; blank 'Autodesk BIM Collaborate Pro' row has no price",True,200
+97,autodesk-autocad-commercial-1y,Autodesk AutoCAD commercial 1 Year,91530.0,50000.0,orphan_price_fix,"Sheet row 119 Commercial AutoCAD 1 Year = NPR 50,000",True,200
+100,autodesk-pdmd-1y,Autodesk PDMD Package 1 Year,111870.0,100000.0,orphan_price_fix,"Sheet row 122 Commercial PDMC 1 year = NPR 100,000",True,200
+101,autodesk-aec-1y,Autodesk AEC Package 1 Year,122040.0,100000.0,orphan_price_fix,"Sheet row 123 Commercial AEC 1 year = NPR 100,000",True,200
+105,autodesk-one-software-edu-1y,Autodesk One Software Edu 1 Year,3559.0,2000.0,orphan_price_fix,"Sheet Autodesk One edu Software 1 Year = NPR 2,000",True,200
+107,autodesk-aec-edu-1y,Autodesk AEC edu Collection 1 Year,17798.0,7500.0,orphan_price_fix,"Sheet AEC edu 1 year = NPR 7,500",True,200
+108,autodesk-aec-edu-3y,Autodesk AEC Collection edu 3 Years,30510.0,12000.0,orphan_price_fix,"Sheet AEC edu 3 years = NPR 12,000",True,200
+109,autodesk-pdm-edu-1y,Autodesk PDM Edu Collection 1 Year,15255.0,7000.0,orphan_price_fix,"Sheet PDM edu 1 Year = NPR 7,000",True,200
+110,autodesk-pdm-edu-3y,Autodesk PDM Edu Collection 3 Year,30510.0,12000.0,orphan_price_fix,"Sheet PDM edu 3 Year = NPR 12,000",True,200
+112,autodesk-40-apps-edu-3y,Autodesk All 40 apps Edu 3 Year,35595.0,12000.0,orphan_price_fix,"Sheet Autodesk All 40 edu apps 3 Year = NPR 12,000",True,200
