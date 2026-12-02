@@ -172,12 +172,12 @@ const productFaqJsonLd = {
              {product.image_url ? (
                <img 
                  src={product.image_url} 
-                 alt={product.name} 
+                 alt={product.name}
                  className="product-image"
                  loading="lazy"
                  onError={(e) => {
                    e.target.onerror = null;
-                   e.target.src = '/api/cover.php';
+                   e.target.src = `/backend/cover.php?title=${encodeURIComponent(product.name || 'Product')}&slug=${encodeURIComponent(product.slug || '')}`;
                  }}
                />
              ) : (
@@ -311,7 +311,7 @@ const productFaqJsonLd = {
                       loading="lazy"
                      onError={(e) => {
                        e.target.onerror = null;
-                       e.target.src = '/api/cover.php';
+                       e.target.src = `/backend/cover.php?title=${encodeURIComponent(p.name || 'Product')}&slug=${encodeURIComponent(p.slug || '')}`;
                      }}
                    />
                  ) : (

@@ -1,0 +1,941 @@
+{
+  "summary": {
+    "targets": 133,
+    "updated": 133,
+    "errors": [],
+    "error_count": 0
+  },
+  "log": [
+    {
+      "id": 42,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8b42ef4.jpg",
+      "name": "Office 2021 Professional Plus Key (1 PC)"
+    },
+    {
+      "id": 55,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8bd93e1.jpg",
+      "name": "Office 2016 professional plus bind for windows"
+    },
+    {
+      "id": 56,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8c82ccc.jpg",
+      "name": "Office 2016 Professional Plus Key (5 PC)"
+    },
+    {
+      "id": 65,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8d0e9b7.jpg",
+      "name": "Project professional 2019 bind key 1 PC"
+    },
+    {
+      "id": 97,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8db0b5d.jpg",
+      "name": "Autodesk AutoCAD commercial 1 Year"
+    },
+    {
+      "id": 134,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8e53638.jpg",
+      "name": "Adobe Creative Cloud all apps Enterprise 12 months"
+    },
+    {
+      "id": 141,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8ed116b.jpg",
+      "name": "Adobe Acrobat Pro DC 2019 Lifetime Windows"
+    },
+    {
+      "id": 146,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b8f741eb.jpg",
+      "name": "CorelDraw 2024 Windows Preactivated"
+    },
+    {
+      "id": 1,
+      "reason": "fetch_error:HTTPError",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b901f163.jpg",
+      "name": "Windows 11 Pro Retail Key"
+    },
+    {
+      "id": 2,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b90991cd.jpg",
+      "name": "Windows 10 Pro Retail Key"
+    },
+    {
+      "id": 4,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b912574c.jpg",
+      "name": "MS Office 2021 Pro Plus"
+    },
+    {
+      "id": 5,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b91b4fe7.jpg",
+      "name": "Office 365 Pro Plus ??? 5 Devices"
+    },
+    {
+      "id": 7,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b923a2e2.jpg",
+      "name": "Quick Heal Total Security 1 User 1 Year"
+    },
+    {
+      "id": 8,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b92b6ef9.jpg",
+      "name": "K7 Total Security 1 User 1 Year"
+    },
+    {
+      "id": 383,
+      "reason": "cover.php",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b93521dd.jpg",
+      "name": "Autodesk Docs"
+    },
+    {
+      "id": 384,
+      "reason": "cover.php",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b93d3de1.jpg",
+      "name": "Autodesk Build"
+    },
+    {
+      "id": 385,
+      "reason": "cover.php",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9445a98.jpg",
+      "name": "Autodesk Takeoff"
+    },
+    {
+      "id": 200,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b94c4476.jpg",
+      "name": "Windows 10 pro activation code"
+    },
+    {
+      "id": 27,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9539df9.jpg",
+      "name": "Windows 10/11 Home OEM Key (1 PC)"
+    },
+    {
+      "id": 28,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b95c41bc.jpg",
+      "name": "Office 365 A3 5 users PC/Mac (Account+Password)"
+    },
+    {
+      "id": 30,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b965a1f8.jpg",
+      "name": "Office 365 E3 MSDN Administrator account with 25 users"
+    },
+    {
+      "id": 31,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b970c901.jpg",
+      "name": "Office 365 Personal 1TB 1Year (Key to Extend)"
+    },
+    {
+      "id": 32,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9791ef5.jpg",
+      "name": "Office 365 Family 6 users 6TB 1Year Global license"
+    },
+    {
+      "id": 33,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b981145d.jpg",
+      "name": "Office 365 Family 6 users 6TB 1Year (key to Extend)"
+    },
+    {
+      "id": 34,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9888485.jpg",
+      "name": "Microsoft 365 Business Premium Global Admin 10 users"
+    },
+    {
+      "id": 45,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9962117.jpg",
+      "name": "Office 2021 Home Business Key 1 PC/Mac (Bind Account)"
+    },
+    {
+      "id": 50,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9a66bfa.jpg",
+      "name": "Office 2019 professional plus key for 5 devices"
+    },
+    {
+      "id": 51,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9addacb.jpg",
+      "name": "Office 2019 Home Business Key 1 PC/Mac (Bind Account)"
+    },
+    {
+      "id": 52,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9b61656.jpg",
+      "name": "Office 2019 Home Business Key (1 PC)"
+    },
+    {
+      "id": 57,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9bdb28a.jpg",
+      "name": "Office 2016 Home Business Key (1 MAC Bind Account)"
+    },
+    {
+      "id": 58,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9c6603c.jpg",
+      "name": "Office 2016 Home Student Key (1 PC)"
+    },
+    {
+      "id": 59,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9cd8e82.jpg",
+      "name": "Office 2013 Professional Plus Key (5 PC)"
+    },
+    {
+      "id": 60,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9d65f80.jpg",
+      "name": "Office 2010 Professional Plus Key (5 PC)"
+    },
+    {
+      "id": 61,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9de3ffb.jpg",
+      "name": "Project standard 2024 (5 pc)"
+    },
+    {
+      "id": 64,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9e610c4.jpg",
+      "name": "Project Professional 2021 Key (5 PC)"
+    },
+    {
+      "id": 66,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9ed4ded.jpg",
+      "name": "Project Professional 2019 Key (2 PC)"
+    },
+    {
+      "id": 67,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103b9f718cc.jpg",
+      "name": "Project Professional 2016 Key (2 PC)"
+    },
+    {
+      "id": 68,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba00ba84.jpg",
+      "name": "Visio Professional 2024 Key (5 PC)"
+    },
+    {
+      "id": 69,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba07c7dc.jpg",
+      "name": "Visio Professional 2024 Bind Key for 1 pc"
+    },
+    {
+      "id": 70,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba0ec4a3.jpg",
+      "name": "Visio Professional 2021 Key (2 PC)"
+    },
+    {
+      "id": 71,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba173ed1.jpg",
+      "name": "Visio Professional 2019 Bind Key 1 PC"
+    },
+    {
+      "id": 72,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba1e463b.jpg",
+      "name": "Visio Professional 2019 Key (2 PC)"
+    },
+    {
+      "id": 73,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba26f8ec.jpg",
+      "name": "Visio Professional 2016 Key (2 PC)"
+    },
+    {
+      "id": 77,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba307df3.jpg",
+      "name": "SQL Server 2010/2013/2016/2019 Standard Retail Key (1 PC)"
+    },
+    {
+      "id": 78,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba38ab33.jpg",
+      "name": "SQL Server 2022 standard Retail Key (1 PC)"
+    },
+    {
+      "id": 84,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba41ebf7.jpg",
+      "name": "Windows Server 2022 RDS 50 CAL"
+    },
+    {
+      "id": 85,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba493368.jpg",
+      "name": "Windows Server 2019 RDS 50 CAL"
+    },
+    {
+      "id": 86,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba51605b.jpg",
+      "name": "Windows Server 2016 RDS 50 CAL"
+    },
+    {
+      "id": 87,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba589b95.jpg",
+      "name": "Windows Server 2012 R2 RDS 50 CAL"
+    },
+    {
+      "id": 88,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba6022be.jpg",
+      "name": "Windows Server 2012 RDS 50 CAL"
+    },
+    {
+      "id": 89,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba669b2f.jpg",
+      "name": "Windows Server 2008 RDS 50 CAL"
+    },
+    {
+      "id": 90,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba6ef790.jpg",
+      "name": "Google Drive without limits"
+    },
+    {
+      "id": 91,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba77254e.jpg",
+      "name": "Google Drive 10TB"
+    },
+    {
+      "id": 92,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba7e8aba.jpg",
+      "name": "Google Drive 2TB"
+    },
+    {
+      "id": 93,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba881932.jpg",
+      "name": "Google Drive 100GB"
+    },
+    {
+      "id": 99,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba90b0da.jpg",
+      "name": "Autodesk BIM Collaborate Pro 1 Year"
+    },
+    {
+      "id": 100,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103ba9809a4.jpg",
+      "name": "Autodesk PDMD Package 1 Year"
+    },
+    {
+      "id": 101,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103baa06b7e.jpg",
+      "name": "Autodesk AEC Package 1 Year"
+    },
+    {
+      "id": 105,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103baa8cb0b.jpg",
+      "name": "Autodesk One Software Edu 1 Year"
+    },
+    {
+      "id": 107,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bab0f81c.jpg",
+      "name": "Autodesk AEC edu Collection 1 Year"
+    },
+    {
+      "id": 108,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bab89394.jpg",
+      "name": "Autodesk AEC Collection edu 3 Years"
+    },
+    {
+      "id": 109,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103babef380.jpg",
+      "name": "Autodesk PDM Edu Collection 1 Year"
+    },
+    {
+      "id": 110,
+      "reason": "cover.php",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bac72362.jpg",
+      "name": "Autodesk PDM Edu Collection 3 Year"
+    },
+    {
+      "id": 112,
+      "reason": "cover.php",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bacec8df.jpg",
+      "name": "Autodesk All 40 apps Edu 3 Year"
+    },
+    {
+      "id": 132,
+      "reason": "cover.php",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bad79213.jpg",
+      "name": "Archicad version 22 Mac and PC 1 year"
+    },
+    {
+      "id": 147,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103badf0805.jpg",
+      "name": "Corona renderer account and password"
+    },
+    {
+      "id": 148,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bae6fe09.jpg",
+      "name": "V-Ray account 1 year"
+    },
+    {
+      "id": 149,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103baeeff64.jpg",
+      "name": "Sketchup pro 1 year subscription"
+    },
+    {
+      "id": 150,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103baf6efc0.jpg",
+      "name": "Sketchup studio with Vray 1 year"
+    },
+    {
+      "id": 151,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb0033cf.jpg",
+      "name": "Enscape 1 year account"
+    },
+    {
+      "id": 152,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb0738de.jpg",
+      "name": "Rhino 8 lifetime user account"
+    },
+    {
+      "id": 133,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb0e6001.jpg",
+      "name": "Adobe creative cloud admin panel 500 users"
+    },
+    {
+      "id": 135,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb173108.jpg",
+      "name": "Adobe ONE Software 1 Year enterprise"
+    },
+    {
+      "id": 136,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb1efa50.jpg",
+      "name": "Adobe Photoshop Elements 2023 win/mac Lifelong"
+    },
+    {
+      "id": 137,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb284a69.jpg",
+      "name": "Adobe Premiere Elements 2023 win/mac Lifelong"
+    },
+    {
+      "id": 138,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb3021f8.jpg",
+      "name": "Adobe Premiere Elements 2021 win/mac Lifelong"
+    },
+    {
+      "id": 139,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb3825b8.jpg",
+      "name": "Adobe Acrobat Pro DC 2017 Lifetime Windows"
+    },
+    {
+      "id": 142,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb41835f.jpg",
+      "name": "CorelDRAW Graphic/Technical suite 2021 Windows"
+    },
+    {
+      "id": 143,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb48e8a6.jpg",
+      "name": "CorelDRAW Graphic/Technical suite 2022 PC/Mac"
+    },
+    {
+      "id": 144,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb511f5e.jpg",
+      "name": "CorelDRAW 2023 graphic suit key PC/MAC"
+    },
+    {
+      "id": 145,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb58c292.jpg",
+      "name": "CorelDRAW 2024 graphic suit key PC/MAC"
+    },
+    {
+      "id": 120,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb612011.jpg",
+      "name": "Youtube premium 1 year in user ID"
+    },
+    {
+      "id": 121,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb698eef.jpg",
+      "name": "Netflix Premium 5 Screens 3 Months"
+    },
+    {
+      "id": 122,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb711756.jpg",
+      "name": "Netflix Premium 5 Screens 6 Months"
+    },
+    {
+      "id": 123,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb77fed9.jpg",
+      "name": "Netflix Premium 5 Screens 12 Months"
+    },
+    {
+      "id": 124,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb7f2c1c.jpg",
+      "name": "Netflix Premium 1 Screen 6 Months"
+    },
+    {
+      "id": 125,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb874439.jpg",
+      "name": "Netflix Premium 1 Screen 12 Months"
+    },
+    {
+      "id": 128,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb8ecc36.jpg",
+      "name": "Spotify Premium Account 6 Months"
+    },
+    {
+      "id": 129,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bb97c6cd.jpg",
+      "name": "Spotify Premium Account 12 Months"
+    },
+    {
+      "id": 130,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bba052d8.jpg",
+      "name": "Spotify Premium 6 Months Extend own account"
+    },
+    {
+      "id": 131,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bba8795a.jpg",
+      "name": "Spotify Premium 12 Months Extend own account"
+    },
+    {
+      "id": 153,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbb0977e.jpg",
+      "name": "LinkedIn premium career 12 months"
+    },
+    {
+      "id": 154,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbb76165.jpg",
+      "name": "LinkedIn premium business 6 months"
+    },
+    {
+      "id": 155,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbbed8c3.jpg",
+      "name": "LinkedIn premium business 12 months"
+    },
+    {
+      "id": 171,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbc75d5f.jpg",
+      "name": "Acronis Cyber Protect Home Office 1 user"
+    },
+    {
+      "id": 177,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbd0fa0b.jpg",
+      "name": "Maxon account Cinema 4D Redshift 1 year"
+    },
+    {
+      "id": 178,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbd869d5.jpg",
+      "name": "Maxon in user own account 1 year"
+    },
+    {
+      "id": 119,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbe0d748.jpg",
+      "name": "ChatGPT 1 month account"
+    },
+    {
+      "id": 196,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbe93cf0.jpg",
+      "name": "Adobe Acrobat Pro DC 2021 Installation Mac/PC"
+    },
+    {
+      "id": 197,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbf1a2d5.jpg",
+      "name": "Adobe Illustrator 2021/2020/2018/CS6 Installation"
+    },
+    {
+      "id": 198,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bbf91e4e.jpg",
+      "name": "Photoshop 2021 Installation"
+    },
+    {
+      "id": 199,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc01a3c4.jpg",
+      "name": "SmartDraw 2013 Enterprise Installation"
+    },
+    {
+      "id": 94,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc09e6d6.jpg",
+      "name": "Lumion PRO key for one year"
+    },
+    {
+      "id": 95,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc11a997.jpg",
+      "name": "Lumion edu account and password for one year"
+    },
+    {
+      "id": 96,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc18ee7d.jpg",
+      "name": "Lumion edu key bind to user ID"
+    },
+    {
+      "id": 126,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc21861a.jpg",
+      "name": "Grammarly 3 months edu"
+    },
+    {
+      "id": 127,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc290e49.jpg",
+      "name": "Grammarly 1 year"
+    },
+    {
+      "id": 179,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc3132b3.jpg",
+      "name": "InVideo in your own ID 1 Month"
+    },
+    {
+      "id": 185,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc396d94.jpg",
+      "name": "Canva Edu Admin panel 490 seats lifelong"
+    },
+    {
+      "id": 186,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc40d4d0.jpg",
+      "name": "Nitro Pro 11"
+    },
+    {
+      "id": 187,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc48a740.jpg",
+      "name": "Nitro Pro 12"
+    },
+    {
+      "id": 188,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc50c0a4.jpg",
+      "name": "Nitro Pro 13 key"
+    },
+    {
+      "id": 166,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc58397c.jpg",
+      "name": "IBM SPSS key for mac and windows"
+    },
+    {
+      "id": 168,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc5f1eef.jpg",
+      "name": "ZebraDesigner 3 Pro activation license"
+    },
+    {
+      "id": 170,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc685d0d.jpg",
+      "name": "JetBrains Family bucket 2023 1 Device"
+    },
+    {
+      "id": 172,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc70b805.jpg",
+      "name": "EndNote 21 Official license 1 Device"
+    },
+    {
+      "id": 174,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc78cb12.jpg",
+      "name": "Matlab 2016-2022A/B Programming Software"
+    },
+    {
+      "id": 175,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc80c471.jpg",
+      "name": "Tableau Pro Desktop Business license"
+    },
+    {
+      "id": 176,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc88fd8c.jpg",
+      "name": "Bluebeam Revu 20"
+    },
+    {
+      "id": 20,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc91f12b.jpg",
+      "name": "Windows 10 Enterprise LTSC 2021 MAK Key (20 PC)"
+    },
+    {
+      "id": 21,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bc9a7988.jpg",
+      "name": "Windows 10 Enterprise LTSC 2019 MAK Key (20 PC)"
+    },
+    {
+      "id": 22,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bca2f1f3.jpg",
+      "name": "Windows 10 Enterprise LTSC 2019 N MAK Key (20 PC)"
+    },
+    {
+      "id": 23,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bca9ed08.jpg",
+      "name": "Windows 10 Enterprise LTSC 2019 MAK Key (50 PC)"
+    },
+    {
+      "id": 24,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcb21bef.jpg",
+      "name": "Windows 10 Enterprise LTSB 2016 MAK Key (20 PC)"
+    },
+    {
+      "id": 16,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcb95ccf.jpg",
+      "name": "Windows 10/11 Home OEM Key (1 PC)"
+    },
+    {
+      "id": 17,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcc165a8.jpg",
+      "name": "Windows 8.1 Pro Retail Key (5 PC)"
+    },
+    {
+      "id": 9,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcc82f24.jpg",
+      "name": "Windows 8.1 Pro Retail Key (1 PC)"
+    },
+    {
+      "id": 12,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcd0aa64.jpg",
+      "name": "Windows 10 Education"
+    },
+    {
+      "id": 13,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcd73b90.jpg",
+      "name": "Windows 10 Workstation"
+    },
+    {
+      "id": 14,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcde2dfd.jpg",
+      "name": "Windows 10 Student"
+    },
+    {
+      "id": 15,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bce6c78a.jpg",
+      "name": "Windows 10/11 Pro N"
+    },
+    {
+      "id": 3,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcee83dc.jpg",
+      "name": "Windows 11 Home Retail License Key"
+    },
+    {
+      "id": 6,
+      "reason": "legacy_products_path",
+      "ok": true,
+      "url": "https://shop.hedztech.com/uploads/img_6b103bcf75a52.jpg",
+      "name": "MS Office 2019 Professional Plus"
+    }
+  ]
+}

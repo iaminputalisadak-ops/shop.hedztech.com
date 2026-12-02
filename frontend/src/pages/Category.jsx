@@ -130,7 +130,7 @@ export default function Category() {
                              loading="lazy"
                              onError={(e) => {
                                e.target.onerror = null;
-                               e.target.src = '/api/cover.php';
+                               e.target.src = `/backend/cover.php?title=${encodeURIComponent(p.name || 'Product')}&slug=${encodeURIComponent(p.slug || '')}`;
                              }}
                            />
                          </div>

@@ -506,10 +506,10 @@ function ProductCard({ product }) {
                  alt={`${product.name} - buy in Nepal at Nepal TechGuard`}
                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
                  loading="lazy"
-                 onError={(e) => {
-                   e.target.onerror = null;
-                   e.target.src = '/api/cover.php';
-                 }}
+                  onError={(e) => {
+                    e.target.onerror = null;
+                    e.target.src = `/backend/cover.php?title=${encodeURIComponent(product.name || 'Product')}&slug=${encodeURIComponent(product.slug || '')}`;
+                  }}
                  whileHover={{ scale: 1.02 }}
                  transition={{ duration: 0.3 }}
                />
