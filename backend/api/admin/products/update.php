@@ -27,6 +27,12 @@ $rating = array_key_exists('rating', $input) ? (float) $input['rating'] : null;
 $review_count = array_key_exists('review_count', $input) ? (int) $input['review_count'] : null;
 $is_featured = array_key_exists('is_featured', $input) ? (int) (bool) $input['is_featured'] : null;
 $is_active = array_key_exists('is_active', $input) ? (int) (bool) $input['is_active'] : null;
+$is_bestseller = array_key_exists('is_bestseller', $input) ? (int) (bool) $input['is_bestseller'] : null;
+$is_new_arrival = array_key_exists('is_new_arrival', $input) ? (int) (bool) $input['is_new_arrival'] : null;
+$status = array_key_exists('status', $input) ? trim((string) $input['status']) : null;
+$sku = array_key_exists('sku', $input) ? trim((string) $input['sku']) : null;
+$tags = array_key_exists('tags', $input) ? ($input['tags'] ?? null) : null;
+$attributes = array_key_exists('attributes', $input) ? ($input['attributes'] ?? null) : null;
 $brand_name = array_key_exists('brand_name', $input) ? trim($input['brand_name']) : null;
 $region = array_key_exists('region', $input) ? trim($input['region']) : null;
 $sold_count = array_key_exists('sold_count', $input) ? (int) $input['sold_count'] : null;
@@ -73,17 +79,61 @@ if (!empty($updates)) {
 }
 
 if (is_array($variants)) {
-    $pdo->prepare('DELETE FROM product_variants WHERE product_id = ?')->execute([$id]);
-    foreach ($variants as $v) {
-        $vname = trim($v['name'] ?? '');
-        $vprice = isset($v['price']) ? (float) $v['price'] : 0;
-        $vorig = isset($v['original_price']) && $v['original_price'] !== '' ? (float) $v['original_price'] : null;
-        $vstock = (int) ($v['stock'] ?? 0);
-        $vsku = trim($v['sku'] ?? '');
-        if ($vname !== '' || $vprice > 0) {
-            $ins = $pdo->prepare('INSERT INTO product_variants (product_id, name, price, original_price, stock, sku) VALUES (?, ?, ?, ?, ?, ?)');
-            $ins->execute([$id, $vname ?: 'Default', $vprice, $vorig, $vstock, $vsku ?: null]);
+    try {
+        // Do not DELETE variants referenced by order_items (FK). Update in place,
+        // and only insert when the product has no variants yet.
+        $existing = $pdo->prepare('SELECT id, name FROM product_variants WHERE product_id = ? ORDER BY id ASC');
+        $existing->execute([$id]);
+        $rows = $existing->fetchAll() ?: [];
+
+        foreach ($variants as $idx => $v) {
+            $vname = trim($v['name'] ?? '');
+            $vprice = isset($v['price']) ? (float) $v['price'] : 0;
+            $vorig = isset($v['original_price']) && $v['original_price'] !== '' ? (float) $v['original_price'] : null;
+            $vstock = (int) ($v['stock'] ?? 0);
+            $vsku = trim($v['sku'] ?? '');
+            if ($vname === '' && $vprice <= 0) {
+                continue;
+            }
+            $vname = $vname !== '' ? $vname : 'Standard';
+
+            if (isset($rows[$idx])) {
+                $vid = (int) $rows[$idx]['id'];
+                try {
+                    $upd = $pdo->prepare('UPDATE product_variants SET name = ?, price = ?, original_price = ?, stock = ?, sku = ? WHERE id = ? AND product_id = ?');
+                    $upd->execute([$vname, $vprice, $vorig, $vstock, $vsku !== '' ? $vsku : null, $vid, $id]);
+                } catch (Throwable $e) {
+                    $upd = $pdo->prepare('UPDATE product_variants SET name = ?, price = ? WHERE id = ? AND product_id = ?');
+                    $upd->execute([$vname, $vprice, $vid, $id]);
+                }
+            } else {
+                try {
+                    $ins = $pdo->prepare('INSERT INTO product_variants (product_id, name, price, original_price, stock, sku) VALUES (?, ?, ?, ?, ?, ?)');
+                    $ins->execute([$id, $vname, $vprice, $vorig, $vstock, $vsku !== '' ? $vsku : null]);
+                } catch (Throwable $e) {
+                    $ins = $pdo->prepare('INSERT INTO product_variants (product_id, name, price) VALUES (?, ?, ?)');
+                    $ins->execute([$id, $vname, $vprice]);
+                }
+            }
         }
+
+        // If sheet/API sends fewer variants than DB has, update leftover rows to the first price
+        // so cards never show stale amounts. Keep rows for order history FK safety.
+        if ($rows && $variants) {
+            $first = $variants[0];
+            $fprice = isset($first['price']) ? (float) $first['price'] : 0;
+            for ($i = count($variants); $i < count($rows); $i++) {
+                $vid = (int) $rows[$i]['id'];
+                try {
+                    $pdo->prepare('UPDATE product_variants SET price = ? WHERE id = ? AND product_id = ?')->execute([$fprice, $vid, $id]);
+                } catch (Throwable $e) {
+                }
+            }
+        }
+    } catch (Throwable $e) {
+        http_response_code(500);
+        echo json_encode(['success' => false, 'message' => 'Variant update failed: ' . $e->getMessage()]);
+        exit;
     }
 }
 

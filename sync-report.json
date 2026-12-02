@@ -1,0 +1,868 @@
+{
+  "sheet_count": 241,
+  "live_count": 200,
+  "matched": 71,
+  "to_update": 70,
+  "to_create": 170,
+  "unmatched_live": 129,
+  "missing_names": [
+    "chatgpt Plus in user's email for one month",
+    "chatgpt Plus in user's email for 12 months",
+    "Chatgpt Plus private_1 month",
+    "Chatgpt Plus private_ 3 months",
+    "Google Gemini AI pro in user's email for 12 months",
+    "Canva Pro shared (1 Month)",
+    "Canva Pro shared (3 Months)",
+    "Canva Pro shared (6 Months)",
+    "Canva Pro shared (1 Year)",
+    "Canva Pro private (1 Month)",
+    "Canva Pro private (3 Months)",
+    "Canva Pro private (6 Months)",
+    "Canva Pro private (1 Year)",
+    "Gamma AI Plus shared (1 Month)",
+    "Gamma AI Plus shared (3 Months)",
+    "Gamma AI Plus shared (6 Months)",
+    "Gamma AI Plus private (1 Year)",
+    "Gamma AI Plus private (1 Month)",
+    "Gamma AI Plus private (3 Months)",
+    "Gamma AI Plus private (6 Months)",
+    "Write Human Basic private (1 Year)",
+    "Write Human Basic private (1 Month)",
+    "Write Human Basic private (3 Months)",
+    "Write Human Basic private (6 Months)",
+    "Windows 10/11 Pro OEM Key (1 PC) >10 pcs",
+    "Windows 10/11 Pro OEM Key (5 PC)",
+    "Windows 10/11 Pro Education OEM",
+    "Windows 7 Pro/Home MAK Key (20 PC)",
+    "Office 365 A3 5 users PC/MAC account and password in desktop apps with 100GB one drive Customized Name",
+    "Office 365 A3 pro 5 users PC/MAC account and password with desktop apps without onedrive",
+    "Office 365 A3 5 users PC/Mac (Account+Password) in desktop apps without onedrive Customized Name",
+    "Office 365 E3 (Onedrive 5TB) Account + password in customized name with copilot",
+    "Office 365 E3 Admin accounts with 25 users each with 5TB with copilot",
+    "Microsoft 365 Business Standard Key for one year with Teams",
+    "Microsoft 365 Business Premium Nonprofit 10 users admin account and password",
+    "Microsoft 365 Business Basic Nonprofit 300 users admin account and password",
+    "Office 365 Personal 1TB 1Year activate user's own account (need user's login detail)",
+    "Office 365 Personal 1TB 1Year Key activate user's own account (Japan works globally)",
+    "Office 365 Family 6 users 6TB 1Year Key activate user's own account (China HK works globally)",
+    "Office 365 Family Account in user's own email 1TB 1Year (global)",
+    "Microsoft 365 Premium admin account with Copilot features for one year renew user's email 6 TB Onedrive For one to six people (global)",
+    "Microsoft 365 Premium user for one year in user's own email 1 TB Onedrive (global)",
+    "office 2024 pro plus MAK/Volume key for 50 pcs",
+    "office 2024 pro plus MAK/Volume key for 100 pcs",
+    "office 2024 pro plus MAK/Volume key for 500 pcs",
+    "Office 2021 LTSC Professional Plus MAK Key 100 PC",
+    "Office 2021 professional plus phone key",
+    "Office 2021 Home Business Key 1 PC/Mac (Bind Account) Excluding Japan, China and Brazil",
+    "office 2019 professional plus key (5 pc)",
+    "Capcut Pro shared (1 Month)",
+    "Capcut Pro shared (3 Month)",
+    "Capcut Pro shared (6 Month)",
+    "Capcut Pro shared (1 Year )",
+    "SQL Server 2022 Standard",
+    "SQL Server 2010/2012/2013/2014/2016/2017/2019 Standard Retail Key (1 PC)",
+    "Server 2012 Foundation key",
+    "Windows Server 2025 Remote Desktop Services Device/User Connections 50 CAL",
+    "Windows Server 2022 Remote Desktop Services Device/User Connections 50 CAL",
+    "Windows Server 2019 Remote Desktop Services Device/User Connections 50 CAL",
+    "Windows Server 2016 Remote Desktop Services Device/User Connections 50 CAL",
+    "Windows Server 2012 Remote Desktop Services Device/User Connections 50 CAL",
+    "Youtube premium Individual 12 months in user's own email",
+    "Turnitin private package 1 (5 files per 10 days, third party website) (1 Month)",
+    "Turnitin private package 1 (5 files per 10 days, third party website) (3 Months)",
+    "Turnitin private package 1 (5 files per 10 days, third party website) (6 Months)",
+    "Turnitin private package 1 (5 files per 10 days, third party website) (1 Year)",
+    "Turnitin private package 3 (15 files per 15 days, third party website) (1 Month)",
+    "Turnitin private package 3 (15 files per 15 days, third party website) (3 Months)",
+    "Turnitin private package 3 (15 files per 15 days, third party website) (6 Months)",
+    "Turnitin private package 3 (15 files per 15 days, third party website) (1 Year)",
+    "Turnitin private package 4(50 files per month, third party website) (1 Month)",
+    "Turnitin private package 4(50 files per month, third party website) (3 Months)",
+    "Turnitin private package 4(50 files per month, third party website) (6 Months)",
+    "Turnitin private package 4(50 files per month, third party website) (1 Year)",
+    "Power Bi Pro account for lifetime in customize name",
+    "Commercial AutoCAD 1 Year",
+    "Commercial Forma Design Collaboration ( BIM Collaborate Pro) 1 year",
+    "Commercial Product Design & Manufacturing PDMC commercial 1 year",
+    "Commercial Architecture Engineering & construction collection AEC commercial 1 year",
+    "Autodesk construction cloud:",
+    "Project standard 2024 Bind key",
+    "Access 2024 Bind key",
+    "Word 2024 Bind key",
+    "Excel 2024 Bind key",
+    "Powerpoint 2024 Bind key",
+    "Outlook 2024 Bind key",
+    "Solidworks for 1 year edu account and password with watermark",
+    "Flowjo 10.10 Lifetime License for WIN and MAC",
+    "JetBrains edu Family bucket subscription with all pro features 2023 (1 Device)",
+    "Acronis Cyber Protect home OFFICE license for 1 user",
+    "EndNote 2025 Official license (1 Device) for mac and windows",
+    "EndNote 21 Official license (1 Device) for mac and windows",
+    "Matlab 2016-2025 A/B Programming Software (Official Download)",
+    "Tableau Pro version Desktop Business and analytics license",
+    "Bluebeam Revu 20 (20.3.15)",
+    "Maxon account ( Cinema 4d, Forger red giant, redshift) for 1 year",
+    "Maxon in user's own account ( Cinema 4d, Forger red giant, redshift) for 1 year",
+    "Rhino 8 in user's own account for lifelong",
+    "Autodesk One edu Software 1 Year Inventor Professional/Maya/Civil 3D/Revit/ autocad LT etc.",
+    "Autodesk Architecture Engineering & construction collection AEC edu 1 year",
+    "Autodesk Architecture Engineering & construction collection AEC edu 3 years",
+    "Autodesk Product Design and Manufacturing Collection edu (13 apps included) 1 Year",
+    "Autodesk Product Design and Manufacturing Collection edu (13 apps included) 3 Year",
+    "Autodesk All 40 edu apps 3 Year",
+    "Parallel Desktop 26 Standard key lifelong",
+    "Parallel Desktop 26 Pro key lifelong",
+    "Parallel Desktop 26 Business key lifelong",
+    "Norton 360 Premium Key (1 pc 1 year)",
+    "Norton 360 Premium 10 Devices 1 Year Key Global License (account, password and key)",
+    "Norton 360 Deluxe Key (1 pc 1 year)",
+    "Norton 360 Deluxe (5 pc 1 year Account+Key)",
+    "Norton Security Deluxe (3 pc 1 year Bind Account+Key)",
+    "Norton Security Deluxe (5 pc 1 year Bind Account+Key)",
+    "Norton Security Premium (10 pc 1 year Bind Account+Key)",
+    "Norton Security Premium (10 pc 2 year Bind Account+Key)",
+    "Norton Security Premium (10 pc 3 year Bind Account+Key)",
+    "McAfee Internet Security 10 Devices 1 Year Bind Key",
+    "McAfee LiveSafe 2024 1 Device 1 Year Key",
+    "McAfee LiveSafe 2024 unlimited Devices 1 Year extend",
+    "McAfee Total Protection 2024 1 Device 1 Year Bind Key",
+    "McAfee Total Protection 2024 10 Devices 1 Year Bind Key",
+    "Perplexity Pro 12 months in user's own Email",
+    "Grammarly 3 months edu exclusive account (extremely stable)",
+    "Grammarly 1 year edu exclusive account",
+    "DAZN Premium 1 account for 1 month",
+    "Netflix Premium 1 account (4K/UHD, 4 devices) for 1 month",
+    "Netflix Premium 1 account (4K/UHD, 1 device) for 1 month",
+    "Spotify Premium 6 months Extend your own account//new account",
+    "Spotify Premium 12 Months Extend your own account/ new account",
+    "Archicad education key 29~ 25 1 year (key and email will be sent)",
+    "Archicad education key 29~ 25 2 years (key and email will be sent)",
+    "Adobe Creative Cloud all apps Enterprise subscription for 12 months",
+    "Adobe Creative Cloud all apps Enterprise subscription for 6 months",
+    "Adobe Creative Cloud all apps Enterprise subscription for 3 months",
+    "Adobe Creative Cloud all apps Enterprise subscription for 12 months (profile name without school/academy)",
+    "Adobe Creative Cloud ONE app Enterprise subscription for 12 months (profile name without school/academy)",
+    "Adobe Creative cloud all apps redeem key for individuals for 12 months (Japan key works globally) with 4000 credits STABLE",
+    "Adobe Creative Cloud all apps redeem key for individuals for 12 months (Europe key works globally) with 4000 credits STABLE",
+    "Adobe Acrobat redeem key for individuals for 12 months (Japan key works globally) STABLE",
+    "Adobe Illustrator redeem key for individuals for 12 months (Japan key works globally) STABLE",
+    "Adobe PS and LR redeem key for individuals for 12 months (Japan key works globally) STABLE",
+    "Adobe acrobat pro DC 2020 Lifetime win license",
+    "Adobe acrobat pro DC 2022 Lifetime win license",
+    "nitro pro 10 key ( Online Activation)",
+    "Coreldraw 2024 technical suite for windows commercial license",
+    "Coreldraw 2024 graphics suite for Mac commercial license",
+    "Coreldraw 2024 graphics suite for Windows commercial license",
+    "Coreldraw 2025 Technical Suit for Windows commercial license",
+    "CorelDraw graphics suite 2024 license and download pack for mac",
+    "CorelDraw technical suite 2024 license and download pack for windows",
+    "CorelDraw technical suite 2025 license and download pack for windows",
+    "CorelDraw technical suite 2024 license and download pack for mac",
+    "CorelDraw graphics suite 2026 license and download pack for mac",
+    "CorelDraw graphics suite/Technical Suite 2026 license and download pack for windows",
+    "Corona account and password",
+    "Corona 12 premium commercial in user's own ID",
+    "Sketchup pro 2025/2024 installation for 1 year",
+    "Enscape edu for 1 year in user's ID without watermark",
+    "camtasia essential 2024 lifetime key",
+    "camtasia essential 1 year key in lastest version",
+    "LinkedIn premium Career Premium redeem link for 12 months",
+    "LinkedIn premium business Premium redeem link for 2 months",
+    "LinkedIn premium business Premium redeem link for 12 months direct redeem link",
+    "IBM SPSS 31 Lifetime key for mac and windows",
+    "IBM SPSS 30 Lifetime key for mac and windows",
+    "IBM SPSS 28 Lifetime key for mac and windows",
+    "Figma edu Pro activated under clients id 12 months",
+    "Capcut Pro activated under clients id 6 months",
+    "Capcut Pro activated under clients id 12 months",
+    "Canva Edu Admin pannel with 490 seats for lifelong"
+  ],
+  "updates": [
+    {
+      "id": 10,
+      "live_name": "Windows 10/11 Pro Retail Key (1 PC)",
+      "sheet_name": "Windows 10/11 Pro Retail Key (1 PC)",
+      "live_price": 750.0,
+      "sheet_price": 900.0,
+      "reasons": [
+        "price 750.0->900.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 11,
+      "live_name": "Windows 10/11 Pro OEM Key (1 PC)",
+      "sheet_name": "Windows 10/11 Pro OEM Key (1 PC)",
+      "live_price": 2500.0,
+      "sheet_price": 1700.0,
+      "reasons": [
+        "price 2500.0->1700.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 18,
+      "live_name": "Windows 11/10 Home Retail Key (5 PC)",
+      "sheet_name": "Windows 11/10 Home Retail Key (5 PC)",
+      "live_price": 13200.0,
+      "sheet_price": 8500.0,
+      "reasons": [
+        "price 13200.0->8500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 19,
+      "live_name": "Windows 10/11 Pro MAK Key (20 PC)",
+      "sheet_name": "Windows 10/11 Pro MAK Key (20 PC)",
+      "live_price": 19200.0,
+      "sheet_price": 10000.0,
+      "reasons": [
+        "price 19200.0->10000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 25,
+      "live_name": "Windows 10 Enterprise MAK Key (20 PC)",
+      "sheet_name": "Windows 10 Enrerprise Mac Key(20 pc)",
+      "live_price": 9600.0,
+      "sheet_price": 5000.0,
+      "reasons": [
+        "price 9600.0->5000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 26,
+      "live_name": "Windows 10 Enterprise MAK Key (50 PC)",
+      "sheet_name": "Windows 10 Enrerprise Mac Key(50 pc)",
+      "live_price": 12000.0,
+      "sheet_price": 7000.0,
+      "reasons": [
+        "price 12000.0->7000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 29,
+      "live_name": "Office 365 E3 (Onedrive 5TB) Account + password",
+      "sheet_name": "Office 365 E3 (Onedrive 5TB) Account + password with copilot",
+      "live_price": 15000.0,
+      "sheet_price": 6000.0,
+      "reasons": [
+        "price 15000.0->6000.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 39,
+      "live_name": "Office 2024 Home and Business win /mac",
+      "sheet_name": "Office 2024 Home and Business win /mac Bind key",
+      "live_price": 54000.0,
+      "sheet_price": 40000.0,
+      "reasons": [
+        "price 54000.0->40000.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 40,
+      "live_name": "Office 2024 Home and Student win /mac",
+      "sheet_name": "Office 2024 Home and Student win /mac",
+      "live_price": 45000.0,
+      "sheet_price": 20000.0,
+      "reasons": [
+        "price 45000.0->20000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 41,
+      "live_name": "Office 2021 professional plus phone key",
+      "sheet_name": "Office 2021 professional plus phone key with CID",
+      "live_price": 900.0,
+      "sheet_price": 1200.0,
+      "reasons": [
+        "price 900.0->1200.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 43,
+      "live_name": "Office 2021 Professional Plus Key (5 PC)",
+      "sheet_name": "office 2021 professional plus key (5 pc)",
+      "live_price": 16200.0,
+      "sheet_price": 6000.0,
+      "reasons": [
+        "price 16200.0->6000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 44,
+      "live_name": "Office 2021 Professional Plus Key (1 PC Bind Account)",
+      "sheet_name": "Office 2021 Professional Plus Key (1 PC Bind Account)",
+      "live_price": 13500.0,
+      "sheet_price": 7000.0,
+      "reasons": [
+        "price 13500.0->7000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 46,
+      "live_name": "Office 2021 Home Business Key (1 MAC Bind Account)",
+      "sheet_name": "Office 2021 Home Business Key (1 MAC Bind Account)",
+      "live_price": 11050.0,
+      "sheet_price": 7500.0,
+      "reasons": [
+        "price 11050.0->7500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 47,
+      "live_name": "Office 2021 Home Student Key (1 PC Bind Account)",
+      "sheet_name": "Office 2021 Home Student Key (1 PC Bind Account)",
+      "live_price": 47250.0,
+      "sheet_price": 30000.0,
+      "reasons": [
+        "price 47250.0->30000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 48,
+      "live_name": "Office 2019 Professional Plus Key (1 PC) Retail",
+      "sheet_name": "office 2019 professional plus key (1 PC)",
+      "live_price": 3600.0,
+      "sheet_price": 2500.0,
+      "reasons": [
+        "price 3600.0->2500.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 49,
+      "live_name": "Office 2019 Professional Plus Key (1 PC Bind Account)",
+      "sheet_name": "Office 2019 Professional Plus Key (1 PC Bind Account)",
+      "live_price": 11700.0,
+      "sheet_price": 6500.0,
+      "reasons": [
+        "price 11700.0->6500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 53,
+      "live_name": "Office 2019 Home Business Key (1 MAC Bind Account)",
+      "sheet_name": "Office 2019 Home Business Key (1 MAC Bind Account)",
+      "live_price": 7800.0,
+      "sheet_price": 5500.0,
+      "reasons": [
+        "price 7800.0->5500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 54,
+      "live_name": "Office 2019 Home Student Key (1 PC Bind Account)",
+      "sheet_name": "Office 2019 Home Student Key (1 PC Bind Account) for windows",
+      "live_price": 23400.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 23400.0->15000.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 79,
+      "live_name": "Server 2025 Standard/Datacenter Retail Key (2 PC)",
+      "sheet_name": "Server 2025 Standard/Datacenter Retail Key (2 PC)",
+      "live_price": 13500.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 13500.0->15000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 80,
+      "live_name": "Server 2022 Standard/Datacenter Retail Key (2 PC)",
+      "sheet_name": "Server 2022 Standard/Datacenter Retail Key (2 PC)",
+      "live_price": 5250.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 5250.0->15000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 81,
+      "live_name": "Server 2021 Standard/Datacenter Retail Key (2 PC)",
+      "sheet_name": "Server 2021 Standard/Datacenter Retail Key (2 PC)",
+      "live_price": 5250.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 5250.0->15000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 82,
+      "live_name": "Server 2019 Standard/Datacenter/Essential Retail Key (2 PC)",
+      "sheet_name": "Server 2019 Standard/Datacenter Retail Key (2 PC)",
+      "live_price": 4500.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 4500.0->15000.0",
+        "rename"
+      ],
+      "score": 0.9038461538461539
+    },
+    {
+      "id": 83,
+      "live_name": "Server 2016 Standard/Datacenter/Essential Retail Key (2 PC)",
+      "sheet_name": "Server 2016 Standard/Datacenter/Essential Retail Key (2 PC)",
+      "live_price": 4500.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 4500.0->15000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 76,
+      "live_name": "SQL Server 2019 Enterprise",
+      "sheet_name": "Server 2019 Enterprise",
+      "live_price": 4500.0,
+      "sheet_price": 45000.0,
+      "reasons": [
+        "price 4500.0->45000.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 35,
+      "live_name": "VMware workstation pro 17 lifelong key for windows",
+      "sheet_name": "VMware workstation pro 17 lifelong key for windows",
+      "live_price": 1200.0,
+      "sheet_price": 1500.0,
+      "reasons": [
+        "price 1200.0->1500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 36,
+      "live_name": "VMware Fusion Pro 13 lifelong key for mac",
+      "sheet_name": "VMware Fusion Pro 13 lifelong key for mac",
+      "live_price": 1200.0,
+      "sheet_price": 1500.0,
+      "reasons": [
+        "price 1200.0->1500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 37,
+      "live_name": "Power Bi account for lifetime",
+      "sheet_name": "Power Bi account for lifetime",
+      "live_price": 2700.0,
+      "sheet_price": 3000.0,
+      "reasons": [
+        "price 2700.0->3000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 38,
+      "live_name": "Power Bi Pro account for lifetime",
+      "sheet_name": "Power Bi Pro account for lifetime",
+      "live_price": 6000.0,
+      "sheet_price": 4000.0,
+      "reasons": [
+        "price 6000.0->4000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 98,
+      "live_name": "Commercial Fusion 360/Revit/Inventor Pro/Maya/AutoCAD LT 1 Year",
+      "sheet_name": "Commercial Fusion 360/ Revit/ Inventor pro/ maya/ autocad LT... 1 year",
+      "live_price": 91530.0,
+      "sheet_price": 50000.0,
+      "reasons": [
+        "price 91530.0->50000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 102,
+      "live_name": "Auto Desk Commercial All Apps 1 Year",
+      "sheet_name": "Autodesk commercial All Apps 1 year",
+      "live_price": 259335.0,
+      "sheet_price": 200000.0,
+      "reasons": [
+        "price 259335.0->200000.0",
+        "rename"
+      ],
+      "score": 0.9859154929577465
+    },
+    {
+      "id": 62,
+      "live_name": "Project pro 2024 Bind key for 1 pc",
+      "sheet_name": "Project pro 2024 Bind key",
+      "live_price": 15750.0,
+      "sheet_price": 15000.0,
+      "reasons": [
+        "price 15750.0->15000.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 63,
+      "live_name": "Project Professional 2021 Key (2 PC)",
+      "sheet_name": "Project Professional 2021 Key (2 PC)",
+      "live_price": 2250.0,
+      "sheet_price": 2500.0,
+      "reasons": [
+        "price 2250.0->2500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 74,
+      "live_name": "Access 2016 Key (2 PC)",
+      "sheet_name": "Access 2016 Key (2 PC)",
+      "live_price": 2250.0,
+      "sheet_price": 2000.0,
+      "reasons": [
+        "price 2250.0->2000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 75,
+      "live_name": "Access 2021 Key (2 PC)",
+      "sheet_name": "Access 2021 Key (2 PC)",
+      "live_price": 2700.0,
+      "sheet_price": 2500.0,
+      "reasons": [
+        "price 2700.0->2500.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 167,
+      "live_name": "Trend Micro Maximum Security 1 Device 1 Year",
+      "sheet_name": "Trend Micro Maximum Security 1 Device 1 Year Key",
+      "live_price": 3629.0,
+      "sheet_price": 3000.0,
+      "reasons": [
+        "price 3629.0->3000.0",
+        "rename"
+      ],
+      "score": 0.9565217391304348
+    },
+    {
+      "id": 169,
+      "live_name": "Bitdefender Total Security 5 Devices 90 Days",
+      "sheet_name": "Bitdefender Total Security 5 Devices 90 Days (account)",
+      "live_price": 3722.0,
+      "sheet_price": 3500.0,
+      "reasons": [
+        "price 3722.0->3500.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 173,
+      "live_name": "Internet Download Manager IDM official license",
+      "sheet_name": "Internet Download Manager official license/ IDM",
+      "live_price": 10236.0,
+      "sheet_price": 8000.0,
+      "reasons": [
+        "price 10236.0->8000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 103,
+      "live_name": "Autodesk AutoCAD Edu 1 Year",
+      "sheet_name": "Autodesk AutoCAD edu 1 Year",
+      "live_price": 3051.0,
+      "sheet_price": 2000.0,
+      "reasons": [
+        "price 3051.0->2000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 104,
+      "live_name": "Autodesk AutoCAD Edu 3 Year",
+      "sheet_name": "Autodesk AutoCAD edu 3 Year",
+      "live_price": 7628.0,
+      "sheet_price": 5000.0,
+      "reasons": [
+        "price 7628.0->5000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 106,
+      "live_name": "Autodesk One Software Edu 3 Year",
+      "sheet_name": "Autodesk One edu Software 3 Year",
+      "live_price": 8136.0,
+      "sheet_price": 5000.0,
+      "reasons": [
+        "price 8136.0->5000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 111,
+      "live_name": "Autodesk All 40 apps Edu 1 Year",
+      "sheet_name": "Autodesk All 40 edu apps 1 Year",
+      "live_price": 20340.0,
+      "sheet_price": 7000.0,
+      "reasons": [
+        "price 20340.0->7000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 113,
+      "live_name": "Parallel Desktop 19 Standard Key Lifelong",
+      "sheet_name": "Parallel Desktop 19 Standard key lifelong",
+      "live_price": 12713.0,
+      "sheet_price": 12000.0,
+      "reasons": [
+        "price 12713.0->12000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 114,
+      "live_name": "Parallel Desktop 19 Pro Key Lifelong",
+      "sheet_name": "Parallel Desktop 19 Pro key lifelong",
+      "live_price": 14747.0,
+      "sheet_price": 14000.0,
+      "reasons": [
+        "price 14747.0->14000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 115,
+      "live_name": "Parallel Desktop 19 Business Key Lifelong",
+      "sheet_name": "Parallel Desktop 19 Business key lifelong",
+      "live_price": 19832.0,
+      "sheet_price": 16000.0,
+      "reasons": [
+        "price 19832.0->16000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 116,
+      "live_name": "Parallel Desktop 20 Standard Key Lifelong",
+      "sheet_name": "Parallel Desktop 20 Standard key lifelong",
+      "live_price": 12713.0,
+      "sheet_price": 12000.0,
+      "reasons": [
+        "price 12713.0->12000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 117,
+      "live_name": "Parallel Desktop 20 Pro Key Lifelong",
+      "sheet_name": "Parallel Desktop 20 Pro key lifelong",
+      "live_price": 15255.0,
+      "sheet_price": 14000.0,
+      "reasons": [
+        "price 15255.0->14000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 118,
+      "live_name": "Parallel Desktop 20 Business Key Lifelong",
+      "sheet_name": "Parallel Desktop 20 Business key lifelong",
+      "live_price": 19832.0,
+      "sheet_price": 16000.0,
+      "reasons": [
+        "price 19832.0->16000.0",
+        "rename"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 140,
+      "live_name": "Adobe Acrobat Pro DC 2017 Lifetime Mac",
+      "sheet_name": "Adobe Acrobat Pro DC 2017 Lifetime mac license",
+      "live_price": 60489.0,
+      "sheet_price": 40000.0,
+      "reasons": [
+        "price 60489.0->40000.0",
+        "rename"
+      ],
+      "score": 0.93
+    },
+    {
+      "id": 189,
+      "live_name": "Nitro pro 14 key",
+      "sheet_name": "Nitro pro 14 key",
+      "live_price": 2791.0,
+      "sheet_price": 2000.0,
+      "reasons": [
+        "price 2791.0->2000.0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": 156,
+      "live_name": "CCleaner Pro Key 1 PC 1 Year",
+      "sheet_name": "CCleaner Pro Key 1 PC 1 Year",
+      "live_price": 6514.0,
+      "sheet_price": 4000.0,
+      "reasons": [
+        "price 6514.0->4000.0"
+      ],
+      "score": 1.0
+    }
+  ],
+  "unmatched_live_names": [
+    "Office 2016 professional plus bind for windows",
+    "Office 2016 Professional Plus Key (5 PC)",
+    "Project professional 2019 bind key 1 PC",
+    "Autodesk AutoCAD commercial 1 Year",
+    "Adobe Creative Cloud all apps Enterprise 12 months",
+    "Adobe Acrobat Pro DC 2019 Lifetime Windows",
+    "CorelDraw 2024 Windows Preactivated",
+    "Windows 11 Pro Retail Key",
+    "Windows 10 Pro Retail Key",
+    "MS Office 2021 Pro Plus",
+    "Office 365 Pro Plus ??? 5 Devices",
+    "Quick Heal Total Security 1 User 1 Year",
+    "K7 Total Security 1 User 1 Year",
+    "Windows 10 pro activation code",
+    "Windows 10/11 Home OEM Key (1 PC)",
+    "Office 365 A3 5 users PC/Mac (Account+Password)",
+    "Office 365 E3 MSDN Administrator account with 25 users",
+    "Office 365 Personal 1TB 1Year (Key to Extend)",
+    "Office 365 Family 6 users 6TB 1Year Global license",
+    "Office 365 Family 6 users 6TB 1Year (key to Extend)",
+    "Microsoft 365 Business Premium Global Admin 10 users",
+    "Office 2021 Home Business Key 1 PC/Mac (Bind Account)",
+    "Office 2019 professional plus key for 5 devices",
+    "Office 2019 Home Business Key 1 PC/Mac (Bind Account)",
+    "Office 2019 Home Business Key (1 PC)",
+    "Office 2016 Home Business Key (1 MAC Bind Account)",
+    "Office 2016 Home Student Key (1 PC)",
+    "Office 2013 Professional Plus Key (5 PC)",
+    "Office 2010 Professional Plus Key (5 PC)",
+    "Project standard 2024 (5 pc)",
+    "Project Professional 2021 Key (5 PC)",
+    "Project Professional 2019 Key (2 PC)",
+    "Project Professional 2016 Key (2 PC)",
+    "Visio Professional 2024 Key (5 PC)",
+    "Visio Professional 2024 Bind Key for 1 pc",
+    "Visio Professional 2021 Key (2 PC)",
+    "Visio Professional 2019 Bind Key 1 PC",
+    "Visio Professional 2019 Key (2 PC)",
+    "Visio Professional 2016 Key (2 PC)",
+    "SQL Server 2010/2013/2016/2019 Standard Retail Key (1 PC)"
+  ],
+  "summary": {
+    "created": 170,
+    "updated": 65,
+    "errors": [
+      {
+        "action": "update",
+        "name": "Windows 10/11 Pro Retail Key (1 PC)",
+        "code": 500,
+        "resp": {
+          "message": ""
+        },
+        "code2": 500,
+        "resp2": {
+          "message": ""
+        }
+      },
+      {
+        "action": "update",
+        "name": "Windows 10/11 Pro OEM Key (1 PC)",
+        "code": 500,
+        "resp": {
+          "message": ""
+        },
+        "code2": 500,
+        "resp2": {
+          "message": ""
+        }
+      },
+      {
+        "action": "update",
+        "name": "Windows 10/11 Pro MAK Key (20 PC)",
+        "code": 500,
+        "resp": {
+          "message": ""
+        },
+        "code2": 500,
+        "resp2": {
+          "message": ""
+        }
+      },
+      {
+        "action": "update",
+        "name": "Windows 10 Enrerprise Mac Key(50 pc)",
+        "code": 500,
+        "resp": {
+          "message": ""
+        },
+        "code2": 500,
+        "resp2": {
+          "message": ""
+        }
+      },
+      {
+        "action": "update",
+        "name": "Office 2019 Home Business Key (1 MAC Bind Account)",
+        "code": 500,
+        "resp": {
+          "message": ""
+        },
+        "code2": 500,
+        "resp2": {
+          "message": ""
+        }
+      }
+    ],
+    "error_count": 5
+  }
+}
