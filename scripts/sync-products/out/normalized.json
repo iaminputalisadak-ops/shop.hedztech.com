@@ -1,0 +1,5739 @@
+{
+  "source": "data\\osp-price-list.csv",
+  "source_note": "Exported from Google Sheet OSP Price List (gid=0); identical to ref-products.csv",
+  "column_assumptions": {
+    "col0": "Digital Family / section header (carry-forward)",
+    "col1": "Product name OR duration-only (1 Months / 1 Year) under a product family",
+    "col2": "Selling Price NPR (or 'sold out')",
+    "col3": "Warranty / activation note",
+    "col4": "Optional tag (Hot Sale)"
+  },
+  "counts": {
+    "csv_rows": 356,
+    "products": 241,
+    "with_price": 235,
+    "sold_out": 6,
+    "skipped": 73,
+    "anomalies": 1,
+    "categories_used": 28,
+    "new_categories": 0
+  },
+  "categories_used": [
+    "access",
+    "accounting-software",
+    "adobe-products",
+    "ai-others",
+    "antivirus",
+    "antivirus-security",
+    "canva",
+    "coreldraw",
+    "creative-video-tools",
+    "design-architecture-software",
+    "design-editing",
+    "grammarly",
+    "invideo",
+    "microsoft-365-office-365",
+    "nitro",
+    "office-2019",
+    "office-2021",
+    "office-2024",
+    "other",
+    "parallel-desktop",
+    "power-bi",
+    "project",
+    "server-sql",
+    "streaming-subscriptions",
+    "utility-software",
+    "vmware-virtualization",
+    "windows",
+    "windows-enterprise"
+  ],
+  "new_categories": [],
+  "anomalies": [
+    {
+      "sheet_row": 18,
+      "name": "Canva Pro private (1 Year)",
+      "sheet_price": 500,
+      "reason": "Sheet lists NPR 500 for Canva Pro private 1 Year; shared 1 Year is NPR 4000 — likely typo",
+      "suggested_price": 4000
+    }
+  ],
+  "skipped": [
+    {
+      "sheet_row": 3,
+      "reason": "title_row",
+      "raw": [
+        "",
+        "Original Software Products  2026/12/02  Today",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 5,
+      "reason": "column_header",
+      "raw": [
+        "Digital Family",
+        "Digital Products",
+        "Selling Price(NPR)",
+        "Warrenty to activate ",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 59,
+      "reason": "duplicate_of_earlier_row",
+      "name": "office 2024 pro plus MAK/Volume key for 500 pcs",
+      "price": 200000
+    },
+    {
+      "sheet_row": 61,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Office 2024 Home and Business win /mac Bind key",
+      "price": 40000
+    },
+    {
+      "sheet_row": 63,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "30 days",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 73,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "30 days",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 127,
+      "reason": "blank_price",
+      "family": "Autodesk",
+      "name": "Autodesk Docs",
+      "raw": [
+        "",
+        "Autodesk Docs",
+        "",
+        "subscription",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 129,
+      "reason": "blank_price",
+      "family": "Autodesk",
+      "name": "Autodesk BIM Collaborate Pro",
+      "raw": [
+        "",
+        "Autodesk BIM Collaborate Pro",
+        "",
+        "subscription",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 130,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "subscription",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 131,
+      "reason": "blank_price",
+      "family": "Autodesk",
+      "name": "Autodesk Build",
+      "raw": [
+        "",
+        "Autodesk Build",
+        "",
+        "subscription",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 132,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "Lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 133,
+      "reason": "blank_price",
+      "family": "Autodesk",
+      "name": "Autodesk Takeoff",
+      "raw": [
+        "",
+        "Autodesk Takeoff",
+        "",
+        "Lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 138,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Project standard 2024 Bind key",
+      "price": 17500
+    },
+    {
+      "sheet_row": 139,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Project pro 2024 Bind key",
+      "price": 15000
+    },
+    {
+      "sheet_row": 140,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Project Professional 2021 Key (2 PC)",
+      "price": 2500
+    },
+    {
+      "sheet_row": 145,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "lifelong",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 151,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Access 2024 Bind key",
+      "price": 12000
+    },
+    {
+      "sheet_row": 152,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Access 2016 Key (2 PC)",
+      "price": 2000
+    },
+    {
+      "sheet_row": 153,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Access 2021 Key (2 PC)",
+      "price": 2500
+    },
+    {
+      "sheet_row": 174,
+      "reason": "blank_price",
+      "family": "Autodesk",
+      "name": "Inventor Professional/Maya/Civil 3D/Revit/ autocad LT etc.",
+      "raw": [
+        "",
+        "Inventor Professional/Maya/Civil 3D/Revit/ autocad LT etc.",
+        "",
+        "Lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 181,
+      "reason": "blank_price",
+      "family": "Autodesk",
+      "name": "Autodesk admin panel with 250 users each apps 1 Year",
+      "raw": [
+        "",
+        "Autodesk admin panel with 250 users each apps 1 Year",
+        "",
+        "subscription",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 182,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "subscription",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 201,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "1 year",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 208,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 211,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 213,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "Lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 216,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "Lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 222,
+      "reason": "empty_name",
+      "raw": [
+        "",
+        "",
+        "",
+        "Lifetime",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 257,
+      "reason": "blank_price",
+      "family": "V Ray",
+      "name": "V RAY edu account with all premium features for 1 year",
+      "raw": [
+        "V Ray",
+        "V RAY edu account with all premium features for 1 year",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 258,
+      "reason": "blank_price",
+      "family": "V Ray",
+      "name": "V RAY commercial solo in user's ID",
+      "raw": [
+        "",
+        "V RAY commercial solo in user's ID",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 259,
+      "reason": "blank_price",
+      "family": "V Ray",
+      "name": "V RAY premium commercial Premium in user's ID",
+      "raw": [
+        "",
+        "V RAY premium commercial Premium in user's ID",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 285,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe Creative Cloud ONE app Enterprise subscription for 12 months (profile name without school/academy)",
+      "price": 27000
+    },
+    {
+      "sheet_row": 286,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe Creative cloud all apps redeem key for individuals for 12 months (Japan key works globally) with 4000 credits STABLE",
+      "price": 55000
+    },
+    {
+      "sheet_row": 287,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe Creative Cloud all apps redeem key for individuals for 12 months (Europe key works globally) with 4000 credits STABLE",
+      "price": 110000
+    },
+    {
+      "sheet_row": 288,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe Acrobat redeem key for individuals for 12 months (Japan key works globally) STABLE",
+      "price": 35000
+    },
+    {
+      "sheet_row": 289,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe Illustrator redeem key for individuals for 12 months (Japan key works globally) STABLE",
+      "price": 28000
+    },
+    {
+      "sheet_row": 290,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe PS and LR redeem key for individuals for 12 months (Japan key works globally) STABLE",
+      "price": 35000
+    },
+    {
+      "sheet_row": 291,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe Acrobat Pro DC 2017 Lifetime mac license",
+      "price": 40000
+    },
+    {
+      "sheet_row": 292,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe acrobat pro DC 2020 Lifetime win license",
+      "price": 10000
+    },
+    {
+      "sheet_row": 293,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Adobe acrobat pro DC 2022 Lifetime win license",
+      "price": 15000
+    },
+    {
+      "sheet_row": 295,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Nitro pro 14 key",
+      "price": 2000
+    },
+    {
+      "sheet_row": 296,
+      "reason": "duplicate_of_earlier_row",
+      "name": "nitro pro 10 key ( Online Activation)",
+      "price": 2000
+    },
+    {
+      "sheet_row": 298,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Coreldraw 2024 technical suite for windows commercial license",
+      "price": 35000
+    },
+    {
+      "sheet_row": 299,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Coreldraw 2024 graphics suite for Mac commercial license",
+      "price": 70000
+    },
+    {
+      "sheet_row": 300,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Coreldraw 2024 graphics suite for Windows commercial license",
+      "price": 80000
+    },
+    {
+      "sheet_row": 301,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Coreldraw 2025 Technical Suit for Windows commercial license",
+      "price": 85000
+    },
+    {
+      "sheet_row": 302,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CorelDraw graphics suite 2024 license and download pack for mac",
+      "price": 8000
+    },
+    {
+      "sheet_row": 303,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CorelDraw technical suite 2024 license and download pack for windows",
+      "price": 8000
+    },
+    {
+      "sheet_row": 304,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CorelDraw technical suite 2025 license and download pack for windows",
+      "price": 10000
+    },
+    {
+      "sheet_row": 305,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CorelDraw technical suite 2024 license and download pack for mac",
+      "price": 10000
+    },
+    {
+      "sheet_row": 306,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CorelDraw graphics suite 2026 license and download pack for mac",
+      "price": 12000
+    },
+    {
+      "sheet_row": 307,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CorelDraw graphics suite/Technical Suite 2026 license and download pack for windows",
+      "price": 12000
+    },
+    {
+      "sheet_row": 309,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Corona account and password",
+      "price": null
+    },
+    {
+      "sheet_row": 310,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Corona 12 premium commercial in user's own ID",
+      "price": null
+    },
+    {
+      "sheet_row": 312,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Sketchup pro 2025/2024 installation for 1 year",
+      "price": 40000
+    },
+    {
+      "sheet_row": 313,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Enscape edu for 1 year in user's ID without watermark",
+      "price": 40000
+    },
+    {
+      "sheet_row": 315,
+      "reason": "blank_price",
+      "family": "V Ray",
+      "name": "V RAY edu account with all premium features for 1 year",
+      "raw": [
+        "V Ray",
+        "V RAY edu account with all premium features for 1 year",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 316,
+      "reason": "blank_price",
+      "family": "V Ray",
+      "name": "V RAY commercial solo in user's ID",
+      "raw": [
+        "",
+        "V RAY commercial solo in user's ID",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 317,
+      "reason": "blank_price",
+      "family": "V Ray",
+      "name": "V RAY premium commercial Premium in user's ID",
+      "raw": [
+        "",
+        "V RAY premium commercial Premium in user's ID",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 319,
+      "reason": "duplicate_of_earlier_row",
+      "name": "camtasia essential 2024 lifetime key",
+      "price": 28000
+    },
+    {
+      "sheet_row": 320,
+      "reason": "duplicate_of_earlier_row",
+      "name": "camtasia essential 1 year key in lastest version",
+      "price": 22000
+    },
+    {
+      "sheet_row": 322,
+      "reason": "duplicate_of_earlier_row",
+      "name": "LinkedIn premium Career Premium redeem link for 12 months",
+      "price": 15000
+    },
+    {
+      "sheet_row": 323,
+      "reason": "duplicate_of_earlier_row",
+      "name": "LinkedIn premium business Premium redeem link for 2 months",
+      "price": 6000
+    },
+    {
+      "sheet_row": 324,
+      "reason": "duplicate_of_earlier_row",
+      "name": "LinkedIn premium business Premium redeem link for 12 months direct redeem link",
+      "price": 30000
+    },
+    {
+      "sheet_row": 326,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CCleaner Pro Key 1 PC 1 Year",
+      "price": 4000
+    },
+    {
+      "sheet_row": 327,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CCleaner Pro Plus Key 3 PC 1 Year",
+      "price": 5000
+    },
+    {
+      "sheet_row": 328,
+      "reason": "duplicate_of_earlier_row",
+      "name": "CCleaner for mac",
+      "price": 5000
+    },
+    {
+      "sheet_row": 330,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Macrorit Partition Expert Pro",
+      "price": 4000
+    },
+    {
+      "sheet_row": 331,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Macrorit Partition Expert Server",
+      "price": 6000
+    },
+    {
+      "sheet_row": 332,
+      "reason": "duplicate_of_earlier_row",
+      "name": "Macrorit Partition Expert Unlimited",
+      "price": 8000
+    },
+    {
+      "sheet_row": 354,
+      "reason": "crack_family_excluded",
+      "family": "Crack",
+      "raw": [
+        "Crack",
+        "Adobe illustrator 2021/2020/2018/cs6",
+        "NPR 5,000.00",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 355,
+      "reason": "crack_family_excluded",
+      "family": "Crack",
+      "raw": [
+        "Crack",
+        "Photoshop 2021",
+        "NPR 5,000.00",
+        "",
+        ""
+      ]
+    },
+    {
+      "sheet_row": 356,
+      "reason": "crack_family_excluded",
+      "family": "Crack",
+      "raw": [
+        "Crack",
+        "SmartDraw 2013 Enterprise",
+        "NPR 5,000.00",
+        "",
+        ""
+      ]
+    }
+  ],
+  "products": [
+    {
+      "sheet_row": 6,
+      "family": "AI chatgpt",
+      "name": "chatgpt Plus in user's email for one month",
+      "slug": "chatgpt-plus-in-user-s-email-for-one-month",
+      "norm": "chatgpt plus in user s email for one month",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 7,
+      "family": "AI chatgpt",
+      "name": "chatgpt Plus in user's email for 12 months",
+      "slug": "chatgpt-plus-in-user-s-email-for-12-months",
+      "norm": "chatgpt plus in user s email for 12 months",
+      "price": 16000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 8,
+      "family": "AI chatgpt",
+      "name": "Chatgpt Plus private_1 month",
+      "slug": "chatgpt-plus-private-1-month",
+      "norm": "chatgpt plus private 1 month",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 9,
+      "family": "AI chatgpt",
+      "name": "Chatgpt Plus private_ 3 months",
+      "slug": "chatgpt-plus-private-3-months",
+      "norm": "chatgpt plus private 3 months",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 10,
+      "family": "AI Gemini",
+      "name": "Google Gemini AI pro in user's email for 12 months",
+      "slug": "google-gemini-ai-pro-in-user-s-email-for-12-months",
+      "norm": "google gemini ai pro in user s email for 12 months",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 11,
+      "family": "Canva Pro shared",
+      "name": "Canva Pro shared (1 Month)",
+      "slug": "canva-pro-shared-1-month",
+      "norm": "canva pro shared 1 month",
+      "price": 500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 12,
+      "family": "Canva Pro shared",
+      "name": "Canva Pro shared (3 Months)",
+      "slug": "canva-pro-shared-3-months",
+      "norm": "canva pro shared 3 months",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 13,
+      "family": "Canva Pro shared",
+      "name": "Canva Pro shared (6 Months)",
+      "slug": "canva-pro-shared-6-months",
+      "norm": "canva pro shared 6 months",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 14,
+      "family": "Canva Pro shared",
+      "name": "Canva Pro shared (1 Year)",
+      "slug": "canva-pro-shared-1-year",
+      "norm": "canva pro shared 1 year",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 15,
+      "family": "Canva Pro private",
+      "name": "Canva Pro private (1 Month)",
+      "slug": "canva-pro-private-1-month",
+      "norm": "canva pro private 1 month",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 16,
+      "family": "Canva Pro private",
+      "name": "Canva Pro private (3 Months)",
+      "slug": "canva-pro-private-3-months",
+      "norm": "canva pro private 3 months",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 17,
+      "family": "Canva Pro private",
+      "name": "Canva Pro private (6 Months)",
+      "slug": "canva-pro-private-6-months",
+      "norm": "canva pro private 6 months",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 18,
+      "family": "Canva Pro private",
+      "name": "Canva Pro private (1 Year)",
+      "slug": "canva-pro-private-1-year",
+      "norm": "canva pro private 1 year",
+      "price": 500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      },
+      "needs_review": true,
+      "review_reason": "Sheet lists NPR 500 for Canva Pro private 1 Year; shared 1 Year is NPR 4000 — likely typo",
+      "suggested_price": 4000
+    },
+    {
+      "sheet_row": 20,
+      "family": "Gamma AI Plus shared",
+      "name": "Gamma AI Plus shared (1 Month)",
+      "slug": "gamma-ai-plus-shared-1-month",
+      "norm": "gamma ai plus shared 1 month",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 21,
+      "family": "Gamma AI Plus shared",
+      "name": "Gamma AI Plus shared (3 Months)",
+      "slug": "gamma-ai-plus-shared-3-months",
+      "norm": "gamma ai plus shared 3 months",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 22,
+      "family": "Gamma AI Plus shared",
+      "name": "Gamma AI Plus shared (6 Months)",
+      "slug": "gamma-ai-plus-shared-6-months",
+      "norm": "gamma ai plus shared 6 months",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 23,
+      "family": "Gamma AI Plus private",
+      "name": "Gamma AI Plus private (1 Year)",
+      "slug": "gamma-ai-plus-private-1-year",
+      "norm": "gamma ai plus private 1 year",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 24,
+      "family": "Gamma AI Plus private",
+      "name": "Gamma AI Plus private (1 Month)",
+      "slug": "gamma-ai-plus-private-1-month",
+      "norm": "gamma ai plus private 1 month",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 25,
+      "family": "Gamma AI Plus private",
+      "name": "Gamma AI Plus private (3 Months)",
+      "slug": "gamma-ai-plus-private-3-months",
+      "norm": "gamma ai plus private 3 months",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 26,
+      "family": "Gamma AI Plus private",
+      "name": "Gamma AI Plus private (6 Months)",
+      "slug": "gamma-ai-plus-private-6-months",
+      "norm": "gamma ai plus private 6 months",
+      "price": 16000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 27,
+      "family": "Write Human Basic private",
+      "name": "Write Human Basic private (1 Year)",
+      "slug": "write-human-basic-private-1-year",
+      "norm": "write human basic private 1 year",
+      "price": 3000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 28,
+      "family": "Write Human Basic private",
+      "name": "Write Human Basic private (1 Month)",
+      "slug": "write-human-basic-private-1-month",
+      "norm": "write human basic private 1 month",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 29,
+      "family": "Write Human Basic private",
+      "name": "Write Human Basic private (3 Months)",
+      "slug": "write-human-basic-private-3-months",
+      "norm": "write human basic private 3 months",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 30,
+      "family": "Write Human Basic private",
+      "name": "Write Human Basic private (6 Months)",
+      "slug": "write-human-basic-private-6-months",
+      "norm": "write human basic private 6 months",
+      "price": 24000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 31,
+      "family": "Windows",
+      "name": "Windows 10/11 Pro Retail Key (1 PC)",
+      "slug": "windows-10-11-pro-retail-key-1-pc",
+      "norm": "windows 10 11 pro retail key 1 pc",
+      "price": 900,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 32,
+      "family": "Windows",
+      "name": "Windows 10/11 Pro OEM Key (1 PC)",
+      "slug": "windows-10-11-pro-oem-key-1-pc",
+      "norm": "windows 10 11 pro oem key 1 pc",
+      "price": 1700,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "oem",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 33,
+      "family": "Windows",
+      "name": "Windows 10/11 Pro OEM Key (1 PC) >10 pcs",
+      "slug": "windows-10-11-pro-oem-key-1-pc-10-pcs",
+      "norm": "windows 10 11 pro oem key 1 pc 10 pcs",
+      "price": 1300,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "oem",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 34,
+      "family": "Windows",
+      "name": "Windows 10/11 Pro OEM Key (5 PC)",
+      "slug": "windows-10-11-pro-oem-key-5-pc",
+      "norm": "windows 10 11 pro oem key 5 pc",
+      "price": 7500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "oem",
+        "pcs_or_users": "5 pc"
+      }
+    },
+    {
+      "sheet_row": 35,
+      "family": "Windows",
+      "name": "Windows 10/11 Pro Education OEM",
+      "slug": "windows-10-11-pro-education-oem",
+      "norm": "windows 10 11 pro education oem",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "90 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "oem",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 36,
+      "family": "Windows",
+      "name": "Windows 11/10 Home Retail Key (5 PC)",
+      "slug": "windows-11-10-home-retail-key-5-pc",
+      "norm": "windows 10 11 home retail key 5 pc",
+      "price": 8500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "5 pc"
+      }
+    },
+    {
+      "sheet_row": 37,
+      "family": "Windows",
+      "name": "Windows 7 Pro/Home MAK Key (20 PC)",
+      "slug": "windows-7-pro-home-mak-key-20-pc",
+      "norm": "windows 7 pro home mak key 20 pc",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "20 pc"
+      }
+    },
+    {
+      "sheet_row": 38,
+      "family": "Windows",
+      "name": "Windows 10/11 Pro MAK Key (20 PC)",
+      "slug": "windows-10-11-pro-mak-key-20-pc",
+      "norm": "windows 10 11 pro mak key 20 pc",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "20 pc"
+      }
+    },
+    {
+      "sheet_row": 39,
+      "family": "Win Enterprise",
+      "name": "Windows 10 Enrerprise Mac Key(20 pc)",
+      "slug": "windows-10-enrerprise-mac-key-20-pc",
+      "norm": "windows 10 enterprise mak key 20 pc",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows-enterprise",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "20 pc"
+      }
+    },
+    {
+      "sheet_row": 40,
+      "family": "Win Enterprise",
+      "name": "Windows 10 Enrerprise Mac Key(50 pc)",
+      "slug": "windows-10-enrerprise-mac-key-50-pc",
+      "norm": "windows 10 enterprise mak key 50 pc",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "windows-enterprise",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "50 pc"
+      }
+    },
+    {
+      "sheet_row": 41,
+      "family": "Office 365",
+      "name": "Office 365 A3 5 users PC/MAC account and password in desktop apps with 100GB one drive Customized Name",
+      "slug": "office-365-a3-5-users-pc-mac-account-and-password-in-desktop-apps-with-100gb-one-drive-cus",
+      "norm": "microsoft 365 a3 5 users pc mac account and password in desktop apps with 100gb one drive customized name",
+      "price": 1600,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": "5 users"
+      }
+    },
+    {
+      "sheet_row": 42,
+      "family": "Office 365",
+      "name": "Office 365 A3 pro 5 users PC/MAC account and password with desktop apps without onedrive",
+      "slug": "office-365-a3-pro-5-users-pc-mac-account-and-password-with-desktop-apps-without-onedrive",
+      "norm": "microsoft 365 a3 pro 5 users pc mac account and password with desktop apps without onedrive",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": "5 users"
+      }
+    },
+    {
+      "sheet_row": 43,
+      "family": "Office 365",
+      "name": "Office 365 A3 5 users PC/Mac (Account+Password) in desktop apps without onedrive Customized Name",
+      "slug": "office-365-a3-5-users-pc-mac-account-password-in-desktop-apps-without-onedrive-customized-",
+      "norm": "microsoft 365 a3 5 users pc mac account password in desktop apps without onedrive customized name",
+      "price": 1300,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": "5 users"
+      }
+    },
+    {
+      "sheet_row": 44,
+      "family": "Office 365",
+      "name": "Office 365 E3 (Onedrive 5TB) Account + password with copilot",
+      "slug": "office-365-e3-onedrive-5tb-account-password-with-copilot",
+      "norm": "microsoft 365 e3 onedrive 5tb account password with copilot",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "3 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 45,
+      "family": "Office 365",
+      "name": "Office 365 E3 (Onedrive 5TB) Account + password in customized name with copilot",
+      "slug": "office-365-e3-onedrive-5tb-account-password-in-customized-name-with-copilot",
+      "norm": "microsoft 365 e3 onedrive 5tb account password in customized name with copilot",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "3 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 46,
+      "family": "Office 365",
+      "name": "Office 365 E3 Admin accounts with 25 users each with 5TB with copilot",
+      "slug": "office-365-e3-admin-accounts-with-25-users-each-with-5tb-with-copilot",
+      "norm": "microsoft 365 e3 admin accounts with 25 users each with 5tb with copilot",
+      "price": 30000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "25 users"
+      }
+    },
+    {
+      "sheet_row": 47,
+      "family": "Office 365",
+      "name": "Microsoft 365 Business Standard Key for one year with Teams",
+      "slug": "microsoft-365-business-standard-key-for-one-year-with-teams",
+      "norm": "microsoft 365 business standard key for one year with teams",
+      "price": 20000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 48,
+      "family": "Office 365",
+      "name": "Microsoft 365 Business Premium Nonprofit 10 users admin account and password",
+      "slug": "microsoft-365-business-premium-nonprofit-10-users-admin-account-and-password",
+      "norm": "microsoft 365 business premium nonprofit 10 users admin account and password",
+      "price": 145000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "10 users"
+      }
+    },
+    {
+      "sheet_row": 49,
+      "family": "Office 365",
+      "name": "Microsoft 365 Business Basic Nonprofit 300 users admin account and password",
+      "slug": "microsoft-365-business-basic-nonprofit-300-users-admin-account-and-password",
+      "norm": "microsoft 365 business basic nonprofit 300 users admin account and password",
+      "price": 150000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "300 users"
+      }
+    },
+    {
+      "sheet_row": 50,
+      "family": "Office 365",
+      "name": "Office 365 Personal 1TB 1Year activate user's own account (need user's login detail)",
+      "slug": "office-365-personal-1tb-1year-activate-user-s-own-account-need-user-s-login-detail",
+      "norm": "microsoft 365 personal 1tb 1year activate user s own account need user s login detail",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 51,
+      "family": "Office 365",
+      "name": "Office 365 Personal 1TB 1Year Key activate user's own account (Japan works globally)",
+      "slug": "office-365-personal-1tb-1year-key-activate-user-s-own-account-japan-works-globally",
+      "norm": "microsoft 365 personal 1tb 1year key activate user s own account japan works globally",
+      "price": 9500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "90 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 52,
+      "family": "Office 365",
+      "name": "Office 365 Family 6 users 6TB 1Year Key activate user's own account (China HK works globally)",
+      "slug": "office-365-family-6-users-6tb-1year-key-activate-user-s-own-account-china-hk-works-globall",
+      "norm": "microsoft 365 family 6 users 6tb 1year key activate user s own account china hk works globally",
+      "price": 11000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "6 users"
+      }
+    },
+    {
+      "sheet_row": 53,
+      "family": "Office 365",
+      "name": "Office 365 Family Account in user's own email 1TB 1Year (global)",
+      "slug": "office-365-family-account-in-user-s-own-email-1tb-1year-global",
+      "norm": "microsoft 365 family account in user s own email 1tb 1year global",
+      "price": 7200,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 54,
+      "family": "Office 365",
+      "name": "Microsoft 365 Premium admin account with Copilot features for one year renew user's email 6 TB Onedrive For one to six people (global)",
+      "slug": "microsoft-365-premium-admin-account-with-copilot-features-for-one-year-renew-user-s-email-",
+      "norm": "microsoft 365 premium admin account with copilot features for one year renew user s email 6 tb onedrive for one to six people global",
+      "price": 11000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 55,
+      "family": "Office 365",
+      "name": "Microsoft 365 Premium user for one year in user's own email 1 TB Onedrive (global)",
+      "slug": "microsoft-365-premium-user-for-one-year-in-user-s-own-email-1-tb-onedrive-global",
+      "norm": "microsoft 365 premium user for one year in user s own email 1 tb onedrive global",
+      "price": 7200,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "microsoft-365-office-365",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 56,
+      "family": "Office 2024",
+      "name": "office 2024 pro plus MAK/Volume key for 50 pcs",
+      "slug": "office-2024-pro-plus-mak-volume-key-for-50-pcs",
+      "norm": "office 2024 pro plus mak volume key for 50 pcs",
+      "price": 50000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "50 pcs"
+      }
+    },
+    {
+      "sheet_row": 57,
+      "family": "Office 2024",
+      "name": "office 2024 pro plus MAK/Volume key for 100 pcs",
+      "slug": "office-2024-pro-plus-mak-volume-key-for-100-pcs",
+      "norm": "office 2024 pro plus mak volume key for 100 pcs",
+      "price": 80000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "100 pcs"
+      }
+    },
+    {
+      "sheet_row": 58,
+      "family": "Office 2024",
+      "name": "office 2024 pro plus MAK/Volume key for 500 pcs",
+      "slug": "office-2024-pro-plus-mak-volume-key-for-500-pcs",
+      "norm": "office 2024 pro plus mak volume key for 500 pcs",
+      "price": 100000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "500 pcs"
+      }
+    },
+    {
+      "sheet_row": 60,
+      "family": "Office 2024",
+      "name": "Office 2024 Home and Business win /mac Bind key",
+      "slug": "office-2024-home-and-business-win-mac-bind-key",
+      "norm": "office 2024 home and business windows mac bind key",
+      "price": 40000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 62,
+      "family": "Office 2024",
+      "name": "Office 2024 Home and Student win /mac",
+      "slug": "office-2024-home-and-student-win-mac",
+      "norm": "office 2024 home and student windows mac",
+      "price": 20000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 64,
+      "family": "Office 2021",
+      "name": "Office 2021 LTSC Professional Plus MAK Key 100 PC",
+      "slug": "office-2021-ltsc-professional-plus-mak-key-100-pc",
+      "norm": "office 2021 ltsc pro plus mak key 100 pc",
+      "price": 70000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "mak",
+        "pcs_or_users": "100 pc"
+      }
+    },
+    {
+      "sheet_row": 65,
+      "family": "Office 2021",
+      "name": "Office 2021 professional plus phone key with CID",
+      "slug": "office-2021-professional-plus-phone-key-with-cid",
+      "norm": "office 2021 pro plus phone key with cid",
+      "price": 1200,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 66,
+      "family": "Office 2021",
+      "name": "Office 2021 professional plus phone key",
+      "slug": "office-2021-professional-plus-phone-key",
+      "norm": "office 2021 pro plus phone key",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 67,
+      "family": "Office 2021",
+      "name": "Office 2021 Professional Plus Key (1 PC)",
+      "slug": "office-2021-professional-plus-key-1-pc",
+      "norm": "office 2021 pro plus key 1 pc",
+      "price": 2500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 68,
+      "family": "Office 2021",
+      "name": "office 2021 professional plus key (5 pc)",
+      "slug": "office-2021-professional-plus-key-5-pc",
+      "norm": "office 2021 pro plus key 5 pc",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "5 pc"
+      }
+    },
+    {
+      "sheet_row": 69,
+      "family": "Office 2021",
+      "name": "Office 2021 Professional Plus Key (1 PC Bind Account)",
+      "slug": "office-2021-professional-plus-key-1-pc-bind-account",
+      "norm": "office 2021 pro plus key 1 pc bind account",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 70,
+      "family": "Office 2021",
+      "name": "Office 2021 Home Business Key 1 PC/Mac (Bind Account) Excluding Japan, China and Brazil",
+      "slug": "office-2021-home-business-key-1-pc-mac-bind-account-excluding-japan-china-and-brazil",
+      "norm": "office 2021 home business key 1 pc mac bind account excluding japan china and brazil",
+      "price": 40000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": "bind",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 71,
+      "family": "Office 2021",
+      "name": "Office 2021 Home Business Key (1 MAC Bind Account)",
+      "slug": "office-2021-home-business-key-1-mac-bind-account",
+      "norm": "office 2021 home business key 1 mac bind account",
+      "price": 7500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 72,
+      "family": "Office 2021",
+      "name": "Office 2021 Home Student Key (1 PC Bind Account)",
+      "slug": "office-2021-home-student-key-1-pc-bind-account",
+      "norm": "office 2021 home student key 1 pc bind account",
+      "price": 30000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2021",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 74,
+      "family": "Office 2019",
+      "name": "office 2019 professional plus key (1 PC)",
+      "slug": "office-2019-professional-plus-key-1-pc",
+      "norm": "office 2019 pro plus key 1 pc",
+      "price": 2500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "30 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2019",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 75,
+      "family": "Office 2019",
+      "name": "office 2019 professional plus key (5 pc)",
+      "slug": "office-2019-professional-plus-key-5-pc",
+      "norm": "office 2019 pro plus key 5 pc",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": true,
+      "category_slug": "office-2019",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "5 pc"
+      }
+    },
+    {
+      "sheet_row": 76,
+      "family": "Office 2019",
+      "name": "Office 2019 Professional Plus Key (1 PC Bind Account)",
+      "slug": "office-2019-professional-plus-key-1-pc-bind-account",
+      "norm": "office 2019 pro plus key 1 pc bind account",
+      "price": 6500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2019",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 77,
+      "family": "Office 2019",
+      "name": "Office 2019 Home Business Key (1 MAC Bind Account)",
+      "slug": "office-2019-home-business-key-1-mac-bind-account",
+      "norm": "office 2019 home business key 1 mac bind account",
+      "price": 5500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2019",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 78,
+      "family": "Office 2019",
+      "name": "Office 2019 Home Student Key (1 PC Bind Account) for windows",
+      "slug": "office-2019-home-student-key-1-pc-bind-account-for-windows",
+      "norm": "office 2019 home student key 1 pc bind account for windows",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "7 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2019",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 79,
+      "family": "Capcut Pro shared",
+      "name": "Capcut Pro shared (1 Month)",
+      "slug": "capcut-pro-shared-1-month",
+      "norm": "capcut pro shared 1 month",
+      "price": 500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 80,
+      "family": "Capcut Pro shared",
+      "name": "Capcut Pro shared (3 Month)",
+      "slug": "capcut-pro-shared-3-month",
+      "norm": "capcut pro shared 3 month",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "3 month",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 81,
+      "family": "Capcut Pro shared",
+      "name": "Capcut Pro shared (6 Month)",
+      "slug": "capcut-pro-shared-6-month",
+      "norm": "capcut pro shared 6 month",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "6 month",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 82,
+      "family": "Capcut Pro shared",
+      "name": "Capcut Pro shared (1 Year )",
+      "slug": "capcut-pro-shared-1-year",
+      "norm": "capcut pro shared 1 year",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 83,
+      "family": "Server",
+      "name": "SQL Server 2022 Standard",
+      "slug": "sql-server-2022-standard",
+      "norm": "sql server 2022 standard",
+      "price": 16000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": true,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 84,
+      "family": "Server",
+      "name": "SQL Server 2010/2012/2013/2014/2016/2017/2019 Standard Retail Key (1 PC)",
+      "slug": "sql-server-2010-2012-2013-2014-2016-2017-2019-standard-retail-key-1-pc",
+      "norm": "sql server 2010 2012 2013 2014 2016 2017 2019 standard retail key 1 pc",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 85,
+      "family": "Server",
+      "name": "Server 2025 Standard/Datacenter Retail Key (2 PC)",
+      "slug": "server-2025-standard-datacenter-retail-key-2-pc",
+      "norm": "server 2025 standard datacenter retail key 2 pc",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 86,
+      "family": "Server",
+      "name": "Server 2022 Standard/Datacenter Retail Key (2 PC)",
+      "slug": "server-2022-standard-datacenter-retail-key-2-pc",
+      "norm": "server 2022 standard datacenter retail key 2 pc",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 87,
+      "family": "Server",
+      "name": "Server 2021 Standard/Datacenter Retail Key (2 PC)",
+      "slug": "server-2021-standard-datacenter-retail-key-2-pc",
+      "norm": "server 2021 standard datacenter retail key 2 pc",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 88,
+      "family": "Server",
+      "name": "Server 2019 Standard/Datacenter Retail Key (2 PC)",
+      "slug": "server-2019-standard-datacenter-retail-key-2-pc",
+      "norm": "server 2019 standard datacenter retail key 2 pc",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 89,
+      "family": "Server",
+      "name": "Server 2016 Standard/Datacenter/Essential Retail Key (2 PC)",
+      "slug": "server-2016-standard-datacenter-essential-retail-key-2-pc",
+      "norm": "server 2016 standard datacenter essential retail key 2 pc",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": "retail",
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 90,
+      "family": "Server",
+      "name": "Server 2012 Foundation key",
+      "slug": "server-2012-foundation-key",
+      "norm": "server 2012 foundation key",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 91,
+      "family": "Server",
+      "name": "Server 2019 Enterprise",
+      "slug": "server-2019-enterprise",
+      "norm": "server 2019 enterprise",
+      "price": 45000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 92,
+      "family": "Server",
+      "name": "Windows Server 2025 Remote Desktop Services Device/User Connections 50 CAL",
+      "slug": "windows-server-2025-remote-desktop-services-device-user-connections-50-cal",
+      "norm": "windows server 2025 remote desktop services device user connections 50 cal",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 93,
+      "family": "Server",
+      "name": "Windows Server 2022 Remote Desktop Services Device/User Connections 50 CAL",
+      "slug": "windows-server-2022-remote-desktop-services-device-user-connections-50-cal",
+      "norm": "windows server 2022 remote desktop services device user connections 50 cal",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 94,
+      "family": "Server",
+      "name": "Windows Server 2019 Remote Desktop Services Device/User Connections 50 CAL",
+      "slug": "windows-server-2019-remote-desktop-services-device-user-connections-50-cal",
+      "norm": "windows server 2019 remote desktop services device user connections 50 cal",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 95,
+      "family": "Server",
+      "name": "Windows Server 2016 Remote Desktop Services Device/User Connections 50 CAL",
+      "slug": "windows-server-2016-remote-desktop-services-device-user-connections-50-cal",
+      "norm": "windows server 2016 remote desktop services device user connections 50 cal",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 96,
+      "family": "Server",
+      "name": "Windows Server 2012 Remote Desktop Services Device/User Connections 50 CAL",
+      "slug": "windows-server-2012-remote-desktop-services-device-user-connections-50-cal",
+      "norm": "windows server 2012 remote desktop services device user connections 50 cal",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "server-sql",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 97,
+      "family": "Youtube",
+      "name": "Youtube premium Individual 12 months in user's own email",
+      "slug": "youtube-premium-individual-12-months-in-user-s-own-email",
+      "norm": "youtube premium individual 12 months in user s own email",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "streaming-subscriptions",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 98,
+      "family": "Turnitin private package 1 (5 files per 10 days, third party website)",
+      "name": "Turnitin private package 1 (5 files per 10 days, third party website) (1 Month)",
+      "slug": "turnitin-private-package-1-5-files-per-10-days-third-party-website-1-month",
+      "norm": "turnitin private package 1 5 files per 10 days third party website 1 month",
+      "price": 3500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "10 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 99,
+      "family": "Turnitin private package 1 (5 files per 10 days, third party website)",
+      "name": "Turnitin private package 1 (5 files per 10 days, third party website) (3 Months)",
+      "slug": "turnitin-private-package-1-5-files-per-10-days-third-party-website-3-months",
+      "norm": "turnitin private package 1 5 files per 10 days third party website 3 months",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "10 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 100,
+      "family": "Turnitin private package 1 (5 files per 10 days, third party website)",
+      "name": "Turnitin private package 1 (5 files per 10 days, third party website) (6 Months)",
+      "slug": "turnitin-private-package-1-5-files-per-10-days-third-party-website-6-months",
+      "norm": "turnitin private package 1 5 files per 10 days third party website 6 months",
+      "price": 14000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "10 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 101,
+      "family": "Turnitin private package 1 (5 files per 10 days, third party website)",
+      "name": "Turnitin private package 1 (5 files per 10 days, third party website) (1 Year)",
+      "slug": "turnitin-private-package-1-5-files-per-10-days-third-party-website-1-year",
+      "norm": "turnitin private package 1 5 files per 10 days third party website 1 year",
+      "price": 28000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "10 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 103,
+      "family": "Turnitin private package 3 (15 files per 15 days, third party website)",
+      "name": "Turnitin private package 3 (15 files per 15 days, third party website) (1 Month)",
+      "slug": "turnitin-private-package-3-15-files-per-15-days-third-party-website-1-month",
+      "norm": "turnitin private package 3 15 files per 15 days third party website 1 month",
+      "price": 4500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Subscribe",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "15 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 104,
+      "family": "Turnitin private package 3 (15 files per 15 days, third party website)",
+      "name": "Turnitin private package 3 (15 files per 15 days, third party website) (3 Months)",
+      "slug": "turnitin-private-package-3-15-files-per-15-days-third-party-website-3-months",
+      "norm": "turnitin private package 3 15 files per 15 days third party website 3 months",
+      "price": 9000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "15 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 105,
+      "family": "Turnitin private package 3 (15 files per 15 days, third party website)",
+      "name": "Turnitin private package 3 (15 files per 15 days, third party website) (6 Months)",
+      "slug": "turnitin-private-package-3-15-files-per-15-days-third-party-website-6-months",
+      "norm": "turnitin private package 3 15 files per 15 days third party website 6 months",
+      "price": 18000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "15 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 106,
+      "family": "Turnitin private package 3 (15 files per 15 days, third party website)",
+      "name": "Turnitin private package 3 (15 files per 15 days, third party website) (1 Year)",
+      "slug": "turnitin-private-package-3-15-files-per-15-days-third-party-website-1-year",
+      "norm": "turnitin private package 3 15 files per 15 days third party website 1 year",
+      "price": 36000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "15 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 108,
+      "family": "Turnitin private package 4(50 files per month, third party website)",
+      "name": "Turnitin private package 4(50 files per month, third party website) (1 Month)",
+      "slug": "turnitin-private-package-4-50-files-per-month-third-party-website-1-month",
+      "norm": "turnitin private package 4 50 files per month third party website 1 month",
+      "price": 7500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 109,
+      "family": "Turnitin private package 4(50 files per month, third party website)",
+      "name": "Turnitin private package 4(50 files per month, third party website) (3 Months)",
+      "slug": "turnitin-private-package-4-50-files-per-month-third-party-website-3-months",
+      "norm": "turnitin private package 4 50 files per month third party website 3 months",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 110,
+      "family": "Turnitin private package 4(50 files per month, third party website)",
+      "name": "Turnitin private package 4(50 files per month, third party website) (6 Months)",
+      "slug": "turnitin-private-package-4-50-files-per-month-third-party-website-6-months",
+      "norm": "turnitin private package 4 50 files per month third party website 6 months",
+      "price": 30000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 111,
+      "family": "Turnitin private package 4(50 files per month, third party website)",
+      "name": "Turnitin private package 4(50 files per month, third party website) (1 Year)",
+      "slug": "turnitin-private-package-4-50-files-per-month-third-party-website-1-year",
+      "norm": "turnitin private package 4 50 files per month third party website 1 year",
+      "price": 60000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 112,
+      "family": "VMware",
+      "name": "VMware workstation pro 17 lifelong key for windows",
+      "slug": "vmware-workstation-pro-17-lifelong-key-for-windows",
+      "norm": "vmware workstation pro 17 lifelong key for windows",
+      "price": 1500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "vmware-virtualization",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 113,
+      "family": "VMware",
+      "name": "VMware Fusion Pro 13 lifelong key for mac",
+      "slug": "vmware-fusion-pro-13-lifelong-key-for-mac",
+      "norm": "vmware fusion pro 13 lifelong key for mac",
+      "price": 1500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "vmware-virtualization",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 115,
+      "family": "Power BI",
+      "name": "Power Bi account for lifetime",
+      "slug": "power-bi-account-for-lifetime",
+      "norm": "power bi account for lifetime",
+      "price": 3000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "power-bi",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 116,
+      "family": "Power BI",
+      "name": "Power Bi Pro account for lifetime",
+      "slug": "power-bi-pro-account-for-lifetime",
+      "norm": "power bi pro account for lifetime",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "power-bi",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 117,
+      "family": "Power BI",
+      "name": "Power Bi Pro account for lifetime in customize name",
+      "slug": "power-bi-pro-account-for-lifetime-in-customize-name",
+      "norm": "power bi pro account for lifetime in customize name",
+      "price": 4500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "power-bi",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 119,
+      "family": "Autodesk",
+      "name": "Commercial AutoCAD 1 Year",
+      "slug": "commercial-autocad-1-year",
+      "norm": "commercial autocad 1 year",
+      "price": 50000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "key",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 120,
+      "family": "Autodesk",
+      "name": "Commercial Fusion 360/ Revit/ Inventor pro/ maya/ autocad LT... 1 year",
+      "slug": "commercial-fusion-360-revit-inventor-pro-maya-autocad-lt-1-year",
+      "norm": "commercial fusion 360 revit inventor pro maya autocad lt 1 year",
+      "price": 50000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "key",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 121,
+      "family": "Autodesk",
+      "name": "Commercial Forma Design Collaboration ( BIM Collaborate Pro) 1 year",
+      "slug": "commercial-forma-design-collaboration-bim-collaborate-pro-1-year",
+      "norm": "commercial forma design collaboration bim collaborate pro 1 year",
+      "price": 50000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 122,
+      "family": "Autodesk",
+      "name": "Commercial Product Design & Manufacturing PDMC commercial 1 year",
+      "slug": "commercial-product-design-manufacturing-pdmc-commercial-1-year",
+      "norm": "commercial product design manufacturing pdmc commercial 1 year",
+      "price": 100000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 123,
+      "family": "Autodesk",
+      "name": "Commercial Architecture Engineering & construction collection AEC commercial 1 year",
+      "slug": "commercial-architecture-engineering-construction-collection-aec-commercial-1-year",
+      "norm": "commercial architecture engineering construction collection aec commercial 1 year",
+      "price": 100000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 124,
+      "family": "Autodesk",
+      "name": "Autodesk commercial All Apps 1 year",
+      "slug": "autodesk-commercial-all-apps-1-year",
+      "norm": "autodesk commercial all apps 1 year",
+      "price": 200000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 125,
+      "family": "Autodesk",
+      "name": "Autodesk construction cloud:",
+      "slug": "autodesk-construction-cloud",
+      "norm": "autodesk construction cloud",
+      "price": 150000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 134,
+      "family": "Project",
+      "name": "Project standard 2024 Bind key",
+      "slug": "project-standard-2024-bind-key",
+      "norm": "project standard 2024 bind key",
+      "price": 17500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "project",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 135,
+      "family": "Project",
+      "name": "Project pro 2024 Bind key",
+      "slug": "project-pro-2024-bind-key",
+      "norm": "project pro 2024 bind key",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "project",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 136,
+      "family": "Project",
+      "name": "Project Professional 2021 Key (2 PC)",
+      "slug": "project-professional-2021-key-2-pc",
+      "norm": "project professional 2021 key 2 pc",
+      "price": 2500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": true,
+      "category_slug": "project",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 142,
+      "family": "Access",
+      "name": "Access 2024 Bind key",
+      "slug": "access-2024-bind-key",
+      "norm": "access 2024 bind key",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "access",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 143,
+      "family": "Access",
+      "name": "Access 2016 Key (2 PC)",
+      "slug": "access-2016-key-2-pc",
+      "norm": "access 2016 key 2 pc",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "access",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 144,
+      "family": "Access",
+      "name": "Access 2021 Key (2 PC)",
+      "slug": "access-2021-key-2-pc",
+      "norm": "access 2021 key 2 pc",
+      "price": 2500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "access",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "2 pc"
+      }
+    },
+    {
+      "sheet_row": 146,
+      "family": "word Excel Powerpoint Outlook",
+      "name": "Word 2024 Bind key",
+      "slug": "word-2024-bind-key",
+      "norm": "word 2024 bind key",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 147,
+      "family": "word Excel Powerpoint Outlook",
+      "name": "Excel 2024 Bind key",
+      "slug": "excel-2024-bind-key",
+      "norm": "excel 2024 bind key",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 148,
+      "family": "word Excel Powerpoint Outlook",
+      "name": "Powerpoint 2024 Bind key",
+      "slug": "powerpoint-2024-bind-key",
+      "norm": "powerpoint 2024 bind key",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 149,
+      "family": "word Excel Powerpoint Outlook",
+      "name": "Outlook 2024 Bind key",
+      "slug": "outlook-2024-bind-key",
+      "norm": "outlook 2024 bind key",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifelong",
+      "tag": "",
+      "hot": false,
+      "category_slug": "office-2024",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 155,
+      "family": "Designer softwares",
+      "name": "Solidworks for 1 year edu account and password with watermark",
+      "slug": "solidworks-for-1-year-edu-account-and-password-with-watermark",
+      "norm": "solidworks for 1 year edu account and password with watermark",
+      "price": 150000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 156,
+      "family": "Designer softwares",
+      "name": "Flowjo 10.10 Lifetime License for WIN and MAC",
+      "slug": "flowjo-10-10-lifetime-license-for-win-and-mac",
+      "norm": "flowjo 10 10 lifetime license for windows and mac",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 157,
+      "family": "Designer softwares",
+      "name": "Trend Micro Maximum Security 1 Device 1 Year Key",
+      "slug": "trend-micro-maximum-security-1-device-1-year-key",
+      "norm": "trend micro maximum security 1 device 1 year key",
+      "price": 3000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 158,
+      "family": "Designer softwares",
+      "name": "Bitdefender Total Security 5 Devices 90 Days (account)",
+      "slug": "bitdefender-total-security-5-devices-90-days-account",
+      "norm": "bitdefender total security 5 devices 90 days account",
+      "price": 3500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "90 days",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "5 devices"
+      }
+    },
+    {
+      "sheet_row": 159,
+      "family": "Designer softwares",
+      "name": "JetBrains edu Family bucket subscription with all pro features 2023 (1 Device)",
+      "slug": "jetbrains-edu-family-bucket-subscription-with-all-pro-features-2023-1-device",
+      "norm": "jetbrains edu family bucket subscription with all pro features 2023 1 device",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": "subscription",
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 160,
+      "family": "Designer softwares",
+      "name": "Acronis Cyber Protect home OFFICE license for 1 user",
+      "slug": "acronis-cyber-protect-home-office-license-for-1-user",
+      "norm": "acronis cyber protect home office license for 1 user",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "1 user"
+      }
+    },
+    {
+      "sheet_row": 161,
+      "family": "Designer softwares",
+      "name": "EndNote 2025 Official license (1 Device) for mac and windows",
+      "slug": "endnote-2025-official-license-1-device-for-mac-and-windows",
+      "norm": "endnote 2025 official license 1 device for mac and windows",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 162,
+      "family": "Designer softwares",
+      "name": "EndNote 21 Official license (1 Device) for mac and windows",
+      "slug": "endnote-21-official-license-1-device-for-mac-and-windows",
+      "norm": "endnote 21 official license 1 device for mac and windows",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 163,
+      "family": "Designer softwares",
+      "name": "Internet Download Manager official license/ IDM",
+      "slug": "internet-download-manager-official-license-idm",
+      "norm": "internet download manager official license idm",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 164,
+      "family": "Designer softwares",
+      "name": "Matlab 2016-2025 A/B Programming Software (Official Download)",
+      "slug": "matlab-2016-2025-a-b-programming-software-official-download",
+      "norm": "matlab 2016 2025 a b programming software official download",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 165,
+      "family": "Designer softwares",
+      "name": "Tableau Pro version Desktop Business and analytics license",
+      "slug": "tableau-pro-version-desktop-business-and-analytics-license",
+      "norm": "tableau pro version desktop business and analytics license",
+      "price": 3500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 166,
+      "family": "Designer softwares",
+      "name": "Bluebeam Revu 20 (20.3.15)",
+      "slug": "bluebeam-revu-20-20-3-15",
+      "norm": "bluebeam revu 20 20 3 15",
+      "price": 4500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 167,
+      "family": "Designer softwares",
+      "name": "Maxon account ( Cinema 4d, Forger red giant, redshift) for 1 year",
+      "slug": "maxon-account-cinema-4d-forger-red-giant-redshift-for-1-year",
+      "norm": "maxon account cinema 4d forger red giant redshift for 1 year",
+      "price": 65000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 168,
+      "family": "Designer softwares",
+      "name": "Maxon in user's own account ( Cinema 4d, Forger red giant, redshift) for 1 year",
+      "slug": "maxon-in-user-s-own-account-cinema-4d-forger-red-giant-redshift-for-1-year",
+      "norm": "maxon in user s own account cinema 4d forger red giant redshift for 1 year",
+      "price": 150000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 169,
+      "family": "Designer softwares",
+      "name": "Rhino 8 in user's own account for lifelong",
+      "slug": "rhino-8-in-user-s-own-account-for-lifelong",
+      "norm": "rhino 8 in user s own account for lifelong",
+      "price": 150000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 170,
+      "family": "Autodesk",
+      "name": "Autodesk AutoCAD edu 1 Year",
+      "slug": "autodesk-autocad-edu-1-year",
+      "norm": "autodesk autocad edu 1 year",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 171,
+      "family": "Autodesk",
+      "name": "Autodesk AutoCAD edu 3 Year",
+      "slug": "autodesk-autocad-edu-3-year",
+      "norm": "autodesk autocad edu 3 year",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "3 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 172,
+      "family": "Autodesk",
+      "name": "Autodesk One edu Software 1 Year Inventor Professional/Maya/Civil 3D/Revit/ autocad LT etc.",
+      "slug": "autodesk-one-edu-software-1-year-inventor-professional-maya-civil-3d-revit-autocad-lt-etc",
+      "norm": "autodesk one edu software 1 year inventor professional maya civil 3d revit autocad lt etc",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 173,
+      "family": "Autodesk",
+      "name": "Autodesk One edu Software 3 Year",
+      "slug": "autodesk-one-edu-software-3-year",
+      "norm": "autodesk one edu software 3 year",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "3 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 175,
+      "family": "Autodesk",
+      "name": "Autodesk Architecture Engineering & construction collection AEC edu 1 year",
+      "slug": "autodesk-architecture-engineering-construction-collection-aec-edu-1-year",
+      "norm": "autodesk architecture engineering construction collection aec edu 1 year",
+      "price": 7500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 176,
+      "family": "Autodesk",
+      "name": "Autodesk Architecture Engineering & construction collection AEC edu 3 years",
+      "slug": "autodesk-architecture-engineering-construction-collection-aec-edu-3-years",
+      "norm": "autodesk architecture engineering construction collection aec edu 3 years",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "3 years",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 177,
+      "family": "Autodesk",
+      "name": "Autodesk Product Design and Manufacturing Collection edu (13 apps included) 1 Year",
+      "slug": "autodesk-product-design-and-manufacturing-collection-edu-13-apps-included-1-year",
+      "norm": "autodesk product design and manufacturing collection edu 13 apps included 1 year",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 178,
+      "family": "Autodesk",
+      "name": "Autodesk Product Design and Manufacturing Collection edu (13 apps included) 3 Year",
+      "slug": "autodesk-product-design-and-manufacturing-collection-edu-13-apps-included-3-year",
+      "norm": "autodesk product design and manufacturing collection edu 13 apps included 3 year",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "one year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "3 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 179,
+      "family": "Autodesk",
+      "name": "Autodesk All 40 edu apps 1 Year",
+      "slug": "autodesk-all-40-edu-apps-1-year",
+      "norm": "autodesk all 40 edu apps 1 year",
+      "price": 7000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 180,
+      "family": "Autodesk",
+      "name": "Autodesk All 40 edu apps 3 Year",
+      "slug": "autodesk-all-40-edu-apps-3-year",
+      "norm": "autodesk all 40 edu apps 3 year",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "3 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 183,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 19 Standard key lifelong",
+      "slug": "parallel-desktop-19-standard-key-lifelong",
+      "norm": "parallel desktop 19 standard key lifelong",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 184,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 19 Pro key lifelong",
+      "slug": "parallel-desktop-19-pro-key-lifelong",
+      "norm": "parallel desktop 19 pro key lifelong",
+      "price": 14000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "12 months",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 185,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 19 Business key lifelong",
+      "slug": "parallel-desktop-19-business-key-lifelong",
+      "norm": "parallel desktop 19 business key lifelong",
+      "price": 16000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "6 months",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 186,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 20 Standard key lifelong",
+      "slug": "parallel-desktop-20-standard-key-lifelong",
+      "norm": "parallel desktop 20 standard key lifelong",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "12 months",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 187,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 20 Pro key lifelong",
+      "slug": "parallel-desktop-20-pro-key-lifelong",
+      "norm": "parallel desktop 20 pro key lifelong",
+      "price": 14000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": true,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 188,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 20 Business key lifelong",
+      "slug": "parallel-desktop-20-business-key-lifelong",
+      "norm": "parallel desktop 20 business key lifelong",
+      "price": 16000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 189,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 26 Standard key lifelong",
+      "slug": "parallel-desktop-26-standard-key-lifelong",
+      "norm": "parallel desktop 26 standard key lifelong",
+      "price": 14000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 190,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 26 Pro key lifelong",
+      "slug": "parallel-desktop-26-pro-key-lifelong",
+      "norm": "parallel desktop 26 pro key lifelong",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 191,
+      "family": "Parallel Desktop",
+      "name": "Parallel Desktop 26 Business key lifelong",
+      "slug": "parallel-desktop-26-business-key-lifelong",
+      "norm": "parallel desktop 26 business key lifelong",
+      "price": 16000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "parallel-desktop",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 192,
+      "family": "Norton",
+      "name": "Norton 360 Premium Key (1 pc 1 year)",
+      "slug": "norton-360-premium-key-1-pc-1-year",
+      "norm": "norton 360 premium key 1 pc 1 year",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 193,
+      "family": "Norton",
+      "name": "Norton 360 Premium 10 Devices 1 Year Key Global License (account, password and key)",
+      "slug": "norton-360-premium-10-devices-1-year-key-global-license-account-password-and-key",
+      "norm": "norton 360 premium 10 devices 1 year key global license account password and key",
+      "price": 13000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "10 devices"
+      }
+    },
+    {
+      "sheet_row": 194,
+      "family": "Norton",
+      "name": "Norton 360 Deluxe Key (1 pc 1 year)",
+      "slug": "norton-360-deluxe-key-1-pc-1-year",
+      "norm": "norton 360 deluxe key 1 pc 1 year",
+      "price": 3000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 195,
+      "family": "Norton",
+      "name": "Norton 360 Deluxe (5 pc 1 year Account+Key)",
+      "slug": "norton-360-deluxe-5-pc-1-year-account-key",
+      "norm": "norton 360 deluxe 5 pc 1 year account key",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "5 pc"
+      }
+    },
+    {
+      "sheet_row": 196,
+      "family": "Norton",
+      "name": "Norton Security Deluxe (3 pc 1 year Bind Account+Key)",
+      "slug": "norton-security-deluxe-3-pc-1-year-bind-account-key",
+      "norm": "norton security deluxe 3 pc 1 year bind account key",
+      "price": 7500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "3 pc"
+      }
+    },
+    {
+      "sheet_row": 197,
+      "family": "Norton",
+      "name": "Norton Security Deluxe (5 pc 1 year Bind Account+Key)",
+      "slug": "norton-security-deluxe-5-pc-1-year-bind-account-key",
+      "norm": "norton security deluxe 5 pc 1 year bind account key",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "5 pc"
+      }
+    },
+    {
+      "sheet_row": 198,
+      "family": "Norton",
+      "name": "Norton Security Premium (10 pc 1 year Bind Account+Key)",
+      "slug": "norton-security-premium-10-pc-1-year-bind-account-key",
+      "norm": "norton security premium 10 pc 1 year bind account key",
+      "price": 13000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "10 pc"
+      }
+    },
+    {
+      "sheet_row": 199,
+      "family": "Norton",
+      "name": "Norton Security Premium (10 pc 2 year Bind Account+Key)",
+      "slug": "norton-security-premium-10-pc-2-year-bind-account-key",
+      "norm": "norton security premium 10 pc 2 year bind account key",
+      "price": 20000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "2 year",
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "10 pc"
+      }
+    },
+    {
+      "sheet_row": 200,
+      "family": "Norton",
+      "name": "Norton Security Premium (10 pc 3 year Bind Account+Key)",
+      "slug": "norton-security-premium-10-pc-3-year-bind-account-key",
+      "norm": "norton security premium 10 pc 3 year bind account key",
+      "price": 25000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "90 days",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus-security",
+      "attributes": {
+        "edition": null,
+        "duration": "3 year",
+        "platform": "win",
+        "license_type": "bind",
+        "pcs_or_users": "10 pc"
+      }
+    },
+    {
+      "sheet_row": 202,
+      "family": "McAfee",
+      "name": "McAfee Internet Security 10 Devices 1 Year Bind Key",
+      "slug": "mcafee-internet-security-10-devices-1-year-bind-key",
+      "norm": "mcafee internet security 10 devices 1 year bind key",
+      "price": 3000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": true,
+      "category_slug": "antivirus",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": "10 devices"
+      }
+    },
+    {
+      "sheet_row": 203,
+      "family": "McAfee",
+      "name": "McAfee LiveSafe 2024 1 Device 1 Year Key",
+      "slug": "mcafee-livesafe-2024-1-device-1-year-key",
+      "norm": "mcafee livesafe 2024 1 device 1 year key",
+      "price": 2250,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 204,
+      "family": "McAfee",
+      "name": "McAfee LiveSafe 2024 unlimited Devices 1 Year extend",
+      "slug": "mcafee-livesafe-2024-unlimited-devices-1-year-extend",
+      "norm": "mcafee livesafe 2024 unlimited devices 1 year extend",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 205,
+      "family": "McAfee",
+      "name": "McAfee Total Protection 2024 1 Device 1 Year Bind Key",
+      "slug": "mcafee-total-protection-2024-1-device-1-year-bind-key",
+      "norm": "mcafee total protection 2024 1 device 1 year bind key",
+      "price": 3600,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 206,
+      "family": "McAfee",
+      "name": "McAfee Total Protection 2024 10 Devices 1 Year Bind Key",
+      "slug": "mcafee-total-protection-2024-10-devices-1-year-bind-key",
+      "norm": "mcafee total protection 2024 10 devices 1 year bind key",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "1 year",
+      "tag": "",
+      "hot": false,
+      "category_slug": "antivirus",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": "bind",
+        "pcs_or_users": "10 devices"
+      }
+    },
+    {
+      "sheet_row": 207,
+      "family": "Perplexity pro",
+      "name": "Perplexity Pro 12 months in user's own Email",
+      "slug": "perplexity-pro-12-months-in-user-s-own-email",
+      "norm": "perplexity pro 12 months in user s own email",
+      "price": 14000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "ai-others",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 209,
+      "family": "Grammarly",
+      "name": "Grammarly 3 months edu exclusive account (extremely stable)",
+      "slug": "grammarly-3-months-edu-exclusive-account-extremely-stable",
+      "norm": "grammarly 3 months edu exclusive account extremely stable",
+      "price": 10500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "grammarly",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 210,
+      "family": "Grammarly",
+      "name": "Grammarly 1 year edu exclusive account",
+      "slug": "grammarly-1-year-edu-exclusive-account",
+      "norm": "grammarly 1 year edu exclusive account",
+      "price": 21000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "grammarly",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 212,
+      "family": "DAZN",
+      "name": "DAZN Premium 1 account for 1 month",
+      "slug": "dazn-premium-1-account-for-1-month",
+      "norm": "dazn premium 1 account for 1 month",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "streaming-subscriptions",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 214,
+      "family": "Netflix",
+      "name": "Netflix Premium 1 account (4K/UHD, 4 devices) for 1 month",
+      "slug": "netflix-premium-1-account-4k-uhd-4-devices-for-1-month",
+      "norm": "netflix premium 1 account 4k uhd 4 devices for 1 month",
+      "price": null,
+      "price_status": "sold_out",
+      "sold_out": true,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "streaming-subscriptions",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "4 devices"
+      }
+    },
+    {
+      "sheet_row": 215,
+      "family": "Netflix",
+      "name": "Netflix Premium 1 account (4K/UHD, 1 device) for 1 month",
+      "slug": "netflix-premium-1-account-4k-uhd-1-device-for-1-month",
+      "norm": "netflix premium 1 account 4k uhd 1 device for 1 month",
+      "price": null,
+      "price_status": "sold_out",
+      "sold_out": true,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "streaming-subscriptions",
+      "attributes": {
+        "edition": null,
+        "duration": "1 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": "1 device"
+      }
+    },
+    {
+      "sheet_row": 217,
+      "family": "Spotify",
+      "name": "Spotify Premium 6 months Extend your own account//new account",
+      "slug": "spotify-premium-6-months-extend-your-own-account-new-account",
+      "norm": "spotify premium 6 months extend your own account new account",
+      "price": null,
+      "price_status": "sold_out",
+      "sold_out": true,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "streaming-subscriptions",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 218,
+      "family": "Spotify",
+      "name": "Spotify Premium 12 Months Extend your own account/ new account",
+      "slug": "spotify-premium-12-months-extend-your-own-account-new-account",
+      "norm": "spotify premium 12 months extend your own account new account",
+      "price": null,
+      "price_status": "sold_out",
+      "sold_out": true,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": true,
+      "category_slug": "streaming-subscriptions",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 220,
+      "family": "Archicad",
+      "name": "Archicad education key 29~ 25 1 year (key and email will be sent)",
+      "slug": "archicad-education-key-29-25-1-year-key-and-email-will-be-sent",
+      "norm": "archicad education key 29 25 1 year key and email will be sent",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 221,
+      "family": "Archicad",
+      "name": "Archicad education key 29~ 25 2 years (key and email will be sent)",
+      "slug": "archicad-education-key-29-25-2-years-key-and-email-will-be-sent",
+      "norm": "archicad education key 29 25 2 years key and email will be sent",
+      "price": 25000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "2 years",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 223,
+      "family": "Adobe",
+      "name": "Adobe Creative Cloud all apps Enterprise subscription for 12 months",
+      "slug": "adobe-creative-cloud-all-apps-enterprise-subscription-for-12-months",
+      "norm": "adobe creative cloud all apps enterprise subscription for 12 months",
+      "price": 28000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "Lifetime",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": "subscription",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 224,
+      "family": "Adobe",
+      "name": "Adobe Creative Cloud all apps Enterprise subscription for 6 months",
+      "slug": "adobe-creative-cloud-all-apps-enterprise-subscription-for-6-months",
+      "norm": "adobe creative cloud all apps enterprise subscription for 6 months",
+      "price": 18000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": "subscription",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 225,
+      "family": "Adobe",
+      "name": "Adobe Creative Cloud all apps Enterprise subscription for 3 months",
+      "slug": "adobe-creative-cloud-all-apps-enterprise-subscription-for-3-months",
+      "norm": "adobe creative cloud all apps enterprise subscription for 3 months",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "3 months",
+        "platform": null,
+        "license_type": "subscription",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 226,
+      "family": "Adobe",
+      "name": "Adobe Creative Cloud all apps Enterprise subscription for 12 months (profile name without school/academy)",
+      "slug": "adobe-creative-cloud-all-apps-enterprise-subscription-for-12-months-profile-name-without-s",
+      "norm": "adobe creative cloud all apps enterprise subscription for 12 months profile name without school academy",
+      "price": 30000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": "subscription",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 227,
+      "family": "Adobe",
+      "name": "Adobe Creative Cloud ONE app Enterprise subscription for 12 months (profile name without school/academy)",
+      "slug": "adobe-creative-cloud-one-app-enterprise-subscription-for-12-months-profile-name-without-sc",
+      "norm": "adobe creative cloud one app enterprise subscription for 12 months profile name without school academy",
+      "price": 27000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": "subscription",
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 228,
+      "family": "Adobe",
+      "name": "Adobe Creative cloud all apps redeem key for individuals for 12 months (Japan key works globally) with 4000 credits STABLE",
+      "slug": "adobe-creative-cloud-all-apps-redeem-key-for-individuals-for-12-months-japan-key-works-glo",
+      "norm": "adobe creative cloud all apps redeem key for individuals for 12 months japan key works globally with 4000 credits stable",
+      "price": 55000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 229,
+      "family": "Adobe",
+      "name": "Adobe Creative Cloud all apps redeem key for individuals for 12 months (Europe key works globally) with 4000 credits STABLE",
+      "slug": "adobe-creative-cloud-all-apps-redeem-key-for-individuals-for-12-months-europe-key-works-gl",
+      "norm": "adobe creative cloud all apps redeem key for individuals for 12 months europe key works globally with 4000 credits stable",
+      "price": 110000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 230,
+      "family": "Adobe",
+      "name": "Adobe Acrobat redeem key for individuals for 12 months (Japan key works globally) STABLE",
+      "slug": "adobe-acrobat-redeem-key-for-individuals-for-12-months-japan-key-works-globally-stable",
+      "norm": "adobe acrobat redeem key for individuals for 12 months japan key works globally stable",
+      "price": 35000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 231,
+      "family": "Adobe",
+      "name": "Adobe Illustrator redeem key for individuals for 12 months (Japan key works globally) STABLE",
+      "slug": "adobe-illustrator-redeem-key-for-individuals-for-12-months-japan-key-works-globally-stable",
+      "norm": "adobe illustrator redeem key for individuals for 12 months japan key works globally stable",
+      "price": 28000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 232,
+      "family": "Adobe",
+      "name": "Adobe PS and LR redeem key for individuals for 12 months (Japan key works globally) STABLE",
+      "slug": "adobe-ps-and-lr-redeem-key-for-individuals-for-12-months-japan-key-works-globally-stable",
+      "norm": "adobe ps and lr redeem key for individuals for 12 months japan key works globally stable",
+      "price": 35000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 233,
+      "family": "Adobe",
+      "name": "Adobe Acrobat Pro DC 2017 Lifetime mac license",
+      "slug": "adobe-acrobat-pro-dc-2017-lifetime-mac-license",
+      "norm": "adobe acrobat pro dc 2017 lifetime mac license",
+      "price": 40000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 234,
+      "family": "Adobe",
+      "name": "Adobe acrobat pro DC 2020 Lifetime win license",
+      "slug": "adobe-acrobat-pro-dc-2020-lifetime-win-license",
+      "norm": "adobe acrobat pro dc 2020 lifetime windows license",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 235,
+      "family": "Adobe",
+      "name": "Adobe acrobat pro DC 2022 Lifetime win license",
+      "slug": "adobe-acrobat-pro-dc-2022-lifetime-win-license",
+      "norm": "adobe acrobat pro dc 2022 lifetime windows license",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "adobe-products",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 237,
+      "family": "Nitro",
+      "name": "Nitro pro 14 key",
+      "slug": "nitro-pro-14-key",
+      "norm": "nitro pro 14 key",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "nitro",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 238,
+      "family": "Nitro",
+      "name": "nitro pro 10 key ( Online Activation)",
+      "slug": "nitro-pro-10-key-online-activation",
+      "norm": "nitro pro 10 key online activation",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "nitro",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 240,
+      "family": "CorelDRAW Key",
+      "name": "Coreldraw 2024 technical suite for windows commercial license",
+      "slug": "coreldraw-2024-technical-suite-for-windows-commercial-license",
+      "norm": "coreldraw 2024 technical suite for windows commercial license",
+      "price": 35000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 241,
+      "family": "CorelDRAW Key",
+      "name": "Coreldraw 2024 graphics suite for Mac commercial license",
+      "slug": "coreldraw-2024-graphics-suite-for-mac-commercial-license",
+      "norm": "coreldraw 2024 graphics suite for mac commercial license",
+      "price": 70000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 242,
+      "family": "CorelDRAW Key",
+      "name": "Coreldraw 2024 graphics suite for Windows commercial license",
+      "slug": "coreldraw-2024-graphics-suite-for-windows-commercial-license",
+      "norm": "coreldraw 2024 graphics suite for windows commercial license",
+      "price": 80000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 243,
+      "family": "CorelDRAW Key",
+      "name": "Coreldraw 2025 Technical Suit for Windows commercial license",
+      "slug": "coreldraw-2025-technical-suit-for-windows-commercial-license",
+      "norm": "coreldraw 2025 technical suit for windows commercial license",
+      "price": 85000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 244,
+      "family": "CorelDRAW Key",
+      "name": "CorelDraw graphics suite 2024 license and download pack for mac",
+      "slug": "coreldraw-graphics-suite-2024-license-and-download-pack-for-mac",
+      "norm": "coreldraw graphics suite 2024 license and download pack for mac",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 245,
+      "family": "CorelDRAW Key",
+      "name": "CorelDraw technical suite 2024 license and download pack for windows",
+      "slug": "coreldraw-technical-suite-2024-license-and-download-pack-for-windows",
+      "norm": "coreldraw technical suite 2024 license and download pack for windows",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 246,
+      "family": "CorelDRAW Key",
+      "name": "CorelDraw technical suite 2025 license and download pack for windows",
+      "slug": "coreldraw-technical-suite-2025-license-and-download-pack-for-windows",
+      "norm": "coreldraw technical suite 2025 license and download pack for windows",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 247,
+      "family": "CorelDRAW Key",
+      "name": "CorelDraw technical suite 2024 license and download pack for mac",
+      "slug": "coreldraw-technical-suite-2024-license-and-download-pack-for-mac",
+      "norm": "coreldraw technical suite 2024 license and download pack for mac",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 248,
+      "family": "CorelDRAW Key",
+      "name": "CorelDraw graphics suite 2026 license and download pack for mac",
+      "slug": "coreldraw-graphics-suite-2026-license-and-download-pack-for-mac",
+      "norm": "coreldraw graphics suite 2026 license and download pack for mac",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 249,
+      "family": "CorelDRAW Key",
+      "name": "CorelDraw graphics suite/Technical Suite 2026 license and download pack for windows",
+      "slug": "coreldraw-graphics-suite-technical-suite-2026-license-and-download-pack-for-windows",
+      "norm": "coreldraw graphics suite technical suite 2026 license and download pack for windows",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "coreldraw",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 251,
+      "family": "Corona",
+      "name": "Corona account and password",
+      "slug": "corona-account-and-password",
+      "norm": "corona account and password",
+      "price": null,
+      "price_status": "sold_out",
+      "sold_out": true,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 252,
+      "family": "Corona",
+      "name": "Corona 12 premium commercial in user's own ID",
+      "slug": "corona-12-premium-commercial-in-user-s-own-id",
+      "norm": "corona 12 premium commercial in user s own id",
+      "price": null,
+      "price_status": "sold_out",
+      "sold_out": true,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 254,
+      "family": "Sketchup",
+      "name": "Sketchup pro 2025/2024 installation for 1 year",
+      "slug": "sketchup-pro-2025-2024-installation-for-1-year",
+      "norm": "sketchup pro 2025 2024 installation for 1 year",
+      "price": 40000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 255,
+      "family": "Sketchup",
+      "name": "Enscape edu for 1 year in user's ID without watermark",
+      "slug": "enscape-edu-for-1-year-in-user-s-id-without-watermark",
+      "norm": "enscape edu for 1 year in user s id without watermark",
+      "price": 40000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "design-architecture-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 261,
+      "family": "Camtasia",
+      "name": "camtasia essential 2024 lifetime key",
+      "slug": "camtasia-essential-2024-lifetime-key",
+      "norm": "camtasia essential 2024 lifetime key",
+      "price": 28000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 262,
+      "family": "Camtasia",
+      "name": "camtasia essential 1 year key in lastest version",
+      "slug": "camtasia-essential-1-year-key-in-lastest-version",
+      "norm": "camtasia essential 1 year key in lastest version",
+      "price": 22000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 264,
+      "family": "LinkedIn",
+      "name": "LinkedIn premium Career Premium redeem link for 12 months",
+      "slug": "linkedin-premium-career-premium-redeem-link-for-12-months",
+      "norm": "linkedin premium career premium redeem link for 12 months",
+      "price": 15000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 265,
+      "family": "LinkedIn",
+      "name": "LinkedIn premium business Premium redeem link for 2 months",
+      "slug": "linkedin-premium-business-premium-redeem-link-for-2-months",
+      "norm": "linkedin premium business premium redeem link for 2 months",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "2 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 266,
+      "family": "LinkedIn",
+      "name": "LinkedIn premium business Premium redeem link for 12 months direct redeem link",
+      "slug": "linkedin-premium-business-premium-redeem-link-for-12-months-direct-redeem-link",
+      "norm": "linkedin premium business premium redeem link for 12 months direct redeem link",
+      "price": 30000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 268,
+      "family": "CCleaner",
+      "name": "CCleaner Pro Key 1 PC 1 Year",
+      "slug": "ccleaner-pro-key-1-pc-1-year",
+      "norm": "ccleaner pro key 1 pc 1 year",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "1 pc"
+      }
+    },
+    {
+      "sheet_row": 269,
+      "family": "CCleaner",
+      "name": "CCleaner Pro Plus Key 3 PC 1 Year",
+      "slug": "ccleaner-pro-plus-key-3-pc-1-year",
+      "norm": "ccleaner pro plus key 3 pc 1 year",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": "3 pc"
+      }
+    },
+    {
+      "sheet_row": 270,
+      "family": "CCleaner",
+      "name": "CCleaner for mac",
+      "slug": "ccleaner-for-mac",
+      "norm": "ccleaner for mac",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 272,
+      "family": "Macrorit",
+      "name": "Macrorit Partition Expert Pro",
+      "slug": "macrorit-partition-expert-pro",
+      "norm": "macrorit partition expert pro",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 273,
+      "family": "Macrorit",
+      "name": "Macrorit Partition Expert Server",
+      "slug": "macrorit-partition-expert-server",
+      "norm": "macrorit partition expert server",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 274,
+      "family": "Macrorit",
+      "name": "Macrorit Partition Expert Unlimited",
+      "slug": "macrorit-partition-expert-unlimited",
+      "norm": "macrorit partition expert unlimited",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 276,
+      "family": "Aomei",
+      "name": "Aomei Partition Assistant Professional 8.5 lifetime",
+      "slug": "aomei-partition-assistant-professional-8-5-lifetime",
+      "norm": "aomei partition assistant professional 8 5 lifetime",
+      "price": 2000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 277,
+      "family": "Aomei",
+      "name": "Aomei Partition Assistant Server 8.5 lifetime",
+      "slug": "aomei-partition-assistant-server-8-5-lifetime",
+      "norm": "aomei partition assistant server 8 5 lifetime",
+      "price": 2500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 278,
+      "family": "Aomei",
+      "name": "Aomei Partition Assistant Unlimited 8.5 lifetime",
+      "slug": "aomei-partition-assistant-unlimited-8-5-lifetime",
+      "norm": "aomei partition assistant unlimited 8 5 lifetime",
+      "price": 3500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 279,
+      "family": "Aomei",
+      "name": "Aomei Partition Assistant Technician 8.5 lifetime",
+      "slug": "aomei-partition-assistant-technician-8-5-lifetime",
+      "norm": "aomei partition assistant technician 8 5 lifetime",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "utility-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 281,
+      "family": "IBM SPSS",
+      "name": "IBM SPSS 31 Lifetime key for mac and windows",
+      "slug": "ibm-spss-31-lifetime-key-for-mac-and-windows",
+      "norm": "ibm spss 31 lifetime key for mac and windows",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 282,
+      "family": "IBM SPSS",
+      "name": "IBM SPSS 30 Lifetime key for mac and windows",
+      "slug": "ibm-spss-30-lifetime-key-for-mac-and-windows",
+      "norm": "ibm spss 30 lifetime key for mac and windows",
+      "price": 11000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 283,
+      "family": "IBM SPSS",
+      "name": "IBM SPSS 28 Lifetime key for mac and windows",
+      "slug": "ibm-spss-28-lifetime-key-for-mac-and-windows",
+      "norm": "ibm spss 28 lifetime key for mac and windows",
+      "price": 10000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "other",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 334,
+      "family": "InVideo",
+      "name": "InVideo in your own ID 3 Month",
+      "slug": "invideo-in-your-own-id-3-month",
+      "norm": "invideo in your own id 3 month",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "invideo",
+      "attributes": {
+        "edition": null,
+        "duration": "3 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 335,
+      "family": "InVideo",
+      "name": "InVideo in your own ID 6 Months",
+      "slug": "invideo-in-your-own-id-6-months",
+      "norm": "invideo in your own id 6 months",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "invideo",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 336,
+      "family": "InVideo",
+      "name": "InVideo in your own ID 12 Month",
+      "slug": "invideo-in-your-own-id-12-month",
+      "norm": "invideo in your own id 12 month",
+      "price": 12000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "invideo",
+      "attributes": {
+        "edition": null,
+        "duration": "12 month",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 338,
+      "family": "Figma",
+      "name": "Figma edu Pro activated under clients id 12 months",
+      "slug": "figma-edu-pro-activated-under-clients-id-12-months",
+      "norm": "figma edu pro activated under clients id 12 months",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "design-editing",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 340,
+      "family": "Capcut Pro",
+      "name": "Capcut Pro activated under clients id 6 months",
+      "slug": "capcut-pro-activated-under-clients-id-6-months",
+      "norm": "capcut pro activated under clients id 6 months",
+      "price": 8000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "6 months",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 341,
+      "family": "Capcut Pro",
+      "name": "Capcut Pro activated under clients id 12 months",
+      "slug": "capcut-pro-activated-under-clients-id-12-months",
+      "norm": "capcut pro activated under clients id 12 months",
+      "price": 14000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "creative-video-tools",
+      "attributes": {
+        "edition": null,
+        "duration": "12 months",
+        "platform": "win",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 343,
+      "family": "Canva",
+      "name": "Canva Pro Private Account 1 Year",
+      "slug": "canva-pro-private-account-1-year",
+      "norm": "canva pro private account 1 year",
+      "price": 4000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 344,
+      "family": "Canva",
+      "name": "Canva Edu Private Account Lifetime",
+      "slug": "canva-edu-private-account-lifetime",
+      "norm": "canva edu private account lifetime",
+      "price": 1000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": true,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 345,
+      "family": "Canva",
+      "name": "Canva Edu Admin pannel with 490 seats for lifelong",
+      "slug": "canva-edu-admin-pannel-with-490-seats-for-lifelong",
+      "norm": "canva edu admin pannel with 490 seats for lifelong",
+      "price": 80000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 347,
+      "family": "Quickbook key",
+      "name": "QuickBooks Enterprise Solutions 24.0 2024 US",
+      "slug": "quickbooks-enterprise-solutions-24-0-2024-us",
+      "norm": "quickbooks enterprise solutions 24 0 2024 us",
+      "price": 5000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "accounting-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 348,
+      "family": "Quickbook key",
+      "name": "QuickBook Enterprise Solutions 23.0 2023 US",
+      "slug": "quickbook-enterprise-solutions-23-0-2023-us",
+      "norm": "quickbook enterprise solutions 23 0 2023 us",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "accounting-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 349,
+      "family": "Quickbook key",
+      "name": "QuickBook Enterprise Solutions 2023 Canada",
+      "slug": "quickbook-enterprise-solutions-2023-canada",
+      "norm": "quickbook enterprise solutions 2023 canada",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "accounting-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 350,
+      "family": "Quickbook key",
+      "name": "QuickBook Desktop Pro 2020 For Mac",
+      "slug": "quickbook-desktop-pro-2020-for-mac",
+      "norm": "quickbook desktop pro 2020 for mac",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "accounting-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": "mac",
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 351,
+      "family": "Quickbook key",
+      "name": "QuickBook Enterprise Accountant Edition 2023 US",
+      "slug": "quickbook-enterprise-accountant-edition-2023-us",
+      "norm": "quickbook enterprise accountant edition 2023 us",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "accounting-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    },
+    {
+      "sheet_row": 352,
+      "family": "Quickbook key",
+      "name": "QuickBook Enterprise Solutions Accountant Edition 2018 US",
+      "slug": "quickbook-enterprise-solutions-accountant-edition-2018-us",
+      "norm": "quickbook enterprise solutions accountant edition 2018 us",
+      "price": 6000,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "",
+      "tag": "",
+      "hot": false,
+      "category_slug": "accounting-software",
+      "attributes": {
+        "edition": null,
+        "duration": null,
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      }
+    }
+  ]
+}
