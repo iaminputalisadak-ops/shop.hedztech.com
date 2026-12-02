@@ -69,7 +69,24 @@ export default function Product() {
 
   const BASE_URL = typeof window !== 'undefined' ? window.location.origin + (import.meta.env.BASE_URL || '/').replace(/\/$/, '') : '';
   const canonicalPath = product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`;
-  const productDescription = product.short_description || product.description || `Buy ${product.name} in Nepal. Genuine license key, instant delivery via WhatsApp, SMS & Email.`;
+  const priceLabel = Number(price) > 0 ? `Rs. ${Number(price).toLocaleString('en-NP')}` : 'see live price';
+  const rawDesc = (product.short_description || product.description || '').replace(/\s+/g, ' ').trim();
+  const productDescription = (() => {
+    const base = rawDesc || `Buy genuine ${product.name} in Nepal. Instant WhatsApp/email delivery with activation support.`;
+    const withPrice = base.includes('Rs.') || base.includes('NPR')
+      ? base
+      : `${base} Price ${priceLabel}.`;
+    if (withPrice.length >= 140 && withPrice.length <= 160) return withPrice;
+    if (withPrice.length > 160) return withPrice.slice(0, 157).trim() + '…';
+    const pad = ` Genuine key in Nepal · Nepal TechGuard.`;
+    return (withPrice + pad).slice(0, 160);
+  })();
+  const seoTitle = (() => {
+    const suffix = ' Price in Nepal | Nepal TechGuard';
+    const full = `${product.name}${suffix}`;
+    if (full.length <= 60) return full;
+    return `${product.name.slice(0, 60 - suffix.length - 1).trim()}…${suffix}`;
+  })();
   const productJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -99,7 +116,9 @@ export default function Product() {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
-      { '@type': 'ListItem', position: 2, name: 'Products', item: `${BASE_URL}/` },
+      ...(product.category_slug
+        ? [{ '@type': 'ListItem', position: 2, name: product.category_name || 'Category', item: `${BASE_URL}/category/${product.category_slug}` }]
+        : [{ '@type': 'ListItem', position: 2, name: 'Products', item: `${BASE_URL}/` }]),
       { '@type': 'ListItem', position: 3, name: product.name, item: `${BASE_URL}${canonicalPath}` },
     ],
   };
@@ -122,19 +141,23 @@ const productFaqJsonLd = {
   return (
     <div className="product-page">
       <SEO
-        title={product.name}
+        title={seoTitle}
         description={productDescription}
         image={product.image_url}
         canonicalPath={canonicalPath}
         type="product"
-        keywords={`${product.name}, ${product.category_name}, ${product.brand_name || ''}, buy ${product.name} Nepal, genuine ${product.name}, ${product.name} price Nepal, software license Nepal`}
+        keywords={`${product.name} price in Nepal, buy ${product.name} Nepal, ${product.name} key Kathmandu, ${product.category_name || ''}, genuine software Nepal`}
         jsonLd={combinedJsonLd}
       />
       {/* Breadcrumbs */}
       <nav className="product-breadcrumb" aria-label="Breadcrumb">
         <Link to="/">Home</Link>
         <span className="product-breadcrumb-sep">&gt;</span>
-        <span>Product Detail</span>
+        {product.category_slug ? (
+          <Link to={`/category/${product.category_slug}`}>{product.category_name || 'Category'}</Link>
+        ) : (
+          <span>{product.category_name || 'Category'}</span>
+        )}
         <span className="product-breadcrumb-sep">&gt;</span>
         <span>{product.name}</span>
       </nav>
