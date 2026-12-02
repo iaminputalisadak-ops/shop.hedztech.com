@@ -1,0 +1,42 @@
+{
+  "sheet_checked": 240,
+  "matched_ok": 240,
+  "sold_out_hidden_ok": 6,
+  "missing_on_site": [],
+  "price_mismatches": [],
+  "missing_image_count": 0,
+  "still_on_cover_php": 0,
+  "missing_description_count": 0,
+  "duplicate_slugs": [],
+  "anomaly_canva_sheet_500_live": {
+    "id": 213,
+    "price": 4000.0
+  },
+  "anomaly_rows_not_forced": [
+    {
+      "sheet_row": 18,
+      "family": "Canva Pro private",
+      "name": "Canva Pro private (1 Year)",
+      "slug": "canva-pro-private-1-year",
+      "norm": "canva pro private 1 year",
+      "price": 500,
+      "price_status": "ok",
+      "sold_out": false,
+      "warranty": "subscription",
+      "tag": "",
+      "hot": false,
+      "category_slug": "canva",
+      "attributes": {
+        "edition": null,
+        "duration": "1 year",
+        "platform": null,
+        "license_type": null,
+        "pcs_or_users": null
+      },
+      "needs_review": true,
+      "review_reason": "Sheet lists NPR 500 for Canva Pro private 1 Year; shared 1 Year is NPR 4000 — likely typo",
+      "suggested_price": 4000
+    }
+  ],
+  "pass": true
+}

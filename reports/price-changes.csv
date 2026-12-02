@@ -1,0 +1,7 @@
+id,slug,name,old_price,new_price,action,ok,http
+377,netflix-premium-4k-4-devices-1-month-soldout,"Netflix Premium 1 account (4K/UHD, 4 devices) for 1 month",0.0,,mark_sold_out,True,200
+378,netflix-premium-4k-1-device-1-month-soldout,"Netflix Premium 1 account (4K/UHD, 1 device) for 1 month",0.0,,mark_sold_out,True,200
+379,spotify-premium-6-months-soldout,Spotify Premium 6 months Extend your own account/new account,0.0,,mark_sold_out,True,200
+380,spotify-premium-12-months-soldout,Spotify Premium 12 Months Extend your own account/new account,0.0,,mark_sold_out,True,200
+381,corona-account-password-soldout,Corona account and password,0.0,,mark_sold_out,True,200
+382,corona-12-premium-commercial-soldout,Corona 12 premium commercial in user's own ID,0.0,,mark_sold_out,True,200

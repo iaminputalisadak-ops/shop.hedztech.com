@@ -1,0 +1,11 @@
+{
+  "descriptions_updated": 1,
+  "images_updated": 233,
+  "images_failed": 0,
+  "image_targets": 233,
+  "description_targets": 1,
+  "local_assets_dir": "D:\\Websites\\shop hedztech\\backend\\uploads\\products",
+  "error_count": 0,
+  "errors_sample": [],
+  "seo_note": "Product page SEO title/description/JSON-LD come from frontend Product.jsx + product fields; product_seo table is not exposed by admin API."
+}
