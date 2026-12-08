@@ -28,6 +28,7 @@ export default function AdminLayout() {
           <Link to="/admin/notifications" style={linkStyle}>Notifications</Link>
           <Link to="/admin/settings" style={linkStyle}>Footer & Settings</Link>
           <Link to="/admin/pages" style={linkStyle}>Pages</Link>
+          <Link to="/admin/hosting" style={linkStyle}>Hosting</Link>
         </nav>
         <div style={{ padding: '1rem 0.75rem', borderTop: '1px solid var(--border)', marginTop: 'auto' }}>
           <Link to="/" style={linkStyle}>View Store</Link>

@@ -15,6 +15,7 @@ import AdminProductForm from './admin/AdminProductForm';
 import AdminCategories from './admin/AdminCategories';
 import AdminSettings from './admin/AdminSettings';
 import AdminPages from './admin/AdminPages';
+import AdminHosting from './admin/AdminHosting';
 import AdminOrders from './admin/AdminOrders';
 import AdminAiSeo from './admin/AdminAiSeo';
 import AdminBlog from './admin/AdminBlog';
@@ -78,6 +79,7 @@ export default function App() {
         <Route path="settings" element={<AdminSettings />} />
         <Route path="pages" element={<AdminPages />} />
         <Route path="audit" element={<AdminAudit />} />
+        <Route path="hosting" element={<AdminHosting />} />
         <Route path="notifications" element={<AdminNotifications />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />

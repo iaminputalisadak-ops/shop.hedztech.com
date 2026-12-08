@@ -7,6 +7,7 @@ export { default as AdminBlog } from './AdminBlog';
 export { default as AdminBlogEditor } from './AdminBlogEditor';
 export { default as AdminSettings } from './AdminSettings';
 export { default as AdminPages } from './AdminPages';
+export { default as AdminHosting } from './AdminHosting';
 export { default as AdminAiSeo } from './AdminAiSeo';
 export { default as AdminAudit } from './AdminAudit';
 export { default as AdminNotifications } from './AdminNotifications';
