@@ -123,6 +123,7 @@ function syncHostingProducts(PDO $pdo, array &$config): void
 {
     $categoryId = ensureHostingCategory($pdo);
     $periodMap = [];
+    $enabledSkus = [];
 
     foreach (($config['periods'] ?? []) as $period) {
         if (!is_array($period) || empty($period['id'])) {
@@ -176,6 +177,7 @@ function syncHostingProducts(PDO $pdo, array &$config): void
             $active = $planEnabled && !empty($period['enabled']);
 
             if ($active) {
+                $enabledSkus[] = $sku;
                 [$productId, $variantId] = upsertHostingProduct(
                     $pdo,
                     $categoryId,
@@ -196,6 +198,8 @@ function syncHostingProducts(PDO $pdo, array &$config): void
         unset($pricing);
     }
     unset($plan);
+
+    deactivateMissingHostingProducts($pdo, $enabledSkus);
 }
 
 function upsertHostingProduct(
@@ -428,6 +432,66 @@ function insertHostingProduct(
 function deleteExtraVariants(PDO $pdo, int $productId, int $variantId): void
 {
     $pdo->prepare('DELETE FROM product_variants WHERE product_id = ? AND id != ?')->execute([$productId, $variantId]);
+}
+
+function deactivateMissingHostingProducts(PDO $pdo, array $enabledSkus): void
+{
+    $enabledSkus = array_values(array_unique(array_filter(array_map('strval', $enabledSkus))));
+
+    try {
+        deactivateMissingHostingProductsUsingSkuAndSlug($pdo, $enabledSkus);
+    } catch (PDOException $e) {
+        if (!isUnknownColumnException($e)) {
+            throw $e;
+        }
+
+        deactivateMissingHostingProductsUsingSlugOnly($pdo, $enabledSkus);
+    }
+}
+
+function deactivateMissingHostingProductsUsingSkuAndSlug(PDO $pdo, array $enabledSkus): void
+{
+    if (!$enabledSkus) {
+        $stmt = $pdo->prepare('UPDATE products SET is_active = 0 WHERE sku LIKE ? OR slug LIKE ?');
+        $stmt->execute(['hosting-%', 'hosting-%']);
+        return;
+    }
+
+    $placeholders = implode(', ', array_fill(0, count($enabledSkus), '?'));
+    $sql = sprintf(
+        'UPDATE products
+         SET is_active = 0
+         WHERE (sku LIKE ? OR slug LIKE ?)
+           AND sku NOT IN (%1$s)
+           AND slug NOT IN (%1$s)',
+        $placeholders
+    );
+
+    $params = array_merge(['hosting-%', 'hosting-%'], $enabledSkus, $enabledSkus);
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
+}
+
+function deactivateMissingHostingProductsUsingSlugOnly(PDO $pdo, array $enabledSkus): void
+{
+    if (!$enabledSkus) {
+        $stmt = $pdo->prepare('UPDATE products SET is_active = 0 WHERE slug LIKE ?');
+        $stmt->execute(['hosting-%']);
+        return;
+    }
+
+    $placeholders = implode(', ', array_fill(0, count($enabledSkus), '?'));
+    $sql = sprintf(
+        'UPDATE products
+         SET is_active = 0
+         WHERE slug LIKE ?
+           AND slug NOT IN (%s)',
+        $placeholders
+    );
+
+    $params = array_merge(['hosting-%'], $enabledSkus);
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
 }
 
 function isUnknownColumnException(PDOException $e): bool

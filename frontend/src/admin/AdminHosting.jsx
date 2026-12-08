@@ -29,11 +29,20 @@ function makeKey(prefix = 'item') {
   return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 }
 
+function slugifyPeriodId(value) {
+  return String(value || '')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
 function normalizePeriod(period = {}, fallback) {
   return {
     ...period,
     _key: makeKey('period'),
-    id: String(period.id || fallback || '').trim(),
+    _existingId: Boolean(period.id),
+    id: period.id == null ? String(fallback || '').trim() : String(period.id).trim(),
     label: period.label || '',
     enabled: period.enabled !== false,
   };
@@ -139,9 +148,9 @@ function serializeConfig(config) {
     },
     default_period: config.default_period,
     periods: config.periods
-      .map(({ _key, ...period }) => ({
+      .map(({ _key, _existingId, ...period }) => ({
         ...period,
-        id: String(period.id || '').trim(),
+        id: String(_existingId ? period.id : (period.id || slugifyPeriodId(period.label))).trim(),
         label: String(period.label || '').trim(),
         enabled: period.enabled !== false,
       }))
@@ -205,8 +214,9 @@ function createBlankPlan(periods, index) {
 }
 
 export default function AdminHosting() {
-  const [config, setConfig] = useState(() => normalizeConfig(DEFAULT_CONFIG));
+  const [config, setConfig] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [loadedFromServer, setLoadedFromServer] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');
@@ -214,19 +224,27 @@ export default function AdminHosting() {
   useEffect(() => {
     let cancelled = false;
 
-    adminHosting.get()
-      .then((response) => {
+    const fetchConfig = async () => {
+      setLoading(true);
+      setError('');
+      setSuccess('');
+
+      try {
+        const response = await adminHosting.get();
         if (cancelled) return;
         setConfig(normalizeConfig(response?.data || {}));
-      })
-      .catch((err) => {
+        setLoadedFromServer(true);
+      } catch (err) {
         if (cancelled) return;
-        setConfig(normalizeConfig(DEFAULT_CONFIG));
+        setConfig(null);
+        setLoadedFromServer(false);
         setError(err.message || 'Failed to load hosting settings.');
-      })
-      .finally(() => {
+      } finally {
         if (!cancelled) setLoading(false);
-      });
+      }
+    };
+
+    fetchConfig();
 
     return () => {
       cancelled = true;
@@ -234,9 +252,28 @@ export default function AdminHosting() {
   }, []);
 
   const hasSyncedProducts = useMemo(
-    () => config.plans.some((plan) => Object.values(plan.pricing || {}).some((pricing) => pricing?.product_id)),
-    [config.plans]
+    () => (config?.plans || []).some((plan) => Object.values(plan.pricing || {}).some((pricing) => pricing?.product_id)),
+    [config]
   );
+
+  const canSave = loadedFromServer && !loading && !!config && !saving;
+
+  const reloadConfig = async () => {
+    setLoading(true);
+    setError('');
+    setSuccess('');
+    try {
+      const response = await adminHosting.get();
+      setConfig(normalizeConfig(response?.data || {}));
+      setLoadedFromServer(true);
+    } catch (err) {
+      setConfig(null);
+      setLoadedFromServer(false);
+      setError(err.message || 'Failed to load hosting settings.');
+    } finally {
+      setLoading(false);
+    }
+  };
 
   const updateTopLevel = (field, value) => {
     setConfig((prev) => ({ ...prev, [field]: value }));
@@ -254,19 +291,26 @@ export default function AdminHosting() {
 
   const updatePeriod = (periodKey, field, value) => {
     setConfig((prev) => {
+      if (!prev) return prev;
       const previousPeriodsByKey = Object.fromEntries(
         prev.periods.map((period) => [period._key, period])
       );
-      const periods = prev.periods.map((period) => (
-        period._key === periodKey ? { ...period, [field]: value } : period
-      ));
+      const periods = prev.periods.map((period) => {
+        if (period._key !== periodKey) return period;
+        if (field === 'label' && !period._existingId && !String(period.id || '').trim()) {
+          return {
+            ...period,
+            label: value,
+            id: slugifyPeriodId(value),
+          };
+        }
+        return {
+          ...period,
+          [field]: field === 'id' ? slugifyPeriodId(value) : value,
+        };
+      });
 
-      const normalizedPeriods = periods.map((period, index) => ({
-        ...period,
-        id: field === 'id' && period._key === periodKey
-          ? String(value || '').trim()
-          : period.id || DEFAULT_PERIODS[index]?.id || `period-${index + 1}`,
-      }));
+      const normalizedPeriods = periods.map((period) => ({ ...period }));
 
       const activePeriodIds = normalizedPeriods.map((period) => period.id).filter(Boolean);
       const plans = prev.plans.map((plan) => {
@@ -326,7 +370,9 @@ export default function AdminHosting() {
   const removePlan = (planKey) => {
     setConfig((prev) => ({
       ...prev,
-      plans: prev.plans.filter((plan) => plan._key !== planKey),
+      plans: prev.plans.map((plan) => (
+        plan._key === planKey ? { ...plan, enabled: false } : plan
+      )),
     }));
   };
 
@@ -335,6 +381,16 @@ export default function AdminHosting() {
       ...prev,
       plans: [...prev.plans, createBlankPlan(prev.periods, prev.plans.length)],
     }));
+  };
+
+  const addPeriod = () => {
+    setConfig((prev) => {
+      if (!prev) return prev;
+      return {
+        ...prev,
+        periods: [...prev.periods, normalizePeriod({ id: '', label: '', enabled: true })],
+      };
+    });
   };
 
   const updateFaq = (faqKey, field, value) => {
@@ -361,6 +417,10 @@ export default function AdminHosting() {
   };
 
   const handleSave = async () => {
+    if (!config || !loadedFromServer) {
+      setError('Reload hosting settings before saving.');
+      return;
+    }
     setSaving(true);
     setError('');
     setSuccess('');
@@ -388,10 +448,13 @@ export default function AdminHosting() {
           <p style={{ margin: 0, color: 'var(--text-muted)' }}>Manage the published `/hosting` page and synced checkout products.</p>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button type="button" className="btn btn-secondary" onClick={reloadConfig} disabled={loading || saving}>
+            Reload
+          </button>
           <Link to="/hosting" target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
             View /hosting
           </Link>
-          <button type="button" className="btn btn-primary" onClick={handleSave} disabled={saving}>
+          <button type="button" className="btn btn-primary" onClick={handleSave} disabled={!canSave}>
             {saving ? 'Saving...' : 'Save'}
           </button>
         </div>
@@ -399,12 +462,20 @@ export default function AdminHosting() {
 
       {error ? <p style={{ color: 'var(--danger)', marginBottom: '1rem' }}>{error}</p> : null}
       {success ? <p style={{ color: 'var(--success)', marginBottom: '1rem' }}>{success}</p> : null}
-      {!hasSyncedProducts ? (
+      {!loadedFromServer ? (
+        <div className="card" style={{ padding: '1.25rem', marginBottom: '1rem' }}>
+          <p style={{ margin: 0, color: 'var(--text-muted)' }}>
+            Save is disabled until the current hosting config loads successfully from the server.
+          </p>
+        </div>
+      ) : null}
+      {loadedFromServer && !hasSyncedProducts ? (
         <p style={{ marginBottom: '1rem', color: 'var(--text-muted)' }}>
           Click Save once to create Hosting products for checkout.
         </p>
       ) : null}
 
+      {!config ? null : (
       <div style={{ display: 'grid', gap: '1rem' }}>
         <section className="card" style={{ padding: '1.5rem' }}>
           <h2 style={{ marginTop: 0, marginBottom: '1rem' }}>Publishing and SEO</h2>
@@ -474,7 +545,12 @@ export default function AdminHosting() {
         </section>
 
         <section className="card" style={{ padding: '1.5rem' }}>
-          <h2 style={{ marginTop: 0, marginBottom: '1rem' }}>Billing periods</h2>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginBottom: '1rem' }}>
+            <h2 style={{ margin: 0 }}>Billing periods</h2>
+            <button type="button" className="btn btn-secondary" onClick={addPeriod}>
+              Add period
+            </button>
+          </div>
           <div className="form-group" style={{ maxWidth: 280 }}>
             <label>Default period</label>
             <select
@@ -496,6 +572,7 @@ export default function AdminHosting() {
                   <input
                     type="text"
                     value={period.id}
+                    readOnly={period._existingId}
                     onChange={(e) => updatePeriod(period._key, 'id', e.target.value)}
                     placeholder="monthly"
                   />
@@ -535,17 +612,23 @@ export default function AdminHosting() {
           ) : (
             <div style={{ display: 'grid', gap: '1rem' }}>
               {config.plans.map((plan, index) => (
-                <div key={plan._key} style={{ border: '1px solid var(--border)', borderRadius: 'var(--radius)', padding: '1rem', background: 'var(--surface)' }}>
+                <div key={plan._key} style={{ border: '1px solid var(--border)', borderRadius: 'var(--radius)', padding: '1rem', background: 'var(--surface)', opacity: plan.enabled ? 1 : 0.72 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: '1rem' }}>
                     <div>
                       <strong>Plan {index + 1}</strong>
                       <div style={{ color: 'var(--text-muted)', fontSize: 13 }}>
-                        Existing IDs stay locked after they have been created.
+                        {plan.enabled ? 'Existing IDs stay locked after they have been created.' : 'Disabled plans stay in config so synced hosting products can be deactivated safely.'}
                       </div>
                     </div>
-                    <button type="button" className="btn btn-secondary btn-sm" onClick={() => removePlan(plan._key)}>
-                      Remove plan
-                    </button>
+                    {plan.enabled ? (
+                      <button type="button" className="btn btn-secondary btn-sm" onClick={() => removePlan(plan._key)}>
+                        Disable plan
+                      </button>
+                    ) : (
+                      <button type="button" className="btn btn-secondary btn-sm" onClick={() => updatePlan(plan._key, 'enabled', true)}>
+                        Re-enable plan
+                      </button>
+                    )}
                   </div>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 12 }}>
@@ -725,6 +808,7 @@ export default function AdminHosting() {
           )}
         </section>
       </div>
+      )}
     </>
   );
 }
