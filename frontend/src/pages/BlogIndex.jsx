@@ -3,28 +3,47 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import { BLOG_POSTS } from '../blog/posts';
 import { blog as blogApi } from '../api';
+import { getInitialBlogList, loadStaticPosts, staticToListItem } from '../blog/staticPosts';
 
 const sectionStyle = { padding: '2rem 1.5rem', maxWidth: 1000, margin: '0 auto' };
 
+const remoteToListItem = (p) => ({
+  slug: p.slug,
+  title: p.title,
+  description: p.seo_description || p.description || '',
+  coverImage: p.cover_image_url || '',
+  publishedAt: p.published_at ? String(p.published_at).slice(0, 10) : '',
+  tags: ['Article'],
+});
+
+function mergePosts(db, stat) {
+  const seen = new Set(db.map((p) => p.slug));
+  const merged = [...db, ...stat.filter((p) => !seen.has(p.slug))];
+  return (merged.length ? merged : [...BLOG_POSTS])
+    .sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)));
+}
+
+function initialPosts() {
+  const init = getInitialBlogList();
+  return init
+    ? mergePosts((init.remote || []).map(remoteToListItem), (init.static || []).map(staticToListItem))
+    : null;
+}
+
 export default function BlogIndex() {
-  const [posts, setPosts] = React.useState([]);
-  const [loading, setLoading] = React.useState(true);
+  const [posts, setPosts] = React.useState(() => initialPosts() || []);
+  const [loading, setLoading] = React.useState(() => !getInitialBlogList());
 
   React.useEffect(() => {
+    if (getInitialBlogList()) return;
     setLoading(true);
-    blogApi.list({ limit: 50 })
-      .then((r) => setPosts((r.data || []).map((p) => ({
-        slug: p.slug,
-        title: p.title,
-        description: p.seo_description || p.description || '',
-        coverImage: p.cover_image_url || '',
-        publishedAt: p.published_at ? String(p.published_at).slice(0, 10) : '',
-        tags: ['Article'],
-      }))))
-      .catch(() => {
-        const fallback = [...BLOG_POSTS].sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)));
-        setPosts(fallback);
-      })
+    Promise.all([
+      blogApi.list({ limit: 50 })
+        .then((r) => (r.data || []).map(remoteToListItem))
+        .catch(() => []),
+      loadStaticPosts().then((list) => list.map(staticToListItem)),
+    ])
+      .then(([db, stat]) => setPosts(mergePosts(db, stat)))
       .finally(() => setLoading(false));
   }, []);
 

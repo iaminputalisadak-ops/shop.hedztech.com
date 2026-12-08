@@ -1,5 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { normalizePageTitle } from '../utils/productSeo';
+import { absoluteImage } from '../utils/productUrl';
 
 const SITE_NAME = 'Nepal TechGuard';
 const DEFAULT_DESC = 'Buy genuine Windows, MS Office, Antivirus & Adobe license keys in Nepal. Instant delivery via WhatsApp, SMS & Email. Trusted since 2024.';
@@ -15,17 +17,21 @@ export default function SEO({
   noindex = false,
   robots,
   keywords,
+  ogTitle,
+  ogDescription,
 }) {
-  const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} | Genuine Software & License Keys in Nepal`;
+  const fullTitle = title ? normalizePageTitle(title, SITE_NAME) : `${SITE_NAME} | Genuine Software & License Keys in Nepal`;
+  const shareTitle = ogTitle ? normalizePageTitle(ogTitle, SITE_NAME) : fullTitle;
+  const shareDesc = ogDescription || description;
   const url = canonicalPath ? `${BASE_URL}${canonicalPath.startsWith('/') ? canonicalPath : '/' + canonicalPath}` : BASE_URL;
-  const ogImage = image || `${BASE_URL}/og-image.png`;
+  const ogImage = absoluteImage(image) || `${BASE_URL}/og-image.png`;
   const robotContent = robots || (noindex ? 'noindex, nofollow' : 'index, follow');
 
   return (
     <Helmet>
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
-      {keywords && <meta name="keywords" content={keywords} />}
+      {keywords && <meta name="keywords" content={Array.isArray(keywords) ? keywords.join(', ') : keywords} />}
       <meta name="robots" content={robotContent} />
       <meta name="geo.region" content="NP" />
       <meta name="geo.placename" content="Kathmandu" />
@@ -34,10 +40,9 @@ export default function SEO({
       <link rel="alternate" hrefLang="en-np" href={url} />
       <link rel="alternate" hrefLang="x-default" href={url} />
 
-      {/* Open Graph */}
       <meta property="og:type" content={type} />
-      <meta property="og:title" content={fullTitle} />
-      <meta property="og:description" content={description} />
+      <meta property="og:title" content={shareTitle} />
+      <meta property="og:description" content={shareDesc} />
       <meta property="og:url" content={url} />
       <meta property="og:image" content={ogImage} />
       <meta property="og:image:width" content="1200" />
@@ -45,10 +50,9 @@ export default function SEO({
       <meta property="og:site_name" content={SITE_NAME} />
       <meta property="og:locale" content="en_NP" />
 
-      {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={fullTitle} />
-      <meta name="twitter:description" content={description} />
+      <meta name="twitter:title" content={shareTitle} />
+      <meta name="twitter:description" content={shareDesc} />
       <meta name="twitter:image" content={ogImage} />
 
       {jsonLd && (

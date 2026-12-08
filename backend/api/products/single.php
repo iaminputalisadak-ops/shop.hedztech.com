@@ -44,4 +44,23 @@ foreach ($product['variants'] as &$pv) {
     $pv['original_price'] = $pv['original_price'] ? (float) $pv['original_price'] : null;
 }
 
+// Optional product_seo override (manual SEO wins over generated catalog)
+$product['seo'] = null;
+try {
+    $seoStmt = $pdo->prepare('SELECT seo_title, seo_description, og_title, og_description, og_image_url, canonical_url FROM product_seo WHERE product_id = ?');
+    $seoStmt->execute([(int) $product['id']]);
+    $seoRow = $seoStmt->fetch();
+    if ($seoRow) {
+        $product['seo'] = $seoRow;
+        if (!empty($seoRow['seo_title'])) $product['seo_title'] = $seoRow['seo_title'];
+        if (!empty($seoRow['seo_description'])) $product['seo_description'] = $seoRow['seo_description'];
+        if (!empty($seoRow['og_title'])) $product['og_title'] = $seoRow['og_title'];
+        if (!empty($seoRow['og_description'])) $product['og_description'] = $seoRow['og_description'];
+        if (!empty($seoRow['og_image_url'])) $product['og_image_url'] = $seoRow['og_image_url'];
+        if (!empty($seoRow['canonical_url'])) $product['canonical_url'] = $seoRow['canonical_url'];
+    }
+} catch (Throwable $e) {
+    // Table may not exist yet on older installs — ignore.
+}
+
 echo json_encode(['success' => true, 'data' => $product]);

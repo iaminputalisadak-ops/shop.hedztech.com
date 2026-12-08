@@ -45,3 +45,7 @@ backend/uploads/*
 
 # PHP
 *.cache
+
+backups/
+deploy/ftp-config-new.json
+deploy/database-new.php

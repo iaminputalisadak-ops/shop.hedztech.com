@@ -2,18 +2,28 @@ User-agent: *
 Allow: /
 Allow: /sitemap.xml
 Allow: /sitemap.php
+Allow: /backend/api/sitemap.php
 Allow: /backend/cover.php
 Allow: /uploads/
 Allow: /assets/
 Allow: /category/
 Allow: /product/
 Allow: /blog/
+Allow: /faq
+Allow: /about
+Allow: /contact
 
 Disallow: /admin
+Disallow: /admin/
 Disallow: /backend/admin
+Disallow: /backend/api/admin
 Disallow: /cart
 Disallow: /checkout
+Disallow: /payment/
 Disallow: /_import/
+Disallow: /*?*search=
+Disallow: /*?sort=
+Disallow: /*?filter=
 
 Sitemap: https://shop.hedztech.com/sitemap.xml
 Sitemap: https://shop.hedztech.com/backend/api/sitemap.php

@@ -34,7 +34,7 @@ export default function ContentPage({ slug }) {
 
   const BASE_URL = typeof window !== 'undefined' ? window.location.origin : 'https://shop.hedztech.com';
   const phone = s.contact_phone || '+977 9708962308';
-  const email = s.contact_email || 'support@nepaltechguard.com';
+  const email = s.contact_email || 'shop@hedztech.com';
   const whatsapp = s.whatsapp_url || 'https://wa.me/9779708962308';
 
   // Built-in SEO content wins for the four policy pages (never empty);

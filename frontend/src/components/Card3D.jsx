@@ -1,8 +1,8 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 
 /**
- * Wraps children in a 3D tilt card - follows mouse for professional parallax effect
+ * Light 3D tilt wrapper. Keeps pointer events on children so links/buttons stay clickable.
  */
 export default function Card3D({ children, className = '', style = {}, maxTilt = 12 }) {
   const ref = useRef(null);
@@ -14,14 +14,12 @@ export default function Card3D({ children, className = '', style = {}, maxTilt =
   const rotateY = useSpring(useTransform(x, [-0.5, 0.5], [-maxTilt, maxTilt]), springConfig);
 
   const handleMouseMove = (e) => {
-    if (!ref.current) return;
+    if (!ref.current || maxTilt <= 0) return;
     const rect = ref.current.getBoundingClientRect();
     const centerX = rect.left + rect.width / 2;
     const centerY = rect.top + rect.height / 2;
-    const relX = (e.clientX - centerX) / (rect.width / 2);
-    const relY = (e.clientY - centerY) / (rect.height / 2);
-    x.set(relX);
-    y.set(relY);
+    x.set((e.clientX - centerX) / (rect.width / 2));
+    y.set((e.clientY - centerY) / (rect.height / 2));
   };
 
   const handleMouseLeave = () => {
@@ -32,22 +30,29 @@ export default function Card3D({ children, className = '', style = {}, maxTilt =
   return (
     <motion.div
       ref={ref}
-      className={className}
+      className={`card-3d ${className}`.trim()}
       style={{
         ...style,
         perspective: 1000,
         transformStyle: 'preserve-3d',
+        position: 'relative',
+        zIndex: 1,
+        pointerEvents: 'auto',
+        touchAction: 'manipulation',
       }}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      whileHover={{ scale: 1.02 }}
+      whileHover={maxTilt > 0 ? { scale: 1.02 } : undefined}
       transition={{ type: 'spring', stiffness: 300, damping: 20 }}
     >
       <motion.div
         style={{
           transformStyle: 'preserve-3d',
-          rotateX,
-          rotateY,
+          rotateX: maxTilt > 0 ? rotateX : 0,
+          rotateY: maxTilt > 0 ? rotateY : 0,
+          pointerEvents: 'auto',
+          position: 'relative',
+          zIndex: 1,
         }}
       >
         {children}

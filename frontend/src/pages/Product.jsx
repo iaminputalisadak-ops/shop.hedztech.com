@@ -1,10 +1,13 @@
 import React, { useEffect, useState } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
 import { products } from '../api';
 import { useCart } from '../context/CartContext';
 import SEO from '../components/SEO';
+import { productPath, absoluteUrl, absoluteImage } from '../utils/productUrl';
+import { getProductSeo } from '../utils/productSeo';
+import ProductWhatsAppButton from '../components/ProductWhatsAppButton';
+import ProductCard from '../components/ProductCard';
 
-// Share icons
 const FacebookIcon = () => <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>;
 const TwitterIcon = () => <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A10.33 10.33 0 0 0 23 3z"/></svg>;
 const LinkedinIcon = () => <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>;
@@ -13,39 +16,70 @@ const CartIcon = () => <svg width="18" height="18" viewBox="0 0 24 24" fill="non
 
 export default function Product() {
   const { id, slug } = useParams();
+  const location = useLocation();
   const [product, setProduct] = useState(null);
+  const [seo, setSeo] = useState(null);
   const [related, setRelated] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [notFound, setNotFound] = useState(false);
   const [selectedVariant, setSelectedVariant] = useState(null);
   const [qty, setQty] = useState(1);
   const { addItem } = useCart();
   const navigate = useNavigate();
 
   useEffect(() => {
-    products.get(id).then((r) => {
+    let cancelled = false;
+    setLoading(true);
+    setNotFound(false);
+    setSeo(null);
+    products.get(id).then(async (r) => {
+      if (cancelled) return null;
       const fetched = r.data;
+      if (!fetched) {
+        setNotFound(true);
+        setProduct(null);
+        return null;
+      }
       setProduct(fetched);
       if (fetched?.variants?.length) setSelectedVariant(fetched.variants[0]);
 
-      // Canonicalize slug: if URL slug mismatches product slug, redirect to canonical URL
-      const canonicalSlug = fetched?.slug;
-      const productId = fetched?.id;
-      if (productId && canonicalSlug) {
-        const isNumericId = /^\d+$/.test(String(id));
-        const urlSlug = slug || '';
-        if (isNumericId && urlSlug !== canonicalSlug) {
-          navigate(`/product/${productId}/${canonicalSlug}`, { replace: true });
-        }
+      const resolvedSeo = await getProductSeo(fetched);
+      if (!cancelled) setSeo(resolvedSeo);
+
+      // Canonicalize to /product/{slug} (matches sitemap + PHP shell)
+      const desired = productPath(fetched);
+      if (desired && location.pathname !== desired) {
+        navigate(desired, { replace: true });
       }
 
-      return products.list({ category_id: fetched?.category_id, limit: 8 });
+      return products.list({ category_id: fetched?.category_id, limit: 12 });
     }).then((r) => {
-      setRelated((r?.data || []).filter((p) => p.id !== parseInt(id, 10)));
-    }).catch(() => {}).finally(() => setLoading(false));
-  }, [id]);
+      if (cancelled || !r) return;
+      const rows = r?.data || [];
+      const pid = parseInt(String(id).replace(/\D/g, ''), 10);
+      setRelated(rows.filter((p) => p.id !== pid && p.slug !== id).slice(0, 4));
+    }).catch(() => {
+      if (!cancelled) {
+        setNotFound(true);
+        setProduct(null);
+      }
+    }).finally(() => {
+      if (!cancelled) setLoading(false);
+    });
+    return () => { cancelled = true; };
+  }, [id, slug]);
 
-  if (loading) return <div className="product-page"><div className="product-loading">Loading…</div></div>;
-  if (!product) return <div className="product-page"><div className="product-loading">Product not found.</div></div>;
+  if (loading || (product && !seo)) return <div className="product-page"><div className="product-loading">Loading…</div></div>;
+  if (notFound || !product) {
+    return (
+      <div className="product-page" style={{ padding: '2rem 1.5rem', maxWidth: 720, margin: '0 auto' }}>
+        <SEO title="Product Not Found" description="This product listing was not found." canonicalPath={location.pathname} noindex />
+        <h1 style={{ fontFamily: 'var(--font-head)' }}>Product not found</h1>
+        <p style={{ color: 'var(--text-muted)' }}>This product may have been removed or the URL is incorrect.</p>
+        <Link to="/">Return to homepage</Link>
+      </div>
+    );
+  }
 
   const price = selectedVariant ? selectedVariant.price : product.price_min;
   const originalPrice = selectedVariant?.original_price || product.original_price || 0;
@@ -67,32 +101,19 @@ export default function Product() {
     navigate('/checkout');
   };
 
-  const BASE_URL = typeof window !== 'undefined' ? window.location.origin + (import.meta.env.BASE_URL || '/').replace(/\/$/, '') : '';
-  const canonicalPath = product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`;
-  const priceLabel = Number(price) > 0 ? `Rs. ${Number(price).toLocaleString('en-NP')}` : 'see live price';
-  const rawDesc = (product.short_description || product.description || '').replace(/\s+/g, ' ').trim();
-  const productDescription = (() => {
-    const base = rawDesc || `Buy genuine ${product.name} in Nepal. Instant WhatsApp/email delivery with activation support.`;
-    const withPrice = base.includes('Rs.') || base.includes('NPR')
-      ? base
-      : `${base} Price ${priceLabel}.`;
-    if (withPrice.length >= 140 && withPrice.length <= 160) return withPrice;
-    if (withPrice.length > 160) return withPrice.slice(0, 157).trim() + '…';
-    const pad = ` Genuine key in Nepal · Nepal TechGuard.`;
-    return (withPrice + pad).slice(0, 160);
-  })();
-  const seoTitle = (() => {
-    const suffix = ' Price in Nepal | Nepal TechGuard';
-    const full = `${product.name}${suffix}`;
-    if (full.length <= 60) return full;
-    return `${product.name.slice(0, 60 - suffix.length - 1).trim()}…${suffix}`;
-  })();
+  const canonicalPath = seo.canonicalOverride
+    ? (seo.canonicalOverride.startsWith('http') ? new URL(seo.canonicalOverride).pathname : seo.canonicalOverride)
+    : productPath(product);
+  const pageUrl = absoluteUrl(canonicalPath);
+  const imageAbs = absoluteImage(seo.ogImage || product.image_url);
+  const imageAlt = `${product.name}${product.category_name ? ` – ${product.category_name}` : ''} license key Nepal`;
+
   const productJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
-    description: productDescription,
-    image: product.image_url || undefined,
+    description: seo.metaDescription,
+    image: imageAbs || undefined,
     sku: product.sku || product.id?.toString(),
     category: product.category_name || undefined,
     brand: product.brand_name ? { '@type': 'Brand', name: product.brand_name } : undefined,
@@ -101,55 +122,60 @@ export default function Product() {
       price: String(price),
       priceCurrency: 'NPR',
       availability: Number(price) > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
-      url: typeof window !== 'undefined' ? window.location.href : '',
+      url: pageUrl,
       seller: { '@type': 'Organization', name: 'Nepal TechGuard' },
     },
-    aggregateRating: (product.rating > 0 && product.review_count > 0) ? {
+  };
+  if (product.rating > 0 && product.review_count > 0) {
+    productJsonLd.aggregateRating = {
       '@type': 'AggregateRating',
       ratingValue: String(product.rating),
       reviewCount: product.review_count,
-    } : undefined,
-  };
+    };
+  }
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
       ...(product.category_slug
-        ? [{ '@type': 'ListItem', position: 2, name: product.category_name || 'Category', item: `${BASE_URL}/category/${product.category_slug}` }]
-        : [{ '@type': 'ListItem', position: 2, name: 'Products', item: `${BASE_URL}/` }]),
-      { '@type': 'ListItem', position: 3, name: product.name, item: `${BASE_URL}${canonicalPath}` },
+        ? [{ '@type': 'ListItem', position: 2, name: product.category_name || 'Category', item: absoluteUrl(`/category/${product.category_slug}`) }]
+        : [{ '@type': 'ListItem', position: 2, name: 'Products', item: absoluteUrl('/') }]),
+      { '@type': 'ListItem', position: 3, name: product.name, item: pageUrl },
     ],
   };
 
-const productFaqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      { '@type': 'Question', name: 'Is this a genuine license key?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, all keys sold by Nepal TechGuard are genuine and verified for online activation.' } },
-      { '@type': 'Question', name: 'How do I receive the key?', acceptedAnswer: { '@type': 'Answer', text: 'After purchase, the license key is delivered instantly via WhatsApp, SMS, and email within 60 seconds.' } },
-      { '@type': 'Question', name: 'Can I transfer this license?', acceptedAnswer: { '@type': 'Answer', text: 'This depends on the license type (Retail vs OEM). Check the product details or contact us for clarification.' } },
-      { '@type': 'Question', name: 'Do I get a refund if the key does not work?', acceptedAnswer: { '@type': 'Answer', text: 'We offer a money-back guarantee if the key cannot be activated. Contact our support within 7 days of purchase.' } },
-    ],
-  };
+  const faqs = seo.faq || [];
+  const productFaqJsonLd = faqs.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : null;
 
-  const combinedJsonLd = [productJsonLd, breadcrumbJsonLd, productFaqJsonLd];
-
-  const productUrl = (p) => p.slug ? `/product/${p.id}/${p.slug}` : `/product/${p.id}`;
+  const combinedJsonLd = [productJsonLd, breadcrumbJsonLd, ...(productFaqJsonLd ? [productFaqJsonLd] : [])];
+  const keywordList = [seo.primaryKeyword, ...(seo.secondaryKeywords || [])].filter(Boolean);
 
   return (
     <div className="product-page">
       <SEO
-        title={seoTitle}
-        description={productDescription}
-        image={product.image_url}
+        title={seo.seoTitle}
+        description={seo.metaDescription}
+        image={imageAbs}
         canonicalPath={canonicalPath}
         type="product"
-        keywords={`${product.name} price in Nepal, buy ${product.name} Nepal, ${product.name} key Kathmandu, ${product.category_name || ''}, genuine software Nepal`}
+        keywords={keywordList}
+        ogTitle={seo.ogTitle}
+        ogDescription={seo.ogDescription}
+        noindex={seo.noindex}
         jsonLd={combinedJsonLd}
       />
-      {/* Breadcrumbs */}
       <nav className="product-breadcrumb" aria-label="Breadcrumb">
         <Link to="/">Home</Link>
         <span className="product-breadcrumb-sep">&gt;</span>
@@ -163,18 +189,20 @@ const productFaqJsonLd = {
       </nav>
 
       <div className="product-detail">
-        {/* Left: Image */}
         <div className="product-left">
           <div className="product-image-wrap">
             {product.discount_percent > 0 || discountPercent > 0 ? (
               <span className="product-sale-badge">Sale!</span>
             ) : null}
              {product.image_url ? (
-               <img 
-                 src={product.image_url} 
-                 alt={product.name}
+               <img
+                 src={product.image_url}
+                 alt={imageAlt}
                  className="product-image"
-                 loading="lazy"
+                 width="600"
+                 height="600"
+                 loading="eager"
+                 fetchPriority="high"
                  onError={(e) => {
                    e.target.onerror = null;
                    e.target.src = `/backend/cover.php?title=${encodeURIComponent(product.name || 'Product')}&slug=${encodeURIComponent(product.slug || '')}`;
@@ -196,9 +224,8 @@ const productFaqJsonLd = {
           </div>
         </div>
 
-        {/* Right: Details */}
         <div className="product-right">
-          <h1 className="product-title">{product.name}</h1>
+          <h1 className="product-title">{seo.h1 || product.name}</h1>
           <div className="product-reviews">
             <span className="product-stars">{'★'.repeat(Math.round(product.rating || 0))}{'☆'.repeat(5 - Math.round(product.rating || 0))}</span>
             <span className="product-review-count">({product.review_count || 0} customer reviews)</span>
@@ -247,19 +274,24 @@ const productFaqJsonLd = {
             </div>
           </div>
 
-          <button type="button" className="btn btn-buy-now" onClick={handleBuyNow}>
-            <CartIcon />
-            Buy Now
-          </button>
+          <div className="product-cta-row">
+            <button type="button" className="btn btn-buy-now" onClick={handleBuyNow}>
+              <CartIcon />
+              Buy Now
+            </button>
+            <ProductWhatsAppButton product={product} variant="detail" />
+          </div>
         </div>
       </div>
 
-      {/* Product Description for SEO */}
-      {(product.description || product.short_description) && (
+      {(seo.intro || product.description || product.short_description) && (
         <section className="product-description-section" style={{ marginTop: '2rem', padding: '1.5rem', background: 'var(--surface)', borderRadius: 'var(--radius)', border: '1px solid var(--border)' }}>
           <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', marginBottom: '1rem', color: 'var(--text)' }}>
-            Product Description
+            About this product
           </h2>
+          {seo.intro && (
+            <p style={{ color: 'var(--text)', marginBottom: '1rem', lineHeight: 1.7 }}>{seo.intro}</p>
+          )}
           {product.short_description && (
             <p style={{ color: 'var(--text-muted)', fontStyle: 'italic', marginBottom: '1rem', lineHeight: 1.6 }}>
               {product.short_description}
@@ -270,62 +302,49 @@ const productFaqJsonLd = {
               {product.description}
             </div>
           )}
+          {seo.uniqueSellingPoints?.length > 0 && (
+            <>
+              <h3 style={{ fontFamily: 'var(--font-head)', fontSize: '1.15rem', margin: '1.25rem 0 0.5rem' }}>Key points</h3>
+              <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--text)', lineHeight: 1.7 }}>
+                {seo.uniqueSellingPoints.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            </>
+          )}
+          {seo.whoFor && (
+            <>
+              <h3 style={{ fontFamily: 'var(--font-head)', fontSize: '1.15rem', margin: '1.25rem 0 0.5rem' }}>Who this is for</h3>
+              <p style={{ color: 'var(--text-muted)', lineHeight: 1.6 }}>{seo.whoFor}</p>
+            </>
+          )}
         </section>
       )}
 
-      {/* FAQ Section for SEO */}
-      <section className="product-faq-section" style={{ marginTop: '2rem', padding: '1.5rem', background: 'var(--surface)', borderRadius: 'var(--radius)', border: '1px solid var(--border)' }}>
-        <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', marginBottom: '1rem', color: 'var(--text)' }}>
-          Frequently Asked Questions
-        </h2>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-          {[
-            { q: 'Is this a genuine license key?', a: 'Yes, all keys sold by Nepal TechGuard are genuine and verified for online activation.' },
-            { q: 'How do I receive the key?', a: 'After purchase, the license key is delivered instantly via WhatsApp, SMS, and email within 60 seconds.' },
-            { q: 'Can I transfer this license?', a: 'This depends on the license type (Retail vs OEM). Check the product details or contact us for clarification.' },
-            { q: 'Do I get a refund if the key does not work?', a: 'We offer a money-back guarantee if the key cannot be activated. Contact our support within 7 days of purchase.' },
-            { q: 'How long does activation take?', a: 'Activation typically takes a few minutes. Our support team is available 24/7 to assist with any issues.' },
-            { q: 'Is there a warranty?', a: 'Yes, we offer a satisfaction guarantee. If you encounter any issues with activation, our team will provide assistance or replacement.' },
-          ].map((faq, i) => (
-            <details key={i} style={{ padding: '0.75rem', background: 'var(--surface2)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)' }}>
-              <summary style={{ fontWeight: 600, cursor: 'pointer', color: 'var(--text)' }}>{faq.q}</summary>
-              <p style={{ marginTop: '0.5rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>{faq.a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+      {faqs.length > 0 && (
+        <section className="product-faq-section" style={{ marginTop: '2rem', padding: '1.5rem', background: 'var(--surface)', borderRadius: 'var(--radius)', border: '1px solid var(--border)' }}>
+          <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', marginBottom: '1rem', color: 'var(--text)' }}>
+            Frequently Asked Questions
+          </h2>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+            {faqs.map((faq, i) => (
+              <details key={i} style={{ padding: '0.75rem', background: 'var(--surface2)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)' }}>
+                <summary style={{ fontWeight: 600, cursor: 'pointer', color: 'var(--text)' }}>{faq.q}</summary>
+                <p style={{ marginTop: '0.5rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>{faq.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
 
-      {/* Related products */}
       {related.length > 0 && (
         <section className="product-related">
           <h2 className="product-related-title">
             Related {product.category_name || 'Products'}
           </h2>
           <div className="product-related-grid">
-            {related.slice(0, 4).map((p) => (
-               <Link key={p.id} to={productUrl(p)} className="product-related-card">
-                 {p.image_url ? (
-                    <img 
-                      src={p.image_url} 
-                      alt={p.name} 
-                      loading="lazy"
-                     onError={(e) => {
-                       e.target.onerror = null;
-                       e.target.src = `/backend/cover.php?title=${encodeURIComponent(p.name || 'Product')}&slug=${encodeURIComponent(p.slug || '')}`;
-                     }}
-                   />
-                 ) : (
-                   <div className="product-related-placeholder" />
-                 )}
-                 <span className="product-related-brand">{p.brand_name || p.category_name}</span>
-                 <h3>{p.name}</h3>
-                 <div className="product-related-price">
-                   <span className="product-related-current">Rs. {p.variants?.[0]?.price ?? p.price_min}</span>
-                   {(p.original_price > 0 || p.variants?.[0]?.original_price > 0) && (
-                     <span className="product-related-original">Rs. {p.original_price || p.variants?.[0]?.original_price}</span>
-                   )}
-                 </div>
-               </Link>
+            {related.map((p) => (
+              <ProductCard key={p.id} product={p} categoryName={p.category_name || product.category_name} />
             ))}
           </div>
         </section>

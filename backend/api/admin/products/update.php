@@ -148,4 +148,39 @@ if (is_array($images)) {
     }
 }
 
+// Manual SEO fields (product_seo) — optional; safe if table missing
+if (array_key_exists('seo', $input) && is_array($input['seo'])) {
+    $seo = $input['seo'];
+    $seoTitle = trim((string) ($seo['seo_title'] ?? ''));
+    $seoDesc = trim((string) ($seo['seo_description'] ?? ''));
+    $ogTitle = trim((string) ($seo['og_title'] ?? ''));
+    $ogDesc = trim((string) ($seo['og_description'] ?? ''));
+    $ogImage = trim((string) ($seo['og_image_url'] ?? ''));
+    $canonical = trim((string) ($seo['canonical_url'] ?? ''));
+    try {
+        $upsert = $pdo->prepare(
+            'INSERT INTO product_seo (product_id, seo_title, seo_description, og_title, og_description, og_image_url, canonical_url)
+             VALUES (?, ?, ?, ?, ?, ?, ?)
+             ON DUPLICATE KEY UPDATE
+               seo_title = VALUES(seo_title),
+               seo_description = VALUES(seo_description),
+               og_title = VALUES(og_title),
+               og_description = VALUES(og_description),
+               og_image_url = VALUES(og_image_url),
+               canonical_url = VALUES(canonical_url)'
+        );
+        $upsert->execute([
+            $id,
+            $seoTitle !== '' ? $seoTitle : null,
+            $seoDesc !== '' ? $seoDesc : null,
+            $ogTitle !== '' ? $ogTitle : null,
+            $ogDesc !== '' ? $ogDesc : null,
+            $ogImage !== '' ? $ogImage : null,
+            $canonical !== '' ? $canonical : null,
+        ]);
+    } catch (Throwable $e) {
+        // Ignore missing table on older installs
+    }
+}
+
 echo json_encode(['success' => true, 'data' => ['id' => $id]]);

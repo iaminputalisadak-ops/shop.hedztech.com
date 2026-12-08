@@ -285,7 +285,7 @@ export default function StoreLayout() {
               </div>
               <div className="footer-contact-item">
                 <EnvelopeIcon />
-                <a href={`mailto:${s.contact_email || 'support@hedztech.com'}`}>{s.contact_email || 'support@hedztech.com'}</a>
+                <a href={`mailto:${s.contact_email || 'shop@hedztech.com'}`}>{s.contact_email || 'shop@hedztech.com'}</a>
               </div>
             </div>
             <div className="footer-col">
@@ -341,18 +341,6 @@ export default function StoreLayout() {
         </div>
       </footer>
 
-      {s.whatsapp_url && (
-        <a
-          className="whatsapp-float"
-          href={s.whatsapp_url}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Chat on WhatsApp"
-        >
-          <WhatsAppIcon />
-          <span className="whatsapp-float-label">Chat on WhatsApp</span>
-        </a>
-      )}
     </div>
   );
 }

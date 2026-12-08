@@ -1,14 +1,17 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
 import { hosting } from '../api';
 import SEO from '../components/SEO';
 import { useCart } from '../context/CartContext';
 import { useSettings } from '../context/SettingsContext';
 import { hostingWhatsAppUrl } from '../utils/whatsapp';
+import Section3DBg from '../components/Section3DBg';
+import Card3D from '../components/Card3D';
 import '../styles/hosting.css';
 
 const CheckIcon = () => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
     <path d="M20 6 9 17l-5-5" />
   </svg>
 );
@@ -17,6 +20,16 @@ function formatCurrency(value) {
   const amount = Number(value || 0);
   return amount.toLocaleString('en-NP');
 }
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: { opacity: 1, transition: { staggerChildren: 0.1 } }
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
+};
 
 function toFaqJsonLd(faqs) {
   if (!Array.isArray(faqs) || faqs.length === 0) return null;
@@ -149,10 +162,8 @@ export default function Hosting() {
     );
   }
 
-  const published = config?.published !== false;
-
   return (
-    <div className="hosting-page">
+    <motion.div initial="hidden" animate="visible" variants={containerVariants} className="hosting-page">
       <SEO
         title={seoTitle}
         description={seoDescription}
@@ -160,44 +171,46 @@ export default function Hosting() {
         jsonLd={faqJsonLd ? [faqJsonLd] : undefined}
       />
 
-      <section className="hosting-hero">
-        <div className="hosting-shell hosting-hero-inner">
-          <div className="hosting-hero-copy">
-            <h1>{config?.hero?.title || 'Cloud Hosting'}</h1>
-            {config?.hero?.subtitle ? <p className="hosting-hero-subtitle">{config.hero.subtitle}</p> : null}
-            <div className="hosting-hero-actions">
-              <button type="button" className="btn btn-primary" onClick={scrollToPlans}>
-                {config?.hero?.cta || 'See plans'}
-              </button>
-              <a
-                className="btn btn-secondary"
-                href={hostingWhatsAppUrl(
-                  {
-                    planName: 'a hosting plan',
-                    periodLabel: activePeriod?.label || 'Hosting',
-                    payToday: 0,
-                    pageUrl,
-                  },
-                  settings.whatsapp_url
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Chat on WhatsApp
-              </a>
-            </div>
-          </div>
+      <Section3DBg className="hosting-hero">
+        <div className="hosting-shell hosting-hero-content">
+          <motion.div variants={itemVariants} className="hosting-hero-eyebrow">
+            Cloud Infrastructure
+          </motion.div>
+          <motion.h1 variants={itemVariants}>{config?.hero?.title || 'Cloud Hosting'}</motion.h1>
+          {config?.hero?.subtitle ? <motion.p variants={itemVariants} className="hosting-hero-subtitle">{config.hero.subtitle}</motion.p> : null}
+          <motion.div variants={itemVariants} className="hosting-hero-actions">
+            <button type="button" className="btn btn-primary" onClick={scrollToPlans}>
+              {config?.hero?.cta || 'See plans'}
+            </button>
+            <a
+              className="btn btn-secondary"
+              href={hostingWhatsAppUrl(
+                {
+                  planName: 'a hosting plan',
+                  periodLabel: activePeriod?.label || 'Hosting',
+                  payToday: 0,
+                  pageUrl,
+                },
+                settings.whatsapp_url
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat on WhatsApp
+            </a>
+          </motion.div>
         </div>
-      </section>
+      </Section3DBg>
 
       <section id="hosting-plans" className="hosting-pricing">
         <div className="hosting-shell">
-          <div className="hosting-pricing-head">
-            <h2>Plans</h2>
-          </div>
+          <motion.div variants={itemVariants} className="hosting-pricing-head">
+            <h2>Select your plan</h2>
+            <p>Choose the right infrastructure for your business</p>
+          </motion.div>
 
           {published && enabledPeriods.length > 0 ? (
-            <div className="hosting-period-toggle" role="tablist" aria-label="Billing period">
+            <motion.div variants={itemVariants} className="hosting-period-toggle" role="tablist" aria-label="Billing period">
               {enabledPeriods.map((item) => (
                 <button
                   key={item.id}
@@ -208,7 +221,7 @@ export default function Hosting() {
                   {item.label}
                 </button>
               ))}
-            </div>
+            </motion.div>
           ) : null}
 
           {!published ? (
@@ -218,22 +231,6 @@ export default function Hosting() {
                 We are updating the published plans right now. You can still contact us on WhatsApp if you want help
                 choosing the right hosting setup for your site.
               </p>
-              <a
-                className="btn btn-secondary"
-                href={hostingWhatsAppUrl(
-                  {
-                    planName: 'a hosting plan',
-                    periodLabel: 'Hosting',
-                    payToday: 0,
-                    pageUrl,
-                  },
-                  settings.whatsapp_url
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Ask on WhatsApp
-              </a>
             </div>
           ) : plans.length === 0 || !activePeriod ? (
             <div className="hosting-unpublished-card">
@@ -243,7 +240,7 @@ export default function Hosting() {
           ) : (
             <>
               {notice ? <div className="hosting-notice" role="status">{notice}</div> : null}
-              <div className="hosting-plan-grid">
+              <motion.div variants={containerVariants} className="hosting-plan-grid">
                 {plans.map((plan) => {
                   const pricing = plan?.pricing?.[activePeriod?.id || ''];
                   if (!pricing) return null;
@@ -253,57 +250,59 @@ export default function Hosting() {
                   const displayPerMonth = Number(pricing.display_per_mo || 0);
 
                   return (
-                    <article key={plan.id} className={`hosting-plan-card ${isPopular ? 'is-popular' : ''}`}>
-                      {plan.badge ? <span className="hosting-plan-badge">{plan.badge}</span> : null}
-                      <div className="hosting-plan-top">
-                        <h3>{plan.name}</h3>
-                        <p>{plan.blurb}</p>
-                      </div>
-
-                      <div className="hosting-plan-price">
-                        <div className="hosting-plan-price-main">
-                          <span className="hosting-plan-currency">Rs.</span>
-                          <span className="hosting-plan-value">{formatCurrency(displayPerMonth)}</span>
-                          <span className="hosting-plan-period">/mo</span>
+                    <motion.div key={plan.id} variants={itemVariants}>
+                      <Card3D className={`hosting-plan-card ${isPopular ? 'is-popular' : ''}`}>
+                        {plan.badge ? <span className="hosting-plan-badge">{plan.badge}</span> : null}
+                        <div className="hosting-plan-top">
+                          <h3>{plan.name}</h3>
+                          <p>{plan.blurb}</p>
                         </div>
-                        {activePeriod?.id !== 'monthly' ? <p className="hosting-plan-pay-today">Pay Rs. {formatCurrency(payToday)} today</p> : null}
-                        {pricing?.renew_note ? <p className="hosting-plan-renew">{pricing.renew_note}</p> : null}
-                      </div>
 
-                      <ul className="hosting-plan-features">
-                        {(plan.features || []).map((feature) => (
-                          <li key={feature}>
-                            <span className="hosting-plan-check"><CheckIcon /></span>
-                            <span>{feature}</span>
-                          </li>
-                        ))}
-                      </ul>
+                        <div className="hosting-plan-price">
+                          <div className="hosting-plan-price-main">
+                            <span className="hosting-plan-currency">Rs.</span>
+                            <span className="hosting-plan-value">{formatCurrency(displayPerMonth)}</span>
+                            <span className="hosting-plan-period">/mo</span>
+                          </div>
+                          {activePeriod?.id !== 'monthly' ? <p className="hosting-plan-pay-today">Pay Rs. {formatCurrency(payToday)} today</p> : null}
+                          {pricing?.renew_note ? <p className="hosting-plan-renew">{pricing.renew_note}</p> : null}
+                        </div>
 
-                      <div className="hosting-plan-actions">
-                        <button type="button" className="btn btn-primary hosting-order-btn" onClick={() => handleOrderNow(plan, pricing)}>
-                          {plan.cta_label || 'Order Now'}
-                        </button>
-                        <a
-                          className="btn btn-secondary hosting-whatsapp-btn"
-                          href={hostingWhatsAppUrl(
-                            {
-                              planName: plan.name,
-                              periodLabel: activePeriod?.label || 'Hosting',
-                              payToday,
-                              pageUrl,
-                            },
-                            settings.whatsapp_url
-                          )}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          WhatsApp
-                        </a>
-                      </div>
-                    </article>
+                        <ul className="hosting-plan-features">
+                          {(plan.features || []).map((feature) => (
+                            <li key={feature}>
+                              <span className="hosting-plan-check"><CheckIcon /></span>
+                              <span>{feature}</span>
+                            </li>
+                          ))}
+                        </ul>
+
+                        <div className="hosting-plan-actions">
+                          <button type="button" className="btn hosting-order-btn" onClick={() => handleOrderNow(plan, pricing)}>
+                            {plan.cta_label || 'Order Now'}
+                          </button>
+                          <a
+                            className="btn hosting-whatsapp-btn"
+                            href={hostingWhatsAppUrl(
+                              {
+                                planName: plan.name,
+                                periodLabel: activePeriod?.label || 'Hosting',
+                                payToday,
+                                pageUrl,
+                              },
+                              settings.whatsapp_url
+                            )}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            WhatsApp
+                          </a>
+                        </div>
+                      </Card3D>
+                    </motion.div>
                   );
                 })}
-              </div>
+              </motion.div>
             </>
           )}
         </div>
@@ -313,7 +312,7 @@ export default function Hosting() {
         <section className="hosting-faq">
           <div className="hosting-shell">
             <div className="hosting-faq-head">
-              <h2>FAQ</h2>
+              <h2>Frequently Asked Questions</h2>
             </div>
             <div className="hosting-faq-list">
               {config.faqs.map((faq, index) => (
@@ -326,6 +325,6 @@ export default function Hosting() {
           </div>
         </section>
       ) : null}
-    </div>
+    </motion.div>
   );
 }

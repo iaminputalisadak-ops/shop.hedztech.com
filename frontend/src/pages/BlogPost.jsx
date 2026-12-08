@@ -3,24 +3,41 @@ import { Link, useParams } from 'react-router-dom';
 import SEO from '../components/SEO';
 import { getBlogPost } from '../blog/posts';
 import { blog as blogApi } from '../api';
+import { getInitialBlogPost, loadStaticPosts, staticToPost } from '../blog/staticPosts';
 
 const sectionStyle = { padding: '2rem 1.5rem', maxWidth: 860, margin: '0 auto' };
 
 export default function BlogPost() {
   const { slug } = useParams();
-  const [remote, setRemote] = React.useState(null);
-  const [loading, setLoading] = React.useState(true);
+  const initial = getInitialBlogPost(slug);
+  const [remote, setRemote] = React.useState(initial ? initial.remote : null);
+  const [loading, setLoading] = React.useState(!initial);
+
+  const [stat, setStat] = React.useState(initial && initial.static ? staticToPost(initial.static) : null);
 
   React.useEffect(() => {
+    const init = getInitialBlogPost(slug);
+    if (init) {
+      setRemote(init.remote);
+      setStat(init.static ? staticToPost(init.static) : null);
+      setLoading(false);
+      return;
+    }
     setLoading(true);
-    blogApi.get(slug)
-      .then((r) => setRemote(r.data))
-      .catch(() => setRemote(null))
+    setStat(null);
+    Promise.all([
+      blogApi.get(slug).then((r) => r.data).catch(() => null),
+      loadStaticPosts().then((list) => list.find((p) => p.slug === slug) || null),
+    ])
+      .then(([r, s]) => {
+        setRemote(r);
+        setStat(s ? staticToPost(s) : null);
+      })
       .finally(() => setLoading(false));
   }, [slug]);
 
   const local = getBlogPost(slug);
-  const post = remote
+  const post = stat && !remote ? stat : remote
     ? {
         slug: remote.slug,
         title: remote.seo_title || remote.title,
@@ -68,7 +85,9 @@ export default function BlogPost() {
     '@type': 'Article',
     headline: post.rawTitle || post.title,
     description: post.description,
-    image: post.coverImage ? [post.coverImage] : undefined,
+    image: post.coverImage
+      ? [/^https?:/i.test(post.coverImage) ? post.coverImage : `${typeof window !== 'undefined' ? window.location.origin : ''}${post.coverImage}`]
+      : undefined,
     author: { '@type': 'Organization', name: post.author || 'Nepal TechGuard' },
     publisher: { '@type': 'Organization', name: 'Nepal TechGuard' },
     datePublished: post.publishedAt,
@@ -84,7 +103,11 @@ export default function BlogPost() {
         image={post.coverImage}
         canonicalPath={canonicalPath}
         type="article"
-        jsonLd={[jsonLd, {
+        jsonLd={[jsonLd, ...(post.faq && post.faq.length ? [{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: post.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        }] : []), {
           '@context': 'https://schema.org',
           '@type': 'BreadcrumbList',
           itemListElement: [
@@ -102,7 +125,7 @@ export default function BlogPost() {
       <article className="card" style={{ overflow: 'hidden' }}>
         {post.coverImage ? (
           <div style={{ aspectRatio: '16 / 9', background: 'var(--surface2)', borderBottom: '1px solid var(--border)' }}>
-            <img src={post.coverImage} alt={post.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+            <img src={post.coverImage} alt={post.coverAlt || post.title} width="1280" height="720" fetchpriority="high" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
         ) : null}
         <div style={{ padding: '1.5rem' }}>

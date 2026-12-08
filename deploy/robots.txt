@@ -1,15 +1,25 @@
 User-agent: *
 Allow: /
+Allow: /sitemap.xml
+Allow: /backend/api/sitemap.php
+Allow: /backend/cover.php
 Allow: /uploads/
+Allow: /assets/
+Allow: /category/
+Allow: /product/
+Allow: /blog/
+
+Disallow: /admin
 Disallow: /admin/
-Disallow: /backend/
-Disallow: /api/
-Disallow: /search
+Disallow: /backend/admin
+Disallow: /backend/api/admin
 Disallow: /cart
 Disallow: /checkout
+Disallow: /payment/
+Disallow: /_import/
+Disallow: /*?*search=
+Disallow: /*?sort=
+Disallow: /*?filter=
 
 Sitemap: https://shop.hedztech.com/sitemap.xml
-
-User-agent: Googlebot
-Allow: /
-Sitemap: https://shop.hedztech.com/sitemap.xml
+Sitemap: https://shop.hedztech.com/backend/api/sitemap.php

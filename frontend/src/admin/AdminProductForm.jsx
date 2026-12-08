@@ -31,6 +31,14 @@ export default function AdminProductForm() {
     is_featured: false,
     is_active: true,
     variants: [{ name: 'Default', price: 0, original_price: '', stock: 0, sku: '' }],
+    seo: {
+      seo_title: '',
+      seo_description: '',
+      og_title: '',
+      og_description: '',
+      og_image_url: '',
+      canonical_url: '',
+    },
   });
 
   useEffect(() => {
@@ -69,11 +77,20 @@ export default function AdminProductForm() {
           stock: v.stock ?? 0,
           sku: v.sku || '',
         })),
+        seo: {
+          seo_title: p.seo?.seo_title || '',
+          seo_description: p.seo?.seo_description || '',
+          og_title: p.seo?.og_title || '',
+          og_description: p.seo?.og_description || '',
+          og_image_url: p.seo?.og_image_url || '',
+          canonical_url: p.seo?.canonical_url || '',
+        },
       });
     }).catch(() => {}).finally(() => setLoading(false));
   }, [id, isEdit]);
 
   const update = (key, value) => setForm((prev) => ({ ...prev, [key]: value }));
+  const updateSeo = (key, value) => setForm((prev) => ({ ...prev, seo: { ...prev.seo, [key]: value } }));
   const updateVariant = (index, key, value) => {
     setForm((prev) => ({
       ...prev,
@@ -178,6 +195,37 @@ export default function AdminProductForm() {
           <label>Description</label>
           <textarea value={form.description} onChange={(e) => update('description', e.target.value)} />
         </div>
+
+        <fieldset style={{ border: '1px solid var(--border)', borderRadius: 8, padding: '1rem', marginBottom: '1rem' }}>
+          <legend style={{ fontWeight: 700, padding: '0 0.35rem' }}>SEO (optional overrides)</legend>
+          <p style={{ color: 'var(--text-muted)', fontSize: 13, marginTop: 0 }}>
+            Leave blank to use the automatic unique SEO catalog. Manual values override generated titles and descriptions.
+          </p>
+          <div className="form-group">
+            <label>SEO title</label>
+            <input value={form.seo.seo_title} onChange={(e) => updateSeo('seo_title', e.target.value)} placeholder="Custom &lt;title&gt;" maxLength={70} />
+          </div>
+          <div className="form-group">
+            <label>Meta description</label>
+            <textarea value={form.seo.seo_description} onChange={(e) => updateSeo('seo_description', e.target.value)} rows={3} maxLength={180} />
+          </div>
+          <div className="form-group">
+            <label>OG title</label>
+            <input value={form.seo.og_title} onChange={(e) => updateSeo('og_title', e.target.value)} />
+          </div>
+          <div className="form-group">
+            <label>OG description</label>
+            <textarea value={form.seo.og_description} onChange={(e) => updateSeo('og_description', e.target.value)} rows={2} />
+          </div>
+          <div className="form-group">
+            <label>OG image URL</label>
+            <input value={form.seo.og_image_url} onChange={(e) => updateSeo('og_image_url', e.target.value)} placeholder="https://…" />
+          </div>
+          <div className="form-group">
+            <label>Canonical URL</label>
+            <input value={form.seo.canonical_url} onChange={(e) => updateSeo('canonical_url', e.target.value)} placeholder="https://shop.hedztech.com/product/…" />
+          </div>
+        </fieldset>
         <div className="form-group">
           <label>Product image</label>
           <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>

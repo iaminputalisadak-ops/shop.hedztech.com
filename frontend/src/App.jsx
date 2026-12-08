@@ -27,6 +27,7 @@ import FAQPage from './pages/FAQ';
 import BlogIndex from './pages/BlogIndex';
 import BlogPost from './pages/BlogPost';
 import Hosting from './pages/Hosting';
+import NotFound from './pages/NotFound';
 
 function RequireAuth({ children }) {
   const token = localStorage.getItem('admin_token');
@@ -52,8 +53,8 @@ export default function App() {
         <Route path="about" element={<ContentPage slug="about" />} />
          <Route path="contact" element={<ContentPage slug="contact" />} />
          <Route path="faq" element={<FAQPage />} />
-        <Route path="blog" element={<BlogIndex />} />
         <Route path="hosting" element={<Hosting />} />
+        <Route path="blog" element={<BlogIndex />} />
         <Route path="blog/:slug" element={<BlogPost />} />
       </Route>
       <Route path="/admin/login" element={<AdminLogin />} />
@@ -78,11 +79,11 @@ export default function App() {
         <Route path="blog/edit/:id" element={<AdminBlogEditor />} />
         <Route path="settings" element={<AdminSettings />} />
         <Route path="pages" element={<AdminPages />} />
-        <Route path="audit" element={<AdminAudit />} />
         <Route path="hosting" element={<AdminHosting />} />
+        <Route path="audit" element={<AdminAudit />} />
         <Route path="notifications" element={<AdminNotifications />} />
       </Route>
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }

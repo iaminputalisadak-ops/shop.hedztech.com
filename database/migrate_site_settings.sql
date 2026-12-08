@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS site_settings (
 INSERT INTO site_settings (id, settings_json) VALUES (1, '{
   "contact_address": "Nepal TechGuard, Kathmandu, Nepal",
   "contact_phone": "+977 9800000000",
-  "contact_email": "support@nepaltechguard.com",
+  "contact_email": "shop@hedztech.com",
   "policy_links": [
     {"label": "Refund Policy", "url": "/refund-policy"},
     {"label": "Privacy Policy", "url": "/privacy-policy"},
