@@ -22,14 +22,10 @@
 }
 
 .hosting-hero-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
-  gap: 1.5rem;
-  align-items: stretch;
+  max-width: 760px;
 }
 
-.hosting-hero-copy,
-.hosting-hero-panel {
+.hosting-hero-copy {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
@@ -66,35 +62,6 @@
   min-width: 180px;
 }
 
-.hosting-hero-panel {
-  padding: 1.5rem;
-  display: grid;
-  gap: 1rem;
-  background:
-    linear-gradient(180deg, rgba(30, 182, 240, 0.08) 0%, rgba(15, 23, 42, 0.03) 100%),
-    var(--surface);
-}
-
-.hosting-hero-stat {
-  padding: 1rem 1.05rem;
-  background: rgba(15, 23, 42, 0.02);
-  border: 1px solid rgba(15, 23, 42, 0.06);
-  border-radius: var(--radius);
-}
-
-.hosting-hero-stat strong {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-family: var(--font-head);
-  font-size: 1rem;
-}
-
-.hosting-hero-stat span {
-  color: var(--text-muted);
-  line-height: 1.6;
-  font-size: 0.95rem;
-}
-
 .hosting-pricing {
   padding: 2rem 0 3rem;
   background: linear-gradient(180deg, #0f172a 0%, #111c31 100%);
@@ -105,10 +72,6 @@
   max-width: 760px;
   margin: 0 auto;
   text-align: center;
-}
-
-.hosting-pricing-head .hosting-eyebrow {
-  color: #7dd3fc;
 }
 
 .hosting-pricing-head h2,
@@ -201,8 +164,8 @@
 }
 
 .hosting-plan-card.is-popular {
-  border-color: rgba(30, 182, 240, 0.7);
-  background: linear-gradient(180deg, rgba(30, 182, 240, 0.16) 0%, rgba(255, 255, 255, 0.08) 100%);
+  border-color: var(--accent);
+  background: linear-gradient(180deg, var(--accent-light) 0%, rgba(255, 255, 255, 0.08) 100%);
   transform: translateY(-8px);
 }
 
@@ -212,8 +175,8 @@
   right: 1rem;
   padding: 0.35rem 0.7rem;
   border-radius: 999px;
-  background: #f59e0b;
-  color: #111827;
+  background: var(--accent);
+  color: #fff;
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -295,8 +258,8 @@
   justify-content: center;
   margin-top: 0.05rem;
   border-radius: 999px;
-  background: rgba(30, 182, 240, 0.18);
-  color: #7dd3fc;
+  background: var(--accent-light);
+  color: var(--accent);
 }
 
 .hosting-plan-check svg {
@@ -420,14 +383,12 @@
     width: min(100% - 1.5rem, 1200px);
   }
 
-  .hosting-hero-inner,
   .hosting-plan-grid,
   .hosting-plan-actions {
     grid-template-columns: 1fr;
   }
 
   .hosting-hero-copy,
-  .hosting-hero-panel,
   .hosting-plan-card,
   .hosting-unpublished-card,
   .hosting-unavailable .hosting-shell {

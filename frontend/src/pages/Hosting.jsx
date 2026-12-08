@@ -163,11 +163,8 @@ export default function Hosting() {
       <section className="hosting-hero">
         <div className="hosting-shell hosting-hero-inner">
           <div className="hosting-hero-copy">
-            <p className="hosting-eyebrow">Managed Cloud Hosting</p>
             <h1>{config?.hero?.title || 'Cloud Hosting'}</h1>
-            <p className="hosting-hero-subtitle">
-              {config?.hero?.subtitle || 'Launch your site with reliable hosting, SSL, backups, and local support.'}
-            </p>
+            {config?.hero?.subtitle ? <p className="hosting-hero-subtitle">{config.hero.subtitle}</p> : null}
             <div className="hosting-hero-actions">
               <button type="button" className="btn btn-primary" onClick={scrollToPlans}>
                 {config?.hero?.cta || 'See plans'}
@@ -190,29 +187,14 @@ export default function Hosting() {
               </a>
             </div>
           </div>
-          <div className="hosting-hero-panel">
-            <div className="hosting-hero-stat">
-              <strong>SSL + Backups</strong>
-              <span>Every plan includes free SSL, daily backups, and ticket support.</span>
-            </div>
-            <div className="hosting-hero-stat">
-              <strong>Flexible billing</strong>
-              <span>Choose monthly, annual, or triennial billing based on your budget.</span>
-            </div>
-            <div className="hosting-hero-stat">
-              <strong>Checkout ready</strong>
-              <span>Order online, then we help you get set up fast.</span>
-            </div>
-          </div>
         </div>
       </section>
 
       <section id="hosting-plans" className="hosting-pricing">
         <div className="hosting-shell">
           <div className="hosting-pricing-head">
-            <p className="hosting-eyebrow">Plans & Pricing</p>
-            <h2>Choose the hosting plan that fits your site</h2>
-            <p>Compare plans, switch billing periods, and order the one that matches your traffic and website count.</p>
+            <h2>{config?.hero?.title || 'Hosting Plans'}</h2>
+            {config?.hero?.subtitle ? <p>{config.hero.subtitle}</p> : null}
           </div>
 
           {published && enabledPeriods.length > 0 ? (
@@ -285,11 +267,7 @@ export default function Hosting() {
                           <span className="hosting-plan-value">{formatCurrency(displayPerMonth)}</span>
                           <span className="hosting-plan-period">/mo</span>
                         </div>
-                        {activePeriod?.id !== 'monthly' ? (
-                          <p className="hosting-plan-pay-today">Pay Rs. {formatCurrency(payToday)} today</p>
-                        ) : (
-                          <p className="hosting-plan-pay-today">Pay Rs. {formatCurrency(payToday)} today</p>
-                        )}
+                        {activePeriod?.id !== 'monthly' ? <p className="hosting-plan-pay-today">Pay Rs. {formatCurrency(payToday)} today</p> : null}
                         {pricing?.renew_note ? <p className="hosting-plan-renew">{pricing.renew_note}</p> : null}
                       </div>
 
@@ -336,8 +314,7 @@ export default function Hosting() {
         <section className="hosting-faq">
           <div className="hosting-shell">
             <div className="hosting-faq-head">
-              <p className="hosting-eyebrow">FAQs</p>
-              <h2>Frequently asked questions</h2>
+              <h2>FAQ</h2>
             </div>
             <div className="hosting-faq-list">
               {config.faqs.map((faq, index) => (
