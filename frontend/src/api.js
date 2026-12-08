@@ -61,6 +61,15 @@ export const settings = {
   get: () => api.get('settings/index.php'),
 };
 
+export const hosting = {
+  get: () => api.get('hosting/index.php'),
+};
+
+export const adminHosting = {
+  get: () => api.get('admin/hosting/index.php'),
+  update: (data) => api.put('admin/hosting/index.php', data),
+};
+
 // Admin settings (requires auth)
 export const adminSettings = {
   update: (data) => api.put('admin/settings/update.php', data),
