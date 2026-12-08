@@ -25,6 +25,7 @@ import ContentPage from './pages/ContentPage';
 import FAQPage from './pages/FAQ';
 import BlogIndex from './pages/BlogIndex';
 import BlogPost from './pages/BlogPost';
+import Hosting from './pages/Hosting';
 
 function RequireAuth({ children }) {
   const token = localStorage.getItem('admin_token');
@@ -51,6 +52,7 @@ export default function App() {
          <Route path="contact" element={<ContentPage slug="contact" />} />
          <Route path="faq" element={<FAQPage />} />
         <Route path="blog" element={<BlogIndex />} />
+        <Route path="hosting" element={<Hosting />} />
         <Route path="blog/:slug" element={<BlogPost />} />
       </Route>
       <Route path="/admin/login" element={<AdminLogin />} />

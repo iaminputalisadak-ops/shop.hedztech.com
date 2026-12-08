@@ -210,6 +210,8 @@ export default function StoreLayout() {
               <span className="header-nav-divider" />
               <Link to="/blog">Blogs</Link>
               <span className="header-nav-divider" />
+              <Link to="/hosting">Hosting</Link>
+              <span className="header-nav-divider" />
               <a href="/#contact">Contact</a>
             </nav>
             <div className="header-nav-right">
@@ -309,6 +311,7 @@ export default function StoreLayout() {
                   )
                 ) : null
               ))}
+              <Link to="/hosting">Hosting</Link>
             </div>
             <div className="footer-col footer-col-social">
               {(s.social_links || []).map((link, i) => {

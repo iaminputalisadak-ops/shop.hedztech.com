@@ -13,6 +13,7 @@ $today = date('Y-m-d');
 $urls = [
     ['loc' => $base . '/', 'priority' => '1.0', 'freq' => 'daily', 'lastmod' => $today],
     ['loc' => $base . '/blog', 'priority' => '0.8', 'freq' => 'weekly', 'lastmod' => $today],
+    ['loc' => $base . '/hosting', 'priority' => '0.8', 'freq' => 'weekly', 'lastmod' => $today],
     ['loc' => $base . '/refund-policy', 'priority' => '0.6', 'freq' => 'monthly', 'lastmod' => $today],
     ['loc' => $base . '/privacy-policy', 'priority' => '0.6', 'freq' => 'monthly', 'lastmod' => $today],
     ['loc' => $base . '/terms', 'priority' => '0.6', 'freq' => 'monthly', 'lastmod' => $today],
