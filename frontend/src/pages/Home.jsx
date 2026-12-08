@@ -1,13 +1,13 @@
 ﻿import React, { useEffect, useState, useRef, Suspense } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
-import { categories, products } from '../api';
+import { categories, products, hosting } from '../api';
 import HeroScene3D from '../components/HeroScene3D';
 import Card3D from '../components/Card3D';
 import ParallaxHero from '../components/ParallaxHero';
 import Section3DBg from '../components/Section3DBg';
 import SEO from '../components/SEO';
-import { useCart } from '../context/CartContext';
+import ProductCard from '../components/ProductCard';
 
 const BANNER_TITLE = 'Genuine Software & License Keys';
 const BANNER_TITLE_WORDS = ['Genuine', 'Software', '&', 'License', 'Keys'];
@@ -17,13 +17,6 @@ const DEFAULT_DESC = 'Buy genuine Windows, MS Office, Antivirus & Adobe license 
 const sectionStyle = { padding: '2rem 1.5rem', maxWidth: 1200, margin: '0 auto' };
 const sectionClassName = 'page-section';
 const gridClass = 'home-category-grid';
-const cardStyle = {
-  background: 'var(--surface)',
-  border: '1px solid var(--border)',
-  borderRadius: 'var(--radius)',
-  padding: '1.25rem',
-  transition: 'border-color 0.2s',
-};
 const titleStyle = { fontFamily: 'var(--font-head)', fontWeight: 600, fontSize: '1.25rem', marginBottom: '1rem', color: 'var(--text)' };
 
 const FALLBACK_CATEGORIES = [
@@ -39,6 +32,12 @@ const FALLBACK_PRODUCTS = [
   { id: 4, name: 'Office 365 Pro Plus – 5 Devices', price_min: 349, original_price: 6499, variants: [{ price: 349 }], category_slug: 'ms-office' },
   { id: 5, name: 'Quick Heal Total Security 1 Year', price_min: 1299, original_price: 0, variants: [{ price: 1299 }], category_slug: 'antivirus' },
   { id: 6, name: 'K7 Total Security 1 User 1 Year', price_min: 499, original_price: 0, variants: [{ price: 499 }], category_slug: 'antivirus' },
+];
+
+const FALLBACK_HOSTING_PLANS = [
+  { id: 'arambh', name: 'Arambh Cloud', blurb: 'Best for a single site', badge: null, fromPrice: 350 },
+  { id: 'uttam', name: 'Uttam Cloud', blurb: 'Host multiple websites', badge: 'Most Popular', fromPrice: 750 },
+  { id: 'utkarsha', name: 'Utkarsha Cloud', blurb: 'Unlimited websites', badge: null, fromPrice: 1400 },
 ];
 
 // Animated counter component
@@ -72,6 +71,7 @@ export default function Home() {
   const [categoriesList, setCategoriesList] = useState([]);
   const [featured, setFeatured] = useState([]);
   const [searchResults, setSearchResults] = useState([]);
+  const [hostingPlans, setHostingPlans] = useState([]);
   const [loading, setLoading] = useState(true);
   const [searchLoading, setSearchLoading] = useState(false);
   const [apiOffline, setApiOffline] = useState(false);
@@ -105,6 +105,31 @@ export default function Home() {
         setFeatured(FALLBACK_PRODUCTS);
       })
       .finally(() => setLoading(false));
+
+    hosting.get()
+      .then((r) => {
+        const cfg = r?.data;
+        if (!cfg || cfg.published === false) {
+          setHostingPlans(FALLBACK_HOSTING_PLANS);
+          return;
+        }
+        const plans = (cfg.plans || [])
+          .filter((p) => p.enabled !== false)
+          .sort((a, b) => (a.sort || 0) - (b.sort || 0))
+          .slice(0, 3)
+          .map((p) => {
+            const monthly = p.pricing?.monthly || {};
+            return {
+              id: p.id,
+              name: p.name,
+              blurb: p.blurb,
+              badge: p.badge,
+              fromPrice: Number(monthly.display_per_mo || monthly.pay_today || 0),
+            };
+          });
+        setHostingPlans(plans.length ? plans : FALLBACK_HOSTING_PLANS);
+      })
+      .catch(() => setHostingPlans(FALLBACK_HOSTING_PLANS));
   }, [searchQuery, isSearchMode]);
 
   if (loading && !isSearchMode) {
@@ -134,6 +159,12 @@ export default function Home() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.4 }}
       >
+        <SEO
+          title={`Search: ${searchQuery}`}
+          description={`Internal search results for “${searchQuery}” on Nepal TechGuard.`}
+          canonicalPath="/"
+          noindex
+        />
         <div style={{ marginBottom: '1.5rem' }}>
           <h1 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.5rem' }}>
             Search results for &quot;{searchQuery}&quot;
@@ -207,7 +238,7 @@ export default function Home() {
             contactPoint: [{
               '@type': 'ContactPoint',
               telephone: '+977-9708962308',
-              email: 'support@nepaltechguard.com',
+              email: 'shop@hedztech.com',
               contactType: 'customer service',
               areaServed: 'NP',
               availableLanguage: ['English', 'Nepali'],
@@ -264,8 +295,8 @@ export default function Home() {
             <Link to="/category/windows" className="home-hero-cta">
               Shop Now
             </Link>
-            <Link to="/category/ms-office" className="home-hero-cta home-hero-cta-outline">
-              Office Keys
+            <Link to="/hosting" className="home-hero-cta home-hero-cta-outline">
+              Hosting
             </Link>
           </motion.div>
           <motion.div
@@ -410,6 +441,45 @@ export default function Home() {
         </motion.div>
       </motion.section>
 
+      {/* Cloud hosting teaser */}
+      {hostingPlans.length > 0 && (
+        <motion.section
+          className={`${sectionClassName} home-hosting`}
+          style={sectionStyle}
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+        >
+          <div className="home-hosting-inner">
+            <div className="home-hosting-copy">
+              <h2 style={{ fontFamily: 'var(--font-head)', fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.5rem' }}>
+                Cloud Hosting
+              </h2>
+              <p style={{ color: 'var(--text-muted)', marginBottom: '1.25rem', maxWidth: 520 }}>
+                cPanel cloud plans for Nepal — Arambh, Uttam and Utkarsha with free SSL, daily backups and 24/7 support.
+              </p>
+              <Link to="/hosting" className="btn btn-primary">
+                View hosting plans
+              </Link>
+            </div>
+            <div className="home-hosting-plans">
+              {hostingPlans.map((plan) => (
+                <Link key={plan.id} to="/hosting" className="home-hosting-plan">
+                  {plan.badge ? <span className="home-hosting-badge">{plan.badge}</span> : null}
+                  <strong>{plan.name}</strong>
+                  {plan.fromPrice > 0 ? (
+                    <span className="home-hosting-price">
+                      from Rs. {plan.fromPrice.toLocaleString('en-NP')}/mo
+                    </span>
+                  ) : null}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </motion.section>
+      )}
+
       {/* SEO buying guide + internal links */}
       <section className={sectionClassName} style={sectionStyle}>
         <div style={{ maxWidth: 860, margin: '0 auto' }}>
@@ -476,79 +546,3 @@ function CategoryCard({ category }) {
   );
 }
 
-function ProductCard({ product }) {
-  const navigate = useNavigate();
-  const { addItem } = useCart();
-  const variants = product.variants || [];
-  const prices = variants.map((v) => Number(v.price)).filter((n) => Number.isFinite(n));
-  const minPrice = prices.length ? Math.min(...prices) : Number(product.price_min || 0);
-  const maxPrice = prices.length ? Math.max(...prices) : Number(product.price_max || minPrice);
-  const displayPrice = maxPrice > minPrice ? `Rs. ${minPrice} - Rs. ${maxPrice}` : `Rs. ${minPrice}`;
-  const original = Number(product.original_price || variants?.[0]?.original_price || 0);
-  const hasDiscount = original > 0 && original > minPrice;
-  const productUrl = product.slug ? `/product/${product.id}/${product.slug}` : `/product/${product.id}`;
-
-  return (
-    <Card3D maxTilt={6}>
-      <Link
-        to={productUrl}
-        style={{ ...cardStyle, display: 'block', textDecoration: 'none', color: 'inherit', position: 'relative' }}
-      >
-        <motion.div
-          whileHover={{ boxShadow: '0 16px 40px rgba(59, 130, 246, 0.15)' }}
-          transition={{ duration: 0.3 }}
-        >
-           {product.image_url && (
-             <div className="product-thumb" style={{ aspectRatio: 1 / 1, width: '100%', borderRadius: 8, marginBottom: 12, overflow: 'hidden', background: 'var(--surface2)' }}>
-               <motion.img
-                 className="product-thumb-img"
-                 src={product.image_url}
-                 alt={`${product.name} - buy in Nepal at Nepal TechGuard`}
-                 style={{ width: '100%', height: '100%', objectFit: 'contain' }}
-                 loading="lazy"
-                  onError={(e) => {
-                    e.target.onerror = null;
-                    e.target.src = `/backend/cover.php?title=${encodeURIComponent(product.name || 'Product')}&slug=${encodeURIComponent(product.slug || '')}`;
-                  }}
-                 whileHover={{ scale: 1.02 }}
-                 transition={{ duration: 0.3 }}
-               />
-             </div>
-           )}
-          <h3 style={{ fontSize: '1rem', marginBottom: 6, lineHeight: 1.3 }}>{product.name}</h3>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-            <span style={{ fontWeight: 700, color: 'var(--accent)' }}>{displayPrice}</span>
-            {hasDiscount && (
-              <span style={{ fontSize: 13, color: 'var(--text-muted)', textDecoration: 'line-through' }}>
-                Rs. {original}
-              </span>
-            )}
-          </div>
-          <button
-            type="button"
-            className="btn btn-primary btn-sm"
-            style={{ marginTop: 12, width: '100%', position: 'relative', zIndex: 2, pointerEvents: 'auto' }}
-            onClick={(e) => {
-              e.preventDefault();
-              e.stopPropagation();
-              const v = variants?.[0];
-              const unitPrice = Number(v?.price ?? product.price_min ?? 0);
-              addItem({
-                productId: product.id,
-                variantId: v?.id ?? null,
-                productName: product.name,
-                variantName: v?.name ?? null,
-                imageUrl: product.image_url ?? null,
-                unitPrice,
-                quantity: 1,
-              });
-              navigate('/checkout');
-            }}
-          >
-            Buy now
-          </button>
-        </motion.div>
-      </Link>
-    </Card3D>
-  );
-}
