@@ -170,7 +170,7 @@ function syncHostingProducts(PDO $pdo, array &$config): void
             $periodId = (string) $periodId;
             $period = $periodMap[$periodId] ?? [
                 'label' => ucfirst($periodId),
-                'enabled' => true,
+                'enabled' => false,
             ];
             $sku = 'hosting-' . $planId . '-' . $periodId;
             $price = isset($pricing['pay_today']) ? (float) $pricing['pay_today'] : 0.0;
@@ -462,8 +462,8 @@ function deactivateMissingHostingProductsUsingSkuAndSlug(PDO $pdo, array $enable
         'UPDATE products
          SET is_active = 0
          WHERE (sku LIKE ? OR slug LIKE ?)
-           AND sku NOT IN (%1$s)
-           AND slug NOT IN (%1$s)',
+           AND COALESCE(sku, \'\') NOT IN (%1$s)
+           AND COALESCE(slug, \'\') NOT IN (%1$s)',
         $placeholders
     );
 
