@@ -193,8 +193,7 @@ export default function Hosting() {
       <section id="hosting-plans" className="hosting-pricing">
         <div className="hosting-shell">
           <div className="hosting-pricing-head">
-            <h2>{config?.hero?.title || 'Hosting Plans'}</h2>
-            {config?.hero?.subtitle ? <p>{config.hero.subtitle}</p> : null}
+            <h2>Plans</h2>
           </div>
 
           {published && enabledPeriods.length > 0 ? (
