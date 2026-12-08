@@ -42,11 +42,17 @@ Options -Indexes
   RewriteCond %{DOCUMENT_ROOT}/sitemap.xml !-f
   RewriteRule ^sitemap\.xml$ /backend/sitemap.php [L]
 
+  # /blog is also a real folder (markdown sources); without this the -d rule
+  # below serves the folder and direct /blog loads end in a 403.
+  RewriteRule ^blog/?$ /index.php [L]
+  # Hosting SPA route must always hit the front controller.
+  RewriteRule ^hosting/?$ /index.php [L]
+
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  RewriteRule ^(category|product|cart|checkout|admin|search|blog)(/.*)?$ /index.php [L]
+  RewriteRule ^(category|product|cart|checkout|admin|search|blog|hosting|faq)(/.*)?$ /index.php [L]
   RewriteRule ^ index.php [L]
 </IfModule>
