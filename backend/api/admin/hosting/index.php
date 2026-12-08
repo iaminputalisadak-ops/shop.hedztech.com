@@ -211,52 +211,34 @@ function upsertHostingProduct(
     $productName = trim($planName . ' (' . $periodLabel . ')');
     $description = implode("\n", $features);
     $slug = $sku;
-
-    $lookup = $pdo->prepare('SELECT id FROM products WHERE sku = ? LIMIT 1');
-    $lookup->execute([$sku]);
-    $productId = (int) ($lookup->fetchColumn() ?: 0);
+    $imageUrl = null;
+    $productId = findHostingProductId($pdo, $sku, $slug);
 
     if ($productId > 0) {
-        $update = $pdo->prepare(
-            'UPDATE products
-             SET category_id = ?, name = ?, slug = ?, short_description = ?, description = ?,
-                 price_min = ?, price_max = ?, availability = ?, is_active = ?, status = ?, sku = ?
-             WHERE id = ?'
-        );
-        $update->execute([
-            $categoryId,
-            $productName,
-            $slug,
-            $blurb !== '' ? $blurb : null,
-            $description !== '' ? $description : null,
-            $price,
-            $price,
-            'In Stock',
-            1,
-            'published',
-            $sku,
+        updateHostingProduct(
+            $pdo,
             $productId,
-        ]);
-    } else {
-        $insert = $pdo->prepare(
-            'INSERT INTO products
-             (category_id, name, slug, short_description, description, price_min, price_max, availability, is_active, status, sku)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
-        );
-        $insert->execute([
             $categoryId,
             $productName,
             $slug,
-            $blurb !== '' ? $blurb : null,
-            $description !== '' ? $description : null,
+            $blurb,
+            $description,
+            $imageUrl,
             $price,
+            $sku
+        );
+    } else {
+        $productId = insertHostingProduct(
+            $pdo,
+            $categoryId,
+            $productName,
+            $slug,
+            $blurb,
+            $description,
+            $imageUrl,
             $price,
-            'In Stock',
-            1,
-            'published',
-            $sku,
-        ]);
-        $productId = (int) $pdo->lastInsertId();
+            $sku
+        );
     }
 
     $variantId = upsertHostingVariant($pdo, $productId, $periodLabel, $price, $sku);
@@ -274,6 +256,7 @@ function upsertHostingVariant(PDO $pdo, int $productId, string $periodLabel, flo
             'UPDATE product_variants SET name = ?, price = ?, original_price = ?, stock = ?, sku = ? WHERE id = ? AND product_id = ?'
         );
         $update->execute([$periodLabel, $price, null, 999, $sku, $variantId, $productId]);
+        deleteExtraVariants($pdo, $productId, $variantId);
         return $variantId;
     }
 
@@ -281,14 +264,14 @@ function upsertHostingVariant(PDO $pdo, int $productId, string $periodLabel, flo
         'INSERT INTO product_variants (product_id, name, price, original_price, stock, sku) VALUES (?, ?, ?, ?, ?, ?)'
     );
     $insert->execute([$productId, $periodLabel, $price, null, 999, $sku]);
-    return (int) $pdo->lastInsertId();
+    $variantId = (int) $pdo->lastInsertId();
+    deleteExtraVariants($pdo, $productId, $variantId);
+    return $variantId;
 }
 
 function deactivateHostingProduct(PDO $pdo, string $sku): array
 {
-    $lookup = $pdo->prepare('SELECT id FROM products WHERE sku = ? LIMIT 1');
-    $lookup->execute([$sku]);
-    $productId = (int) ($lookup->fetchColumn() ?: 0);
+    $productId = findHostingProductId($pdo, $sku, $sku);
 
     if ($productId <= 0) {
         return [null, null];
@@ -301,4 +284,153 @@ function deactivateHostingProduct(PDO $pdo, string $sku): array
     $variantId = $variantLookup->fetchColumn();
 
     return [$productId, $variantId !== false ? (int) $variantId : null];
+}
+
+function findHostingProductId(PDO $pdo, string $sku, string $slug): int
+{
+    try {
+        $lookup = $pdo->prepare('SELECT id FROM products WHERE sku = ? LIMIT 1');
+        $lookup->execute([$sku]);
+        $productId = (int) ($lookup->fetchColumn() ?: 0);
+        if ($productId > 0) {
+            return $productId;
+        }
+    } catch (PDOException $e) {
+        if (!isUnknownColumnException($e)) {
+            throw $e;
+        }
+    }
+
+    $lookup = $pdo->prepare('SELECT id FROM products WHERE slug = ? LIMIT 1');
+    $lookup->execute([$slug]);
+    return (int) ($lookup->fetchColumn() ?: 0);
+}
+
+function updateHostingProduct(
+    PDO $pdo,
+    int $productId,
+    int $categoryId,
+    string $productName,
+    string $slug,
+    string $blurb,
+    string $description,
+    ?string $imageUrl,
+    float $price,
+    string $sku
+): void {
+    try {
+        $update = $pdo->prepare(
+            'UPDATE products
+             SET category_id = ?, name = ?, slug = ?, short_description = ?, description = ?,
+                 image_url = ?, price_min = ?, price_max = ?, availability = ?, is_active = ?, status = ?, sku = ?
+             WHERE id = ?'
+        );
+        $update->execute([
+            $categoryId,
+            $productName,
+            $slug,
+            $blurb !== '' ? $blurb : null,
+            $description !== '' ? $description : null,
+            $imageUrl,
+            $price,
+            $price,
+            'In Stock',
+            1,
+            'published',
+            $sku,
+            $productId,
+        ]);
+    } catch (PDOException $e) {
+        if (!isUnknownColumnException($e)) {
+            throw $e;
+        }
+
+        $update = $pdo->prepare(
+            'UPDATE products
+             SET category_id = ?, name = ?, slug = ?, short_description = ?, description = ?,
+                 image_url = ?, price_min = ?, price_max = ?, is_featured = ?, is_active = ?
+             WHERE id = ?'
+        );
+        $update->execute([
+            $categoryId,
+            $productName,
+            $slug,
+            $blurb !== '' ? $blurb : null,
+            $description !== '' ? $description : null,
+            $imageUrl,
+            $price,
+            $price,
+            0,
+            1,
+            $productId,
+        ]);
+    }
+}
+
+function insertHostingProduct(
+    PDO $pdo,
+    int $categoryId,
+    string $productName,
+    string $slug,
+    string $blurb,
+    string $description,
+    ?string $imageUrl,
+    float $price,
+    string $sku
+): int {
+    try {
+        $insert = $pdo->prepare(
+            'INSERT INTO products
+             (category_id, name, slug, short_description, description, image_url, price_min, price_max, availability, is_active, status, sku)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+        );
+        $insert->execute([
+            $categoryId,
+            $productName,
+            $slug,
+            $blurb !== '' ? $blurb : null,
+            $description !== '' ? $description : null,
+            $imageUrl,
+            $price,
+            $price,
+            'In Stock',
+            1,
+            'published',
+            $sku,
+        ]);
+    } catch (PDOException $e) {
+        if (!isUnknownColumnException($e)) {
+            throw $e;
+        }
+
+        $insert = $pdo->prepare(
+            'INSERT INTO products
+             (category_id, name, slug, short_description, description, image_url, price_min, price_max, is_featured, is_active)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+        );
+        $insert->execute([
+            $categoryId,
+            $productName,
+            $slug,
+            $blurb !== '' ? $blurb : null,
+            $description !== '' ? $description : null,
+            $imageUrl,
+            $price,
+            $price,
+            0,
+            1,
+        ]);
+    }
+
+    return (int) $pdo->lastInsertId();
+}
+
+function deleteExtraVariants(PDO $pdo, int $productId, int $variantId): void
+{
+    $pdo->prepare('DELETE FROM product_variants WHERE product_id = ? AND id != ?')->execute([$productId, $variantId]);
+}
+
+function isUnknownColumnException(PDOException $e): bool
+{
+    return strpos($e->getMessage(), 'Unknown column') !== false;
 }
